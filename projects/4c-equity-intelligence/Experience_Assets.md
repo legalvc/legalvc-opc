@@ -53,3 +53,14 @@ First validate only:
 5. exceptions that must block or escalate a case.
 
 The historical 4C-specific professional method may be included only after its source and relevant use rights are confirmed. If not confirmed, build an independent, documented alternative without using restricted source materials.
+
+
+## Roughstone framing and rights discipline (v2.0)
+
+This is a **candidate experience inventory**, not a declaration that the old 4C model or historical source materials are owned or licensed for this project. A file, case, template or public description is a carrier or evidence of experience, not the experience itself.
+
+The roughstone hypothesis concerns human practice experience: how equity-design professionals elicit founder context, interpret roles and contributions, reason about incentives and dilution, compare scenarios, identify governance risks, explain trade-offs and recognize exceptions. The task-specific package must capture conditions, rationale, counterexamples, failure modes and escalation signals, not merely formulas or document templates.
+
+For every candidate asset, record contributor; experience holder; material custodian; rights holder; provenance; interview/extraction permission; structuring and evaluation permission; model/software development permission; product/commercial use; sublicensing; output and derivative rights; term, territory, retention and exit. Historical 4C method rights and rights in historical files/cases are distinct questions.
+
+If historical rights cannot be secured, a clean-room alternative must be independently designed and documented without restricted confidential or proprietary materials. Customer/matter data is not default training data. The inventory remains hypothesis-level until a rights matrix and expert validation are completed.

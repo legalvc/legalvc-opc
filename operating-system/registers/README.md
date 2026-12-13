@@ -5,13 +5,13 @@ These CSV files are document-driven portfolio registers, not proof of legal titl
 ## Portfolio and partner registers
 
 - `portfolio_register.csv` — LegalVC A–E mandates and pipeline summaries.
-- `roughstone_provider_register.csv` — provider relationships, consent stage, rights and economics status.
+- `roughstone_provider_register.csv` — internal project-level Roughstone Provider records, consent stage, rights and economics status; includes the public-facing Professional Experience Contributor description and separate Hong Kong regulatory-review status.
 - `portfolio_management_ledger.csv` — internal management ledger by portfolio and period.
 - `../templates/portfolio_management_ledger.csv` — blank field template for new reporting periods.
 
 A–E are internal management portfolios, not separate legal entities or funds. Portfolio-level reports must reconcile to the legal entity's books. Keep cash capital separate from licenses, know-how, time and professional services; do not record an internal roughstone estimate as registered capital.
 
-## Canonical roughstone-driven registers
+## Contributor identity and regulatory boundary\n\nUse **Professional Experience Contributor** as the neutral public collaboration description. Keep Roughstone Provider as an internal project-level role. Record Experience Rights Holder and Experience Development Collaborator separately. Professional Experience Capital is an internal investment-theory term only; do not use Capital Partner as a public recruitment title. Any separate equity, cash investment, fund, pooled-return or securities-related arrangement requires transaction-specific Hong Kong regulatory review. See [06 — Professional Experience Collaboration & Regulatory Boundaries](../06_professional_experience_collaboration.md).\n\n## Canonical roughstone-driven registers
 
 - `roughstone_register.csv` — one row per discovered human professional-experience roughstone.
 - `experience_asset_register.csv` — one row per engineered/validated experience asset with provenance and rights references.

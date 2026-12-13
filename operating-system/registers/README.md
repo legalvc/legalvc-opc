@@ -1,26 +1,32 @@
-# Operating Registers
+# LegalVC-OS Registers
 
-These CSV files are the initial document-driven portfolio registers for LegalVC-OPC. They are operational records, not proof of legal title, investment approval or client consent.
+These CSV files are document-driven portfolio registers, not proof of legal title, consent, investment approval or spending authority.
 
-## Files
+## Canonical roughstone-driven registers
 
-- opportunity_register.csv — one row per experience investment opportunity.
-- asset_register.csv — one row per candidate or developed experience asset.
-- gate_decision_log.csv — one row per formal stage decision.
-- decision_log.csv — material project decisions and their rationale.
+- `roughstone_register.csv` — one row per discovered human professional-experience roughstone.
+- `experience_asset_register.csv` — one row per engineered/validated experience asset with provenance and rights references.
+- `product_register.csv` — product task, maturity, customer evidence, Product OPC decision and spend status.
+- `investment_decision_log.csv` — investment thesis and stage decisions, including rights scope and released budget.
+
+## Legacy records retained for continuity
+
+- `opportunity_register.csv`
+- `asset_register.csv`
+- `gate_decision_log.csv`
+- `decision_log.csv`
+
+Do not silently delete or rewrite historical decisions. The newer roughstone registers establish the forward-looking model; legacy registers remain historical records unless explicitly migrated.
 
 ## Rules
 
-1. Use stable project IDs: LV-YYYY-NNN.
-2. Use stable asset IDs: EX-[PROJECT]-NNN.
-3. Use coded customer IDs only. No client names or case identifiers.
-4. Update the register when a stage, rights status, budget or owner changes.
-5. Link to approved, non-sensitive records only.
-6. Do not delete historical gate decisions; append a new decision row to preserve audit history.
-7. Use ISO dates (YYYY-MM-DD) and CNY amounts as numeric values without currency symbols.
-8. Suggested status vocabulary:
-   - Stage: L0 / L1 / L2 / L3 / L4 / L5 / L6.
-   - Opportunity: OPEN / ON_HOLD / CLOSED.
-   - Rights: UNVERIFIED / PENDING / LIMITED_USE / APPROVED / REJECTED.
-   - Gate: PASS / CONDITIONAL_PASS / HOLD / STOP.
-9. A register entry does not itself authorize data use, contract execution or spending. Refer to signed instruments and authorized decisions outside the repository where necessary.
+1. Use stable project IDs: `LV-YYYY-NNN`; use distinct roughstone and asset IDs.
+2. Separate contributor, experience holder, material custodian and rights holder.
+3. Label facts, party claims, hypotheses, inferences, professional judgments and verified results.
+4. Use ISO dates (YYYY-MM-DD) and CNY amounts as numeric values without currency symbols.
+5. Record the permitted rights scope; a register row does not authorize any data use.
+6. Do not store client names, matter identifiers, personal data or confidential content.
+7. Record zero spend explicitly when no budget has been released.
+8. Stages: R0 Discover, R1 Rights, R2 Evaluate, R3 LiLabs Engineering, R4 Productization, R5 Product OPC Decision, R6 Commercialize & Reinvest.
+9. Decisions: PASS, CONDITIONAL_PASS, HOLD, STOP. A planning thesis is not a gate approval.
+10. A register entry does not itself authorize contract execution, product release, entity formation or spending.

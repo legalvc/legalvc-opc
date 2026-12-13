@@ -1,1 +1,1 @@
-asset_id,project_id,roughstone_id,asset_type,provenance_ref,rights_matrix_ref,permitted_scope,version,evaluation_status,reviewer,stage,updated_at
+asset_id,portfolio_id,related_portfolio_ids,project_id,roughstone_id,provider_ids,asset_type,provenance_ref,rights_matrix_ref,permitted_scope,version,evaluation_status,validation_status,reviewer,stage,updated_at

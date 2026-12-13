@@ -39,6 +39,24 @@ LegalVC 本身就是以 OPC 方式运行的投资组织，负责发现、投资�
 
 LegalVC 不因投资而取得经验贡献者个人全部知识、技能、一般专业能力或全部工作成果。经验来源、历史材料权利、经验开发权和新形成成果的权属必须分别明确。LiLabs（律钻工坊）不等同于分田 Labs。
 
+## LegalVC A–E 内部投资组合
+
+LegalVC-OPC 采用**一个投资运营平台、多个专业经验内部投资组合**的架构：由 LegalVC OPC 统一组织原石发现、权利治理、投资决策和 LiLabs 资源配置；以 LegalVC A–E 管理不同专业经验主题；每个组合可拥有多个原石提供人、原石、经验资产和产品机会。
+
+| 组合 | 主题 | 主要经验方向 |
+|---|---|---|
+| **LegalVC A** | Equity & Founder Governance | 股权设计、创始人安排、激励、控制权、稀释及股东治理 |
+| **LegalVC B** | Corporate Governance, Compliance & Regulation | 公司治理、内控、合规体系、监管应对 |
+| **LegalVC C** | Dispute Resolution & Risk Management | 争议策略、索赔、证据、调查、谈判、执行与风险应对 |
+| **LegalVC D** | IP, Data & Technology | 知识产权、数据权利、隐私、科技交易、AI 与网络安全 |
+| **LegalVC E** | Sector-specific Legal Experience | 金融、医疗、生命科学、制造、建设工程、跨境贸易等行业垂直经验 |
+
+**4C AI-native Equity Intelligence 归入 LegalVC A，作为首个重点原石样本。** 对应记录：`LVC-A` / `RS-4C-001` / `RP-4C-001` / `PRD-4C-001`。4C 权利人同意成为原石提供人这一事实已进入内部记录；具体开发许可、历史材料权利、产品商业使用和收益安排仍须分别书面确认。
+
+A–E 是 LegalVC-OPC 的内部管理组合，不是独立公司、基金或法律责任隔离单元。每个组合设置内部管理台账，分别跟踪预算、支出、共享 LiLabs 成本分摊、收入、回款和合作人收益，并与 LegalVC 实际法律主体的账簿核对。内部管理核算不替代法定账簿，也不把经验许可、专业服务或原石估值自动认定为注册资本或已缴出资。
+
+详细架构及登记标准见 [LegalVC A–E Portfolio Architecture（PR #2）](https://github.com/legalvc/legalvc-opc/blob/build/legalvc-opc-operating-system/operating-system/05_portfolio_architecture.md)。
+
 ## AI-native 价值转化
 
 AI-native 不是给传统法律服务简单增加聊天界面，也不是把人工咨询逐项搬进软件。经过授权和工程化的法律专业经验成为产品运行的核心能力，客户通过产品直接完成具体任务；专家重点参与经验贡献、复杂判断、质量验证和例外处理。

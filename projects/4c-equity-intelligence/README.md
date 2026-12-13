@@ -16,6 +16,19 @@ The 2018 法务VC 4C 股权法律服务 practice is a historical lead for discov
 
 The new thesis is not continuation of the old service business and not a SaaS wrapper around traditional consulting. It is a planned investment in professional experience, subject to rights, provenance, evaluation and product validation.
 
+## Portfolio assignment and first provider record
+
+- **Portfolio:** LegalVC A — Equity & Founder Governance (`LVC-A`).
+- **Portfolio priority:** First priority roughstone sample in LegalVC A.
+- **Project:** `LV-2026-001`.
+- **Roughstone record:** `RS-4C-001`.
+- **Provider record:** `RP-4C-001`.
+- **Product opportunity:** `PRD-4C-001`.
+
+The 4C rights holder has agreed in principle to serve as a roughstone provider, as reported by the Human Organizer on 2026-12-13. This is a record of the provider's stated willingness, not evidence that a full development license or all relevant permissions have been executed. Written confirmation, exact experience scope, provider capacity, historical-material rights, client/matter exclusions, product/commercial use, sublicensing, new asset ownership, and economic terms remain to be documented and verified.
+
+LegalVC A–E are internal management portfolios within LegalVC-OPC. They are not separate legal entities or funds. The 4C assignment does not change the existing execution gate, rights restrictions, budget released or product-development status.
+
 ## 2. Candidate roughstone
 
 Candidate experience concerns how equity-design professionals help founding teams reason about initial equity structure: eliciting context; assessing roles, contributions and commitments; considering incentives, vesting and dilution; comparing scenarios; identifying governance risks; explaining trade-offs; and recognizing exceptions.

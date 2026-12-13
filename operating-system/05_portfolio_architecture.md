@@ -93,10 +93,12 @@ At a minimum, track:
 
 Track cash capital separately from licenses, know-how, professional services, time, access, introductions and other non-cash contributions. A roughstone or provider relationship must not be recorded as paid-in registered capital merely because it has an internal estimate or an agreed commercial value. Any non-cash contribution treated as registered capital, equity consideration or another regulated investment instrument requires separate legal, valuation, corporate, tax and regulatory review and all required formalities.
 
-## 7. Portfolio partner model
+## 7. Portfolio collaboration and rights model
 
-A roughstone provider is not automatically a shareholder, fund investor, employee, contractor, licensee or owner of every resulting asset. For each provider, document:
-- identity and capacity of the provider and relevant rights holders;
+The public-facing programme uses **Professional Experience Contributor（专业经验贡献者）** as a neutral collaboration description. It does not make the contributor a shareholder, investor, company-law partner, fund partner, employee, contractor, licensee or rights holder by itself. **Professional Experience Capital（专业经验资本）** is an internal investment-theory term only; “Capital Partner” is not used as the public recruitment title.
+
+The internal project-level role **Roughstone Provider** is retained for traceability and project operations. For each relationship, separately identify and document:
+- public-facing collaboration description (Professional Experience Contributor), internal project role (Roughstone Provider), legal capacity, identity and authority;\n- identity and capacity of each Experience Rights Holder, material custodian, employer, client, firm and relevant third party;
 - the specific experience offered and its provenance;
 - permitted interview, observation, extraction, structuring, evaluation, engineering, product and commercial uses;
 - excluded source materials and prohibited uses;
@@ -123,3 +125,8 @@ Core portfolio KPIs:
 - concentration and rights/maintenance continuity risk.
 
 **Operating principle:** Build the portfolio around human professional experience, not around a collection of companies or software demos.
+
+
+## 9. Hong Kong regulatory review
+
+Before any separate equity, cash investment, fund, pooled-return, securities-related or profit-participation arrangement is promoted or implemented, assess the actual activities, participants, control, cash flows, assets, public representations and territorial reach. Escalate potential dealing/advising/asset-management activities, collective investment schemes, public investment invitations and partnership-like shared business arrangements to Hong Kong counsel. A label or disclaimer does not determine the legal result. Apply the controls in [06 — Professional Experience Collaboration & Regulatory Boundaries](06_professional_experience_collaboration.md).

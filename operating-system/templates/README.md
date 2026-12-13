@@ -1,23 +1,25 @@
 # LegalVC-OS Templates
 
-Use these templates to create consistent, reviewable project records. Copy a template into the relevant project working folder or link the completed record from the project README.
+Templates create consistent, reviewable records. Copy each into the relevant project folder; use synthetic or authorized non-sensitive examples only.
 
-| Template | Purpose | Used at |
+| Template | Purpose | Stage |
 |---|---|---|
-| 01_opportunity_record.md | Capture a discovered professional experience and task | L0 |
-| 02_value_and_demand_assessment.md | Assess experience value, customer problem and AI-native fit | L2 |
-| 03_experience_profile.md | Reconstruct the expert's inputs, judgments, actions and boundaries | L1 |
-| 04_rights_and_provenance_matrix.md | Track source, authority, permissions and use restrictions | L3 |
-| 05_product_evaluation_record.md | Evaluate an AI-native product against defined tasks and risk | L4–L5 |
-| 06_investment_memo_and_gate_decision.md | Record capital, rights, return and stage decisions | L6 |
-| 07_pilot_report.md | Record customer usage, payment, quality and learning | L5 |
-| 08_experience_asset_spec.md | Specify each structured experience asset and its lifecycle | L4 onward |
+| roughstone_opportunity_record.md | Identify human practice experience, source and task hypotheses | R0 |
+| rights_and_provenance_matrix.md | Map contributors, holders, rights, authority and restrictions | R1 |
+| roughstone_evaluation.md | Evaluate rarity, authenticity, extractability, verifiability, reuse and value | R2 |
+| experience_profile.md | Reconstruct context, cognition, judgment, actions, conditions and exceptions | R2–R3 |
+| experience_asset_spec.md | Specify structured experience assets, provenance, evals and lifecycle | R3 |
+| product_development_record.md | Define product task, architecture, scope, risks and validation | R3–R4 |
+| product_opc_formation_record.md | Decide whether a separate operating entity is justified | R5 |
+| investment_memo_and_gate_decision.md | Record resources, rights, returns and gate decisions | R0–R6 |
+| pilot_report.md | Record customer use, payment, quality and economics | R4–R6 |
 
 ## Completion rules
 
-- Keep one stable Project ID across all records.
-- Keep a separate Asset ID for every experience asset.
-- Label facts, party claims, hypotheses, inferences and results.
-- Record links to source evidence and Rights Matrix.
-- Do not place client-identifying or confidential content into this repository.
-- Update versions rather than silently overwriting material professional rules.
+- Keep one stable Project ID and distinct Asset IDs.
+- Separate contributor, experience holder, material custodian and rights holder.
+- Label facts, party claims, hypotheses, inferences, professional judgments and results.
+- Record source provenance and link to the relevant rights matrix.
+- Capture conditions, counterexamples, failures and escalation criteria.
+- Do not put client-identifying, confidential or restricted material in this repository.
+- Update versions; do not silently overwrite material professional rules.

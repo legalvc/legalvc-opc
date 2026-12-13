@@ -89,3 +89,15 @@ Scale only if professional quality, customer value, usage and plausible unit eco
 ## First approval requested
 
 The only initial approval request is G0, capped at ¥40,000. This gate decision does not approve G1–G3 or the reserve. Spending must be approved by the legally authorized entity / person under the applicable governance and finance rules.
+
+
+## Investment thesis and execution status (clarification, 2026-12-13)
+
+- `Investment Thesis Status: PLANNED` — the 4C AI-native Equity Intelligence investment plan is defined.
+- `Execution Gate Status: L0 / CONDITIONAL PASS` — discovery only; no proprietary source use or product build is authorized by this status.
+- `budget_released_cny: 0`; `cumulative_spend_cny: 0`.
+- G0 CNY 40,000 is a proposed maximum ceiling, not an approved spend. G1–G3 and reserve remain unapproved.
+
+Before G1, document the candidate professional experience package, contributors and rights holders; distinguish historical 4C model rights from source-material rights; secure adequate development rights or approve a genuinely independent clean-room route; and evaluate the experience against task-specific criteria. No commercial promise overrides a rights blocker.
+
+Before G2, LiLabs must produce a reviewed Experience Asset Pack, product scope, deterministic calculation specification and baseline evaluation set. Before G3, the MVP must pass agreed quality, security, privacy and escalation checks. Paid pilot and unit economics evidence are required before scaling.

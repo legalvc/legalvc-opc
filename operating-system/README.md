@@ -86,9 +86,11 @@ Monday: 原石机会筛选；Tuesday: 专家接触与经验重构；Wednesday: �
 - `02_experience_rights_and_provenance.md`: 权利和来源治理。
 - `03_lilabs_engineering.md`: LiLabs 工程方法。
 - `04_product_opc_formation.md`: Product OPC 配置决策。
+- `05_portfolio_architecture.md`: LegalVC A–E 内部组合分类、治理和管理核算。
 - `01_experience_pipeline.md`: 投资流程。
 - `02_agent_team_charters.md`: 角色和权限。
-- `templates/` and `registers/`: reusable records.
+- `templates/`: reusable records, including portfolio and roughstone-provider records.
+- `registers/`: portfolio, roughstone, provider, asset, product and decision registers.
 - `projects/4c-equity-intelligence/`: Investment 01.
 
 ## 11. Implementation policy

@@ -86,9 +86,9 @@ Scale only if professional quality, customer value, usage and plausible unit eco
 - HOLD: no new spend beyond safe preservation / evidence work.
 - STOP: cease the path; preserve only permitted records and execute data / asset disposition.
 
-## First approval requested
+## Potential first approval request (not yet approved)
 
-The only initial approval request is G0, capped at ¥40,000. This gate decision does not approve G1–G3 or the reserve. Spending must be approved by the legally authorized entity / person under the applicable governance and finance rules.
+G0 may be submitted for a separate approval, capped at ¥40,000. No expenditure is currently released. This planning document does not approve G0, G1–G3 or the reserve. Spending requires a separate decision by the legally authorized entity / person under applicable governance and finance rules.
 
 
 ## Investment thesis and execution status (clarification, 2026-12-13)

@@ -13,6 +13,9 @@ Templates create consistent, reviewable records. Copy each into the relevant pro
 | product_opc_formation_record.md | Decide whether a separate operating entity is justified | R5 |
 | investment_memo_and_gate_decision.md | Record resources, rights, returns and gate decisions | R0–R6 |
 | pilot_report.md | Record customer use, payment, quality and economics | R4–R6 |
+| portfolio_record.md | Define a thematic portfolio mandate, scope, pipeline and review | Portfolio level |
+| roughstone_partner_record.md | Record provider identity, capacity, consent, rights scope and economics | R0–R1 |
+| portfolio_management_ledger.csv | Track internal portfolio budgets, costs, revenue and allocations | Portfolio level |
 
 ## Completion rules
 

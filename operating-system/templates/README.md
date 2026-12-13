@@ -15,7 +15,9 @@ Templates create consistent, reviewable records. Copy each into the relevant pro
 | pilot_report.md | Record customer use, payment, quality and economics | R4–R6 |
 | portfolio_record.md | Define a thematic portfolio mandate, scope, pipeline and review | Portfolio level |
 | roughstone_partner_record.md | Record the public contributor description, internal roughstone-provider role, legal capacity, rights scope, economics and any separate regulatory review | R0–R1 |
-| portfolio_management_ledger.csv | Track internal portfolio budgets, costs, revenue and allocations | Portfolio level |\n\nSee [Professional Experience Collaboration & Regulatory Boundaries](../06_professional_experience_collaboration.md) for contributor naming, rights roles and Hong Kong regulatory screening.
+| portfolio_management_ledger.csv | Track internal portfolio budgets, costs, revenue and allocations | Portfolio level |
+
+See [Professional Experience Collaboration & Regulatory Boundaries](../06_professional_experience_collaboration.md) for contributor naming, rights roles and Hong Kong regulatory screening.
 
 ## Completion rules
 

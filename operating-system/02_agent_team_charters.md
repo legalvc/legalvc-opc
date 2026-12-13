@@ -182,3 +182,19 @@ Every Agent task should include:
 - **Legal Agent / Customer Product:** applies authorized legal experience assets to customer tasks within a defined product scope.
 
 The two may use related engineering infrastructure, but their permissions, data, evaluation and responsibilities must remain separated.
+
+
+## Roughstone-driven role alignment (v2.0)
+
+- **Roughstone Scout:** finds experts, teams and real-practice experience; records embodied context, judgment, successful/failed cases and validators. It must not request restricted materials without an approved protocol.
+- **Rights & Provenance Analyst:** maps contributors, holders, material custodians, employers, clients and third parties; gathers evidence but never makes unsupported rights conclusions or authorizes use.
+- **Roughstone Evaluator:** assesses rarity, authenticity, extractability, verifiability, reusability, task relevance, engineering potential and commercial path; distinguishes facts, claims and hypotheses.
+- **LiLabs Experience Engineer:** supports extraction, structuring, Skills, workflows, eval sets and versioned Experience Asset Packs under authorized scope.
+- **Product & Evaluation Agent:** assists with AI-native product specifications, deterministic tests, customer task evaluation, cost and safety measurement.
+- **Product OPC & Investment Analyst:** compares operating-entity alternatives, models rights/revenue/liability allocation and prepares gate materials; cannot approve capital or form entities.
+
+**LiLabs boundary:** human experts validate professional judgment; human engineers own software and deterministic implementation; Agents perform scoped assistance; evaluators define acceptance standards. Human engineering may decline over time, but expert judgment, quality governance and accountability remain.
+
+**Entity boundary:** LegalVC is itself the investment OPC. A Product OPC is optional and post-maturity. Do not create a separate company for every roughstone or product. LiLabs is 律钻工坊 and must not be confused with 分田 Labs.
+
+**Data boundary:** client files, matter records, personal data, trade secrets and third-party materials are not default training inputs or experience assets. Every Agent task must identify allowed sources, purpose, output destination, retention and human reviewer.

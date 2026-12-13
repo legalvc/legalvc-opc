@@ -142,6 +142,83 @@
     },
     "maintenance_owner": {
       "type": "string"
+    },
+    "roughstone_id": {
+      "type": "string",
+      "minLength": 4
+    },
+    "practice_context": {
+      "type": "string"
+    },
+    "target_tasks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "experience_dimensions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "embodied_interaction",
+          "domain_knowledge",
+          "cognition",
+          "professional_judgment",
+          "problem_solving",
+          "successful_outcomes",
+          "failure_experience",
+          "exceptions",
+          "counterexamples"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "applicability_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "counterexamples": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "failure_modes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "exception_paths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "rights_matrix_ref": {
+      "type": "string"
+    },
+    "validation_status": {
+      "type": "string",
+      "enum": [
+        "HYPOTHESIS",
+        "IN_REVIEW",
+        "PROFESSIONALLY_REVIEWED",
+        "EVALUATED",
+        "APPROVED_FOR_PRODUCT_SCOPE",
+        "REJECTED"
+      ]
+    },
+    "evaluation_rubric_ref": {
+      "type": "string"
+    },
+    "last_professional_review": {
+      "type": "string",
+      "format": "date"
     }
   }
 }

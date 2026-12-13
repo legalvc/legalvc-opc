@@ -2,6 +2,14 @@
 
 These CSV files are document-driven portfolio registers, not proof of legal title, consent, investment approval or spending authority.
 
+## Portfolio and partner registers
+
+- `portfolio_register.csv` — LegalVC A–E mandates and pipeline summaries.
+- `roughstone_provider_register.csv` — provider relationships, consent stage, rights and economics status.
+- `portfolio_management_ledger.csv` in templates — sample internal management-ledger fields; maintain working-period records under approved finance controls.
+
+A–E are internal management portfolios, not separate legal entities or funds. Portfolio-level reports must reconcile to the legal entity's books. Keep cash capital separate from licenses, know-how, time and professional services; do not record an internal roughstone estimate as registered capital.
+
 ## Canonical roughstone-driven registers
 
 - `roughstone_register.csv` — one row per discovered human professional-experience roughstone.

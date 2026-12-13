@@ -198,3 +198,8 @@ The two may use related engineering infrastructure, but their permissions, data,
 **Entity boundary:** LegalVC is itself the investment OPC. A Product OPC is optional and post-maturity. Do not create a separate company for every roughstone or product. LiLabs is 律钻工坊 and must not be confused with 分田 Labs.
 
 **Data boundary:** client files, matter records, personal data, trade secrets and third-party materials are not default training inputs or experience assets. Every Agent task must identify allowed sources, purpose, output destination, retention and human reviewer.
+
+
+## External collaboration identity and guardrail
+
+Use **Professional Experience Contributor** as the neutral public-facing description for people or organizations contributing, explaining or validating experience. Distinguish Experience Rights Holder, Experience Development Collaborator and the internal project role Roughstone Provider. Do not describe contributors generically as Capital Partners, Fund Partners, General Partners or Limited Partners. Any separate equity, investment, securities, pooled-return or profit-sharing arrangement requires human review and transaction-specific legal/regulatory assessment, including Hong Kong review where applicable.

@@ -11,7 +11,11 @@ These CSV files are document-driven portfolio registers, not proof of legal titl
 
 A–E are internal management portfolios, not separate legal entities or funds. Portfolio-level reports must reconcile to the legal entity's books. Keep cash capital separate from licenses, know-how, time and professional services; do not record an internal roughstone estimate as registered capital.
 
-## Contributor identity and regulatory boundary\n\nUse **Professional Experience Contributor** as the neutral public collaboration description. Keep Roughstone Provider as an internal project-level role. Record Experience Rights Holder and Experience Development Collaborator separately. Professional Experience Capital is an internal investment-theory term only; do not use Capital Partner as a public recruitment title. Any separate equity, cash investment, fund, pooled-return or securities-related arrangement requires transaction-specific Hong Kong regulatory review. See [06 — Professional Experience Collaboration & Regulatory Boundaries](../06_professional_experience_collaboration.md).\n\n## Canonical roughstone-driven registers
+## Contributor identity and regulatory boundary
+
+Use **Professional Experience Contributor** as the neutral public collaboration description. Keep Roughstone Provider as an internal project-level role. Record Experience Rights Holder and Experience Development Collaborator separately. Professional Experience Capital is an internal investment-theory term only; do not use Capital Partner as a public recruitment title. Any separate equity, cash investment, fund, pooled-return or securities-related arrangement requires transaction-specific Hong Kong regulatory review. See [06 — Professional Experience Collaboration & Regulatory Boundaries](../06_professional_experience_collaboration.md).
+
+## Canonical roughstone-driven registers
 
 - `roughstone_register.csv` — one row per discovered human professional-experience roughstone.
 - `experience_asset_register.csv` — one row per engineered/validated experience asset with provenance and rights references.

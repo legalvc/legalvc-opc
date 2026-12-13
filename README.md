@@ -71,7 +71,7 @@ LegalVC 对外使用 **Professional Experience Contributor（专业经验贡献�
 
 LegalVC OPC 在香港运营。任何单独的股权、现金投资、证券交易、基金、集合投资、汇集收益或合伙式利润参与安排，都必须根据实际业务活动、资金和资产流向、管理控制权、参与者权利和公开宣传方式进行香港及其他相关司法辖区的法律监管审查。名称或免责声明不能替代对实际结构的审查。详见 LegalVC-OS PR #2 的 [Professional Experience Collaboration & Regulatory Boundaries](https://github.com/legalvc/legalvc-opc/blob/build/legalvc-opc-operating-system/operating-system/06_professional_experience_collaboration.md)。
 
-## AI-native 价值转化
+- [LegalVC Professional Experience Collaboration Programme](https://legalvc.github.io/legalvc-opc/insights/roughstone-partner-program.html) — 对外专业经验合作计划，使用 Professional Experience Contributor 作为通用合作描述。\n\n## AI-native 价值转化
 
 AI-native 不是给传统法律服务简单增加聊天界面，也不是把人工咨询逐项搬进软件。经过授权和工程化的法律专业经验成为产品运行的核心能力，客户通过产品直接完成具体任务；专家重点参与经验贡献、复杂判断、质量验证和例外处理。
 

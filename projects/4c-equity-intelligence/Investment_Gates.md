@@ -101,3 +101,8 @@ G0 may be submitted for a separate approval, capped at ¥40,000. No expenditure 
 Before G1, document the candidate professional experience package, contributors and rights holders; distinguish historical 4C model rights from source-material rights; secure adequate development rights or approve a genuinely independent clean-room route; and evaluate the experience against task-specific criteria. No commercial promise overrides a rights blocker.
 
 Before G2, LiLabs must produce a reviewed Experience Asset Pack, product scope, deterministic calculation specification and baseline evaluation set. Before G3, the MVP must pass agreed quality, security, privacy and escalation checks. Paid pilot and unit economics evidence are required before scaling.
+
+
+## Portfolio placement (2026-12-13)
+
+4C is assigned to **LegalVC A — Equity & Founder Governance** as its first priority roughstone sample. Reference IDs: `LVC-A`, `RS-4C-001`, `RP-4C-001`, and `PRD-4C-001`. The rights holder's agreement in principle to serve as roughstone provider is recorded separately from a full written development license and all source-material permissions. This portfolio assignment does not change L0 / CONDITIONAL PASS, the CNY 0 budget released, cumulative spend CNY 0, or the fact that the product has not been built.

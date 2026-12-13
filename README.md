@@ -67,9 +67,9 @@ AI-native 不是给传统法律服务简单增加聊天界面，也不是把人�
 
 ## 项目与方法论
 
-- [Legal Experience Investment Methodology](drafts/Legal_Experience_Investment_Methodology.md) — 方法论工作稿；PR #1 v1.4 待评审。
-- [LegalVC-OS](operating-system/README.md) — 原石驱动型投资操作系统；PR #2 v2.0 待评审。
-- [Investment 01 — 4C AI-native Equity Intelligence](projects/4c-equity-intelligence/README.md) — 投资方案已规划；执行状态为 L0 / CONDITIONAL PASS，尚未取得全部开发权利、批准预算或完成产品开发。
+- [Legal Experience Investment Methodology — PR #1 v1.4](https://github.com/legalvc/legalvc-opc/blob/draft/legal-experience-investment-methodology/drafts/Legal_Experience_Investment_Methodology.md) — 方法论工作稿；PR #1 v1.4 待评审。
+- [LegalVC-OS — PR #2 v2.0](https://github.com/legalvc/legalvc-opc/blob/build/legalvc-opc-operating-system/operating-system/README.md) — 原石驱动型投资操作系统；PR #2 v2.0 待评审。
+- [Investment 01 — 4C AI-native Equity Intelligence](https://github.com/legalvc/legalvc-opc/blob/build/legalvc-opc-operating-system/projects/4c-equity-intelligence/README.md) — 投资方案已规划；执行状态为 L0 / CONDITIONAL PASS，尚未取得全部开发权利、批准预算或完成产品开发。
 
 本仓库内容用于信息交流与研究讨论，不构成法律、税务、会计或投资建议，也不构成证券发行、基金募集、投资邀约或收益承诺。具体项目须根据适用司法辖区、主体、权利和监管要求审查。
 

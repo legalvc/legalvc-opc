@@ -35,7 +35,19 @@ LegalVC 的核心投资对象始终是 **Legal Experience（法律专业经验�
 9. **Customer data is not training data by default:** 客户数据、案件材料和个人信息不得自动进入经验资产或训练集。
 10. **Human accountability:** Agent 不拥有独立法律人格、专业签字权、投资决策权或对外承诺权。
 
-## 4. Organization and responsibility
+## 4. Portfolio architecture and responsibility
+
+LegalVC-OPC operates one investment platform and manages five initial internal thematic portfolios: LegalVC A–E. They are management and accounting dimensions, not separate legal entities or funds. The portfolio mandate, classification rules, management accounting and 4C allocation are defined in [05 — LegalVC A–E Portfolio Architecture](05_portfolio_architecture.md).
+
+- **LegalVC A:** Equity & Founder Governance — 4C is its first priority roughstone sample.
+- **LegalVC B:** Corporate Governance, Compliance & Regulation.
+- **LegalVC C:** Dispute Resolution & Risk Management.
+- **LegalVC D:** IP, Data & Technology.
+- **LegalVC E:** Sector-specific Legal Experience.
+
+Each roughstone has one primary portfolio; secondary links do not duplicate records or financial results. Each portfolio has an internal management ledger reconciled to the actual legal entity's books; this does not create a separate property pool, bank account or legal liability boundary.
+
+## 5. Organization and responsibility
 
 - **LegalVC (Investment OPC):** 发现、投资和组织原石；管理投资组合、权利路径、资源与阶段决策。
 - **LiLabs / 律钻工坊:** 专业经验工程化与 AI 产品化实践工坊；组织专家、工程师、Agents 和评测体系完成加工。
@@ -44,7 +56,7 @@ LegalVC 的核心投资对象始终是 **Legal Experience（法律专业经验�
 
 LegalVC 投资或取得特定开发权，不意味着取得贡献者全部知识、技能、一般专业能力或全部工作成果。历史材料权利与经验开发权必须分别核验。LiLabs 不等于分田 Labs。
 
-## 5. Two connected loops
+## 6. Two connected loops
 
 **Experience Investment Loop:** Discover Roughstone → Secure Development Rights → Evaluate Experience Asset → LiLabs Engineering → AI-native Productize → Product OPC (if justified) → Customer Usage & Revenue → Return Allocation → Reinvest.
 
@@ -52,7 +64,7 @@ LegalVC 投资或取得特定开发权，不意味着取得贡献者全部知识
 
 客户反馈只有在合法基础、授权范围、目的限制、最小化、必要脱敏和专业验证后，才可用于经验资产更新。两条闭环相连，但不得混淆投资权利与客户数据处理权限。
 
-## 6. Lifecycle and stage gates
+## 7. Lifecycle and stage gates
 
 | Stage | Purpose | Required exit artifact |
 |---|---|---|
@@ -66,21 +78,21 @@ LegalVC 投资或取得特定开发权，不意味着取得贡献者全部知识
 
 阶段可迭代、回退、暂停或终止。权利和合法来源是硬门槛，不能被商业潜力抵销。
 
-## 7. Canonical records
+## 8. Canonical records
 
-Roughstone Opportunity Record; Rights & Provenance Matrix; Roughstone Evaluation; Experience Profile; Experience Asset Register; Product Development Record; Product OPC Formation Record; Pilot Report; Investment Memo; Gate Decision Log.
+Portfolio Record; Roughstone Provider Record; Roughstone Opportunity Record; Rights & Provenance Matrix; Roughstone Evaluation; Experience Profile; Experience Asset Register; Product Development Record; Product OPC Formation Record; Pilot Report; Investment Memo; Gate Decision Log; Portfolio Management Ledger.
 
 仓库只保存获准的非敏感材料、模板、合成样本和决策元数据。客户资料、案件材料、个人信息、商业秘密、密码和未授权文件不得提交。
 
-## 8. Decision rights
+## 9. Decision rights
 
 Agent 可搜集、整理、分析和提出建议；Human Organizer 负责投资优先级、流程组织、资源建议和交付验收；权利结论须由适格权利主体确认并在必要时接受合格法律审查；专业内容由有资格的专家验证；合同、支出、产品发布和投资批准由依法有权的主体或人员作出。
 
-## 9. Weekly operating cadence
+## 10. Weekly operating cadence
 
 Monday: 原石机会筛选；Tuesday: 专家接触与经验重构；Wednesday: 权利和原石评价；Thursday: LiLabs 工程化与评测；Friday: 客户证据、经济性和 Gate 决策。暂停或终止是有效决策。
 
-## 10. Repository map
+## 11. Repository map
 
 - `01_roughstone_investment.md`: 原石驱动投资原则。
 - `02_experience_rights_and_provenance.md`: 权利和来源治理。
@@ -93,7 +105,7 @@ Monday: 原石机会筛选；Tuesday: 专家接触与经验重构；Wednesday: �
 - `registers/`: portfolio, roughstone, provider, asset, product and decision registers.
 - `projects/4c-equity-intelligence/`: Investment 01.
 
-## 11. Implementation policy
+## 12. Implementation policy
 
 LegalVC-OS 继续采用文档驱动方式。不要在流程和字段经实际项目验证前开发内部 SaaS Workbench。Codex 是 LegalVC 内部工程执行工具；面向客户的 Legal Agent 是承载授权专业经验的产品能力，二者权限、数据和评测边界分离。
 

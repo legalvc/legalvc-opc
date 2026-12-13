@@ -1,10 +1,10 @@
-# Roughstone Provider / Partner Record
+# Professional Experience Contributor / Roughstone Provider Project Record
 
-- Provider ID:
+- Provider ID (internal project code, e.g. RP-4C-001):\n- Public collaboration description (default: Professional Experience Contributor; do not imply shareholder/investor/partner status):\n- Relationship status (introduced / interested / agreed in principle / written collaboration agreement / active / ended):\n- Separate investment, equity or pooled-return arrangement proposed? (no / yes - separate review required):\n- Hong Kong / other-jurisdiction regulatory review status:
 - Portfolio ID(s):
 - Project ID(s):
 - Provider name / organization:
-- Provider capacity (individual / firm / employer / rights holder / authorized representative):
+- Provider legal capacity (individual / firm / employer / rights holder / authorized representative / other):\n- Separate roles: experience contributor / Experience Rights Holder / Experience Development Collaborator / material custodian (identify each):
 - Relevant rights holders and other affected parties:
 - Consent status (interest / agreed in principle / written agreement / active / suspended / ended):
 - Date and evidence of consent:
@@ -31,4 +31,4 @@
 - Agreement status and repository reference:
 - Owner / next action / review date:
 
-**Control:** consent to provide experience is not, by itself, a full development license, assignment of source materials, permission to use client data, share issuance or registered capital contribution.
+**Control:** Professional Experience Contributor is a neutral collaboration description. Roughstone Provider is an internal project role. Neither label, nor consent to provide experience, is by itself a full development license, assignment of source materials, permission to use client data, shareholder/investor/partner status, share issuance or registered capital contribution. Any separate investment, securities, pooled-return or partnership-like arrangement must be assessed on its actual structure, especially under Hong Kong law.

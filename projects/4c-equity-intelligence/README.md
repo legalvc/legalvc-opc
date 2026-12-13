@@ -22,7 +22,8 @@ The new thesis is not continuation of the old service business and not a SaaS wr
 - **Portfolio priority:** First priority roughstone sample in LegalVC A.
 - **Project:** `LV-2026-001`.
 - **Roughstone record:** `RS-4C-001`.
-- **Internal Roughstone Provider record:** `RP-4C-001`.\n- **Public collaboration description:** Professional Experience Contributor, limited to the agreed scope and subject to documentation.
+- **Internal Roughstone Provider record:** `RP-4C-001`.
+- **Public collaboration description:** Professional Experience Contributor, limited to the agreed scope and subject to documentation.
 - **Product opportunity:** `PRD-4C-001`.
 
 The 4C rights holder has agreed in principle to participate in the professional-experience collaboration and to serve in the internal project-level Roughstone Provider role, as reported by the Human Organizer on 2026-12-13. The public-facing description may be Professional Experience Contributor, limited to the agreed scope. This records stated willingness only, not evidence that a full development license or all relevant permissions have been executed. Written confirmation, exact experience scope, provider capacity, historical-material rights, client/matter exclusions, product/commercial use, sublicensing, new asset ownership, and economic terms remain to be documented and verified.

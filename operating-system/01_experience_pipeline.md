@@ -1,195 +1,75 @@
-# Legal Experience Investment Pipeline
+# Roughstone-driven Experience Investment Pipeline
 
-Version: 1.0  
-Applies to: Every LegalVC experience opportunity  
-Owner: Human Organizer
+Version: 2.0 | Applies to every LegalVC professional experience opportunity | Owner: LegalVC / Human Organizer
 
-## Purpose
+## Investment sequence
 
-This pipeline prevents LegalVC-OPC from drifting into general legal-tech dealflow. Every opportunity must be anchored to a specific item of legal professional experience and a task where that experience matters.
-
-## Stage map
+Discover Roughstone → Secure Development Rights → Evaluate Experience Asset → LiLabs Engineering → AI-native Productization → Product OPC Formation (if justified) → Commercialization & Reinvestment.
 
 | Stage | Name | Core question | Exit decision |
 |---|---|---|---|
-| L0 | Opportunity | What professional experience and task have been observed? | Profile or close |
-| L1 | Experience Profile | What is the expert actually doing and judging? | Research, merge or close |
-| L2 | Value & Demand | Why is this experience valuable and who needs it? | Rights review, reframe or stop |
-| L3 | Rights & Provenance | Can it lawfully be used for this purpose? | Authorized scope, redesign or stop |
-| L4 | Experience Engineering | Can the judgment be represented and tested? | Asset pack, further research or stop |
-| L5 | AI-native Product & Customer | Can a product complete the target task and obtain real usage/payment? | Scale, iterate, partner or stop |
-| L6 | Investment & Return | What resources, rights and returns should LegalVC commit to? | Invest, license, incubate, monitor or exit |
+| R0 | Discover Roughstone | What human professional experience exists, who formed it, and in which real situations? | Record, research, hold or close |
+| R1 | Rights & Provenance | Who may contribute, access, extract, develop, use and commercialize which parts? | Authorized scope, clean-room redesign or stop |
+| R2 | Roughstone Evaluation | Is the experience distinctive, authentic, extractable, verifiable, reusable and commercially relevant? | Engineer, research further or stop |
+| R3 | LiLabs Engineering | Can expert judgment be represented, tested and maintained without losing context? | Asset pack, redesign or stop |
+| R4 | AI-native Productization | Can an authorized product complete a bounded customer task safely and economically? | Pilot, iterate, partner or stop |
+| R5 | Product OPC Decision | Is a separate operating entity justified by maturity, contracts, liability, revenue or governance? | Form, defer or operate otherwise |
+| R6 | Commercialization & Reinvestment | Are usage, payment, unit economics and return allocation evidenced? | Scale, iterate, hold or exit |
 
-## L0 — Opportunity
+## R0 — Discover Roughstone
 
-### Required information
-- Project ID and short title.
-- Source and date of discovery.
-- Legal task / customer problem.
-- Experience holder / contributor, if known.
-- Why expertise rather than generic legal information may matter.
-- Initial customer / buyer hypothesis.
-- Known rights, confidentiality or data constraints.
-- Next smallest validation action.
+Record the expert/team, practice context, real-world interactions, repeated tasks, knowledge, cognition, judgment, problem-solving methods, successful/failed/exceptional outcomes, potential contributors and validators, task and buyer hypotheses, evidence source, confidentiality flags and next low-risk action.
 
-### Pass condition
-The opportunity describes a concrete task, a plausible experience source and an observable problem. A broad label such as “AI for law firms” is insufficient.
+A roughstone is not a document collection. Files and cases may be carriers or evidence; the core asset is experience and judgment formed through practice. Do not request restricted files before an approved rights and data protocol.
 
-### Stop / hold
-Close or park if no specific task or experience can be identified after initial screening.
+**Exit:** Roughstone Opportunity Record.
 
-## L1 — Experience Profile
+## R1 — Rights & Provenance
 
-Interview or observe the professional work. Separate:
-- inputs and factual context;
-- issue spotting;
-- professional judgment;
-- decision options and trade-offs;
-- action sequence;
-- outputs and quality criteria;
-- exceptions and escalation points;
-- evidence of outcomes.
+Map the contributor, experience holder, source-material custodian, employer, firm, client, counterparty and third parties. Separately verify authority for interview/observation, extraction, structuring, evaluation, model/software development, product use, commercialization, sublicensing, derivatives, term, territory, retention, deletion, revocation and exit.
 
-Do not infer rights from an expert's possession of a document or involvement in a matter.
+Permission to interview is not permission to inspect files. Access to files is not permission to extract know-how, train, commercialize or sublicense. General knowledge and skills do not automatically become project property.
 
-**Exit artifact:** completed Experience Profile (template 03).
+**Hard gate:** no restricted ingestion or use without lawful basis and required permissions. A clean-room route must be genuinely independent and cannot carry over restricted confidential information or protected source material.
 
-## L2 — Value & Demand
+**Exit:** Rights & Provenance Matrix.
 
-### Experience value
-- Importance and consequence of the task.
-- Frequency and repeatability.
-- Scarcity and difficulty of acquiring the judgment.
-- Outcomes attributable to the experience.
-- Transferability to other similar situations.
-- Change rate / obsolescence risk.
-- Error cost and feasible human controls.
+## R2 — Roughstone Evaluation
 
-### Customer demand
-- User, buyer, budget holder and procurement route.
-- Existing alternative and its total cost.
-- Task frequency, time and failure costs.
-- Evidence of actual workarounds, purchasing or willingness to pay.
-- Product adoption barriers and integration needs.
+Rights and lawful source are pass/fail prerequisites. Then evaluate rarity, authenticity, extractability, verifiability, reusability, task relevance, engineering potential, commercial path and maintainability. Assess sufficiency relative to a target task, not document count.
 
-### Required evidence labels
-Mark every important statement as one of:
-- **F — Fact:** supported by a verifiable primary source.
-- **P — Party claim:** reported by a project, expert, customer or partner.
-- **H — Hypothesis:** not yet tested.
-- **I — Inference:** analytical conclusion derived from other evidence.
-- **R — Result:** verified behavior or measurable outcome.
+Separate legal rules, facts, professional judgment, customer preferences, business objectives and AI suggestions. Preserve conditions, uncertainty, failure modes, exceptions and escalation triggers. Do not universalize one expert's preference without validation.
 
-**Exit artifact:** Value & Demand Assessment.
+Customer task, user, buyer, budget, frequency, substitutes and willingness to pay are assessed in parallel; roughstone-first is not market-blind.
 
-## L3 — Rights & Provenance
+**Exit:** Roughstone Evaluation + Experience Profile + investment recommendation.
 
-Complete the Rights & Provenance Matrix before using source material in a product, model, retrieval system, test dataset, marketing asset or customer deliverable.
+## R3 — LiLabs Engineering
 
-Minimum checks:
-- identity and authority of each rights holder;
-- pre-existing know-how vs institution-owned work product;
-- client/matter confidentiality and professional duties;
-- copyright, database rights, trade secrets and third-party materials;
-- personal data and lawful processing basis;
-- permitted purposes: interview, internal research, retrieval, inference, evaluation, model training, product delivery, demonstration, marketing, sublicensing;
-- territory, term, customer segment, retention, deletion, revocation and derivative work;
-- ownership and licensing of newly developed assets.
+LiLabs / 律钻工坊 brings together legal experts, human engineers, AI Agents and professional evaluation. Convert the roughstone into a task/context model, provenance-linked Experience Profile, domain concepts, judgment points, decision rules, Skills, workflow/state model, input/output schemas, exceptions, synthetic/authorized tests, quality rubric and maintenance plan.
 
-**Hard gate:** If required rights cannot be established, do not ingest or use the restricted material. Redesign the work using public, synthetic or independently created material only where that clean-room route is itself lawful and properly documented.
+Deterministic calculations must use tested code. Human engineering effort may reduce as tooling matures; expert judgment, quality governance and legal accountability remain.
 
-## L4 — Experience Engineering
+**Exit:** Experience Asset Pack + evaluation baseline + Product Development Record.
 
-Define the customer task before selecting the model or tool.
+## R4 — AI-native Productization
 
-### Experience Asset Pack
-1. Task definition and boundaries.
-2. Experience Profile and source references.
-3. Domain concepts and entities.
-4. Judgment points and decision rules.
-5. Input requirements and data schema.
-6. Workflow / state transitions.
-7. Output schema and quality rubric.
-8. Exceptions, refusal and escalation rules.
-9. Test cases, expected results and evaluator notes.
-10. Version, rights and maintenance record.
+Build a product around a defined customer task, using appropriate retrieval, Agents, tools, deterministic computation and human review. Require scoped use and prohibited-use definitions, representative and edge-case evals, source traceability, least privilege, tenant isolation, data minimization, escalation, per-task quality/latency/cost and customer evidence. A demo is not reliability or product-market-fit proof.
 
-### Engineering principles
-- Deterministic computations must use tested code.
-- LLMs may interpret context, ask questions, explain and draft within their scope.
-- Every material output should retain provenance to permitted sources.
-- Use least privilege, tenant separation and data minimization.
-- Build evals before broadening product scope.
-- A demo is not proof of reliability.
+**Exit:** Product Evaluation Record + Pilot Report.
 
-**Exit artifact:** Experience Asset Pack, prototype and evaluation baseline.
+## R5 — Product OPC Decision
 
-## L5 — AI-native Product & Customer Validation
+LegalVC itself is the investment OPC. A Product OPC is optional and post-maturity. Compare operation within LegalVC, contractual project/license, partner operation and a dedicated Product OPC. Document contracts, revenue, liability, financing, governance, background rights, developed assets, contributor economics, LiLabs scope, customer data roles, termination and exit. Do not create an entity for every roughstone or product.
 
-Test three things independently:
-1. **Professional validity:** Does the system reflect the expert's validated approach within the stated scope?
-2. **Task utility:** Can the intended customer complete a real task with acceptable effort and outcome?
-3. **Commercial behavior:** Does the customer use, pay, reuse, renew or expand?
+**Exit:** Product OPC Formation Record or documented no-formation decision.
 
-### Product release criteria
-- documented target task and prohibited use;
-- acceptable performance on representative and edge-case evals;
-- no unresolved critical failure in the intended use scope;
-- functional human escalation;
-- privacy, security and access control review;
-- cost and latency measured per task;
-- customer-facing limitations and support route;
-- versioned release and rollback path.
+## R6 — Commercialization & Reinvestment
 
-### Commercial evidence hierarchy
-Intent → scheduled pilot → completed use → signed paid scope → cash collected → repeat usage → renewal / expansion.
+Track completed tasks, professional quality, customer effort, paid scope, cash collected, repeat usage, retention, expansion, gross margin, human review cost, support burden and incidents. Allocate returns according to signed agreements. Customer data and matter materials do not automatically become experience assets or training data.
 
-Do not report intent or a free demo as revenue validation.
-
-**Exit artifact:** Product Evaluation Record + Pilot Report.
-
-## L6 — Investment & Return
-
-The Human Organizer prepares an Investment Memo covering:
-- core experience being invested in;
-- evidence and remaining unknowns;
-- rights acquired or still required;
-- product and customer evidence;
-- cash, time, technology and external resources to be committed;
-- legal vehicle / contract structure;
-- revenue and rights allocation;
-- milestones, stop conditions and exit / data disposition.
-
-### Available decisions
-- Invest / incubate.
-- License / co-develop.
-- Paid research or engineering project.
-- Commercial partnership.
-- Continue validation without new capital.
-- Monitor / hold.
-- Stop / exit.
-
-Not every form of resource allocation is a financial investment. The legal nature and consideration must be recorded accurately.
-
-## Gate decision record
-
-For each stage transition, record:
-- Project ID and stage.
-- Date and decision owner.
-- Evidence reviewed.
-- Decision: Pass / Conditional Pass / Hold / Stop.
-- Unresolved conditions.
-- Budget released and cost code, if any.
-- Next owner, deliverable and due date.
-- Reason for decision and dissenting view, if any.
+**Exit:** Pilot Report + Investment Memo + Gate Decision.
 
 ## Universal stop conditions
 
-Stop or suspend the affected activity if:
-- core rights / authority cannot be established;
-- confidential or personal data is being used outside its permitted scope;
-- there is no defensible professional quality standard;
-- serious or repeated high-impact errors remain uncontrolled;
-- customer demand is not evidenced after the agreed test;
-- unit economics cannot plausibly improve within a defined iteration budget;
-- project rights, liabilities or revenue allocation cannot be clearly contracted.
+Stop or suspend if source authority or rights cannot be established; confidential/personal data is used outside permitted scope; professional quality cannot be validated; high-impact errors remain uncontrolled; customer evidence fails the agreed test; economics lack a plausible path within the capped iteration budget; or rights, liabilities and revenue allocation cannot be clearly contracted.

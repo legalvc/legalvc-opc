@@ -1,10 +1,15 @@
 # Professional Experience Contributor / Roughstone Provider Project Record
 
-- Provider ID (internal project code, e.g. RP-4C-001):\n- Public collaboration description (default: Professional Experience Contributor; do not imply shareholder/investor/partner status):\n- Relationship status (introduced / interested / agreed in principle / written collaboration agreement / active / ended):\n- Separate investment, equity or pooled-return arrangement proposed? (no / yes - separate review required):\n- Hong Kong / other-jurisdiction regulatory review status:
+- Provider ID (internal project code, e.g. RP-4C-001):
+- Public collaboration description (default: Professional Experience Contributor; do not imply shareholder/investor/partner status):
+- Relationship status (introduced / interested / agreed in principle / written collaboration agreement / active / ended):
+- Separate investment, equity or pooled-return arrangement proposed? (no / yes - separate review required):
+- Hong Kong / other-jurisdiction regulatory review status:
 - Portfolio ID(s):
 - Project ID(s):
 - Provider name / organization:
-- Provider legal capacity (individual / firm / employer / rights holder / authorized representative / other):\n- Separate roles: experience contributor / Experience Rights Holder / Experience Development Collaborator / material custodian (identify each):
+- Provider legal capacity (individual / firm / employer / rights holder / authorized representative / other):
+- Separate roles: experience contributor / Experience Rights Holder / Experience Development Collaborator / material custodian (identify each):
 - Relevant rights holders and other affected parties:
 - Consent status (interest / agreed in principle / written agreement / active / suspended / ended):
 - Date and evidence of consent:

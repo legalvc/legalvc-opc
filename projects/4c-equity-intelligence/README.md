@@ -1,128 +1,86 @@
-# Pilot 01 — 4C AI-native Equity Intelligence
+# Investment 01 — 4C AI-native Equity Intelligence
 
-> Working title only. External use of the 4C name, model, brand, source materials or historical cases is subject to rights and authorization review.
+> Working project title. External use of the 4C name, historical model, brand, source materials or cases remains subject to rights and authorization review.
 
 Project ID: LV-2026-001  
-Status: L0 / Conditional Pass  
-Owner: Human Organizer  
-Investment thesis: Legal Experience → AI-native Equity Intelligence
+Investment Thesis Status: **PLANNED**  
+Execution Gate Status: **L0 / CONDITIONAL PASS**  
+Owner: LegalVC / Human Organizer  
+Investment thesis: Legal Experience Roughstone → AI-native Equity Intelligence
 
-## 1. Why this project
+## 1. Investment thesis is planned; execution remains gated
 
-The 2018 法务VC 4C 股权法律服务实践 is the first historical case selected to test the LegalVC-OPC Operating System. It provides a documented historical path in which equity-related professional experience was articulated through a dynamic equity model and delivered through traditional advisory and legal-service products.
+The investment plan for 4C AI-native Equity Intelligence is completed at the thesis and planning level. This does not mean development rights have been secured, G0 expenditure approved, a customer confirmed or an application built.
 
-The new project is not a continuation of the old service business and not a simple software wrapper around human consulting. It is a new investment hypothesis: re-identify the underlying equity-design legal experience, verify its source and use rights, engineer it into testable experience assets, and develop an AI-native product that lets founders directly complete a defined equity-design task.
+The 2018 法务VC 4C 股权法律服务 practice is a historical lead for discovering a possible equity-design professional experience roughstone. It is historical evidence of a practice and service model, not audited financial proof, current operating data or authorization to reuse the old model, name, brand, confidential materials or client cases.
 
-**The historical 4C model and the new AI-native product are not assumed to be the same asset, nor is any license, ownership or affiliation presumed.**
+The new thesis is not continuation of the old service business and not a SaaS wrapper around traditional consulting. It is a planned investment in professional experience, subject to rights, provenance, evaluation and product validation.
 
-## 2. Core experience hypothesis
+## 2. Candidate roughstone
 
-Candidate experience domains to investigate:
-- identifying founder, co-founder, core employee and investor roles;
-- structuring contribution, cash / non-cash input and future commitment information;
-- reasoning about initial equity allocation and incentive pools;
-- explaining control and governance implications;
-- modeling financing dilution and future changes;
-- identifying departures, vesting, buyback and dispute scenarios;
-- recognizing when a standard model is not suitable and professional escalation is required.
+Candidate experience concerns how equity-design professionals help founding teams reason about initial equity structure: eliciting context; assessing roles, contributions and commitments; considering incentives, vesting and dilution; comparing scenarios; identifying governance risks; explaining trade-offs; and recognizing exceptions.
 
-These are research hypotheses derived from the historical case context, not verified rules or an assertion that the historical model contains each capability.
+These are candidate experience dimensions, not a claim that the historical 4C model contained each element or that any proprietary method is authorized. Historical model rights and historical materials rights must be separately verified.
 
-## 3. First customer task
+## 3. Candidate experience package and rights
 
-**A founding team wants to explore and compare initial equity-structure scenarios using structured information about team roles, contributions, commitments and plans.**
+The initial package should describe expert/practice source, contributor relationships, candidate task, judgment points, rationale, assumptions, counterexamples, failures, legal/business distinctions, escalation boundaries, permitted source materials and rights to interview, extract, structure, test, build, use, commercialize and sublicense. It must also define output ownership, contributor compensation, revenue allocation and exit treatment.
 
-The first release should help users:
-1. provide structured team and company information;
-2. answer necessary follow-up questions;
-3. view several transparent allocation scenarios;
-4. inspect dilution and pool calculations;
-5. understand assumptions, trade-offs and unresolved issues;
-6. export a structured discussion report for review.
+If rights to the historical 4C model or materials cannot be secured, any clean-room route must be genuinely independent and must not use restricted confidential or proprietary source material. No rights are presumed.
 
-The product should not claim to autonomously provide a final legal opinion, choose the legally correct allocation, execute a cap-table change or replace qualified professional review.
+## 4. First product task
 
-## 4. Target users and buyers
+The planned MVP helps a founding team explore and compare initial equity-structure scenarios. Inputs may include participant roles, contributions, commitments and explicit assumptions. The product may provide deterministic calculations, side-by-side comparison, explanation of assumptions and an exportable report.
 
-Initial hypotheses:
-- users: startup founders and co-founder teams;
-- buyers: founders, incubators, accelerators or startup service providers;
-- validators: experienced equity lawyers, corporate counsel and other qualified professionals;
-- initial channel partners: entrepreneurship support organizations and professional networks.
+It must not claim to issue an automatic legal opinion, determine one uniquely correct allocation, modify official shareholder registration or replace qualified professionals. Tax, securities, active disputes, complex vesting/leaver, cross-border and other high-risk issues require escalation.
 
-Validate the actual buyer, budget owner and purchasing process before settling pricing.
+## 5. LiLabs engineering plan
 
-## 5. Product principle
+LiLabs / 律钻工坊 is the engineering workshop for authorized experience extraction, Experience Profile, decision models, Skills, workflows, synthetic eval cases, professional review and productization. Human experts validate professional substance; engineers build deterministic and software components; Agents assist scoped extraction and execution; evaluators test quality, edge cases and escalation.
 
-**AI-native by task, not by label.** The system must directly complete an end-to-end customer task with controlled quality. It is not successful merely because it has a chat interface or generates a polished report.
+Codex is the internal engineering execution tool. It is not the customer-facing Legal Agent product.
 
-Use:
-- conversational intake and missing-information detection;
-- explicit experience assets and rule provenance;
-- deterministic, testable computation for shares and dilution;
-- LLM-assisted explanation and document drafting within a defined scope;
-- professional review and escalation for legal judgment, special structures or high-risk events.
+## 6. Product OPC decision
 
-## 6. Current gate and permitted work
+No independent Product OPC is presumed at the planning stage. Once product, customer contracts, revenue, delivery obligations, liability, governance and financing needs are evidenced, compare operation within LegalVC, contractual/partner operation and a dedicated Product OPC. Form only when justified.
 
-L0 is conditionally passed for discovery only.
+## 7. Current execution gate and permitted work
 
-Permitted:
-- research using public, lawfully accessible information;
-- interviews without requesting confidential matter files;
-- synthetic scenario design;
-- customer problem and willingness-to-pay discovery;
-- mapping historical claims to open questions.
+L0 is conditionally passed for discovery only. Permitted: low-risk public research, non-confidential interviews with clear participation terms, synthetic scenarios and independent task discovery.
 
-Not yet permitted:
-- using original 4C materials, non-public models, source documents or customer cases without documented authorization;
-- using 法务VC / 4C brand assets in external commercial product claims without rights clearance;
-- training or indexing customer / client materials;
-- presenting historical media claims as audited current performance;
-- publicly launching an AI product as the licensed or official 4C product.
+Not permitted without a new gate and verified authority: use of old 4C proprietary model/brand/restricted materials; ingestion of client files, matter records, personal data or trade secrets; model training or product development using unapproved assets; claims that old rights, customer endorsement or commercial relationships have transferred.
 
-## 7. Initial stage plan
+**Budget released: CNY 0. Cumulative spend recorded: CNY 0.** G0 ceiling of CNY 40,000 is a proposed cap, not spending authority. No G1–G3 capital is approved.
 
-| Gate | Work | Release ceiling (CNY) | Exit evidence |
-|---|---|---:|---|
-| G0 / L0-L2 | Rights path, experience-holder interviews, customer discovery | 40,000 | Preliminary rights path + task demand evidence |
-| G1 / L3-L4 | Experience extraction, asset pack, product spec and evaluation set | 50,000 | Authorized assets / independent clean-room basis + reviewed experience model |
-| G2 / L4-L5 | Codex-first MVP development | 85,000 | Working product + passing agreed evals |
-| G3 / L5 | QA, security review and paid customer pilots | 30,000 | Customer task use, payment evidence and unit-cost data |
-| Reserve | Organizer-approved contingency | 15,000 | Written change approval |
-| **Maximum** | Stage-gated pilot envelope | **220,000** | No automatic release of later gates |
+## 8. Budget envelope (ceilings, not approvals)
 
-These are planning ceilings from the Codex-first proposal, not a commitment to spend. The first request is only G0; later releases require new gate decisions. If rights to the historical model cannot be established, the project must either stop that path or undertake an independently designed clean-room experience study with no unauthorized use of restricted source material.
+| Gate | Work package | Maximum ceiling (CNY) |
+|---|---|---:|
+| G0 | Rights path, expert access and customer discovery | 40,000 |
+| G1 | Experience engineering and asset package | 50,000 |
+| G2 | Codex MVP development | 85,000 |
+| G3 | QA, security and controlled pilot | 30,000 |
+| Reserve | Only by separate approval | 15,000 |
+| **Total proposed envelope** |  | **220,000** |
 
-## 8. Success criteria
+Each subsequent gate requires evidence, a written decision and authorization by the legally empowered person/entity. This envelope is not an approved commitment.
 
-For the first pilot:
-- source and authority path documented;
-- a bounded, expert-reviewed Experience Asset Pack exists;
-- product completes the agreed founding-team equity exploration workflow;
-- deterministic calculations pass a professional test suite;
-- critical failure modes and escalation rules are documented;
-- 1–2 real pilot customers complete the workflow;
-- at least one paid engagement is sought as a minimum commercial signal; a stronger target is two paid engagements;
-- model, tool, human-review, support and acquisition costs are measured;
-- contributor rights and product economics are contractually defined.
+## 9. Pilot hypotheses
 
-The pilot is not deemed successful solely because the MVP ships.
+Potential first cohort: 1–2 founding teams. Discovery plan: 5–8 founders/buyers, 2–3 equity lawyers and 1–2 incubator/accelerator operators. These are research targets only; no customer is confirmed. Test task completion, professional acceptance, deterministic calculation accuracy, escalation behavior, willingness to pay and per-task economics.
 
-## 9. Project records
+## 10. Project records
 
-- Experience Profile: ../../operating-system/templates/03_experience_profile.md
-- Rights Matrix: ../../operating-system/templates/04_rights_and_provenance_matrix.md
-- Product Evaluation: ../../operating-system/templates/05_product_evaluation_record.md
-- Pilot Report: ../../operating-system/templates/07_pilot_report.md
-- Investment Memo and Gate Decision: ../../operating-system/templates/06_investment_memo_and_gate_decision.md
-- Architecture: Product_Architecture.md
-- Experience Asset Inventory: Experience_Assets.md
-- Pilot Plan: Customer_Pilot_Plan.md
-- Codex Development Plan: Codex_Development_Plan.md
+- Experience Asset Inventory
+- Product Architecture
+- Customer Pilot Plan
+- Codex Development Plan
+- Investment Gates
+- Roughstone Opportunity, Rights & Provenance and Roughstone Evaluation templates under `operating-system/templates/`
 
-## 10. Decision log
+## 11. Decision log
 
-| Date | Stage | Decision | Note |
+| Date | Dimension | Status / decision | Note |
 |---|---|---|---|
-| 2026-11-21 | L0 | Conditional Pass | Discovery may proceed; rights and customer demand remain unverified; no restricted source material may be used. |
+| 2026-11-21 | Execution gate | L0 / Conditional Pass | Discovery only; rights and customer demand unverified; no restricted materials. |
+| 2026-12-13 | Investment thesis | PLANNED | Investment plan defined; not rights clearance, spend approval or built product. |

@@ -22,12 +22,12 @@ The new thesis is not continuation of the old service business and not a SaaS wr
 - **Portfolio priority:** First priority roughstone sample in LegalVC A.
 - **Project:** `LV-2026-001`.
 - **Roughstone record:** `RS-4C-001`.
-- **Provider record:** `RP-4C-001`.
+- **Internal Roughstone Provider record:** `RP-4C-001`.\n- **Public collaboration description:** Professional Experience Contributor, limited to the agreed scope and subject to documentation.
 - **Product opportunity:** `PRD-4C-001`.
 
-The 4C rights holder has agreed in principle to serve as a roughstone provider, as reported by the Human Organizer on 2026-12-13. This is a record of the provider's stated willingness, not evidence that a full development license or all relevant permissions have been executed. Written confirmation, exact experience scope, provider capacity, historical-material rights, client/matter exclusions, product/commercial use, sublicensing, new asset ownership, and economic terms remain to be documented and verified.
+The 4C rights holder has agreed in principle to participate in the professional-experience collaboration and to serve in the internal project-level Roughstone Provider role, as reported by the Human Organizer on 2026-12-13. The public-facing description may be Professional Experience Contributor, limited to the agreed scope. This records stated willingness only, not evidence that a full development license or all relevant permissions have been executed. Written confirmation, exact experience scope, provider capacity, historical-material rights, client/matter exclusions, product/commercial use, sublicensing, new asset ownership, and economic terms remain to be documented and verified.
 
-LegalVC A–E are internal management portfolios within LegalVC-OPC. They are not separate legal entities or funds. The 4C assignment does not change the existing execution gate, rights restrictions, budget released or product-development status.
+LegalVC A–E are internal management portfolios within LegalVC-OPC. They are not separate legal entities or funds. The 4C assignment does not change the existing execution gate, rights restrictions, budget released or product-development status. No shareholder, investment, capital contribution or company-law partnership status is inferred from the contributor description; any separate arrangement requires its own documentation and Hong Kong regulatory review where relevant.
 
 ## 2. Candidate roughstone
 

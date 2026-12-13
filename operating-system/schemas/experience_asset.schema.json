@@ -219,6 +219,37 @@
     "last_professional_review": {
       "type": "string",
       "format": "date"
+    },
+    "portfolio_id": {
+      "type": "string",
+      "enum": [
+        "LVC-A",
+        "LVC-B",
+        "LVC-C",
+        "LVC-D",
+        "LVC-E"
+      ]
+    },
+    "related_portfolio_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "LVC-A",
+          "LVC-B",
+          "LVC-C",
+          "LVC-D",
+          "LVC-E"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "provider_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
     }
   }
 }

@@ -98,7 +98,8 @@ Track cash capital separately from licenses, know-how, professional services, ti
 The public-facing programme uses **Professional Experience Contributor（专业经验贡献者）** as a neutral collaboration description. It does not make the contributor a shareholder, investor, company-law partner, fund partner, employee, contractor, licensee or rights holder by itself. **Professional Experience Capital（专业经验资本）** is an internal investment-theory term only; “Capital Partner” is not used as the public recruitment title.
 
 The internal project-level role **Roughstone Provider** is retained for traceability and project operations. For each relationship, separately identify and document:
-- public-facing collaboration description (Professional Experience Contributor), internal project role (Roughstone Provider), legal capacity, identity and authority;\n- identity and capacity of each Experience Rights Holder, material custodian, employer, client, firm and relevant third party;
+- public-facing collaboration description (Professional Experience Contributor), internal project role (Roughstone Provider), legal capacity, identity and authority;
+- identity and capacity of each Experience Rights Holder, material custodian, employer, client, firm and relevant third party;
 - the specific experience offered and its provenance;
 - permitted interview, observation, extraction, structuring, evaluation, engineering, product and commercial uses;
 - excluded source materials and prohibited uses;

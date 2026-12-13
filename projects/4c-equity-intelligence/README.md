@@ -84,12 +84,16 @@ Potential first cohort: 1–2 founding teams. Discovery plan: 5–8 founders/buy
 
 ## 10. Project records
 
+- [LegalVC A–E Portfolio Architecture](../../operating-system/05_portfolio_architecture.md)
+- [Portfolio Record](../../operating-system/registers/portfolio_register.csv)
+- [Roughstone Provider Register](../../operating-system/registers/roughstone_provider_register.csv)
+- [Roughstone Register](../../operating-system/registers/roughstone_register.csv)
 - Experience Asset Inventory
 - Product Architecture
 - Customer Pilot Plan
 - Codex Development Plan
 - Investment Gates
-- Roughstone Opportunity, Rights & Provenance and Roughstone Evaluation templates under `operating-system/templates/`
+- Roughstone Provider, Opportunity, Rights & Provenance and Evaluation templates under `operating-system/templates/`
 
 ## 11. Decision log
 

@@ -17,6 +17,12 @@ Templates create consistent, reviewable records. Copy each into the relevant pro
 | roughstone_partner_record.md | Record the public contributor description, internal roughstone-provider role, legal capacity, rights scope, economics and any separate regulatory review | R0–R1 |
 | portfolio_management_ledger.csv | Track internal portfolio budgets, costs, revenue and allocations | Portfolio level |
 
+## Legal documents
+
+Operational records do not replace signed legal agreements. The collaboration legal-document suite is maintained in [../legal/](../legal/README.md) and includes the Term Sheet, Master Collaboration Agreement, Experience Development Licence, Project Work Order & Economics Schedule, and Confidentiality, Data & AI Schedule.
+
+The Rights & Provenance Matrix is an evidence and approval record; it does not itself grant a licence, transfer ownership or authorize a use.
+
 See [Professional Experience Collaboration & Regulatory Boundaries](../06_professional_experience_collaboration.md) for contributor naming, rights roles and Hong Kong regulatory screening.
 
 ## Completion rules

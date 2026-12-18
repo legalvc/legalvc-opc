@@ -9,7 +9,7 @@
 
 This diagram describes the operating architecture within LegalVC's broader organization-level design. See [AI-native LegalVC — Architecture v1.0](../architecture/ai-native-legalvc-architecture.svg) for the organization and investment architecture, and the [architecture index](../architecture/README.md) for the hierarchy.
 
-Version: 2.1  
+Version: 2.2  
 Status: Internal operating framework; project decisions remain subject to evidence, rights and approval gates  
 Owner: LegalVC / Human Organizer  
 Pilot 01: 4C AI-native Equity Intelligence
@@ -59,13 +59,14 @@ The public collaboration programme is **LegalVC Professional Experience Collabor
 
 Distinguish the contributor, Experience Rights Holder, Experience Development Collaborator and internal project-level Roughstone Provider. **Professional Experience Capital（专业经验资本）** remains an internal investment-theory term only; do not use “Capital Partner” as the public programme name. Keep provider IDs such as RP-4C-001 for internal traceability.
 
-Any separate cash investment, equity issuance, profit participation or pooled-return arrangement requires its own legal and regulatory assessment. Because LegalVC OPC operates in Hong Kong, assess the real activity, cash flows, pooling, control, public representations and any SFC / collective-investment / partnership implications before implementation or promotion. Names and disclaimers do not determine regulatory treatment. See [06 — Professional Experience Collaboration & Regulatory Boundaries](06_professional_experience_collaboration.md).
+For arrangements entered into or carried out in Hong Kong by the relevant LegalVC legal entity, assess the actual activity, rights, cash flows, pooling, control, public representations and any SFC / collective-investment / partnership implications before implementation or promotion. LegalVC-OPC is the operating model, not a separate regulated or contracting entity. Names and disclaimers do not determine regulatory treatment. See [06 — Professional Experience Collaboration & Regulatory Boundaries](06_professional_experience_collaboration.md).
 
 ## 6. Organization and responsibility
 
-- **LegalVC (Investment OPC):** 发现、投资和组织原石；管理投资组合、权利路径、资源与阶段决策。
-- **LiLabs / 律钻工坊:** 专业经验工程化与 AI 产品化实践工坊；组织专家、工程师、Agents 和评测体系完成加工。
-- **Product OPC:** 可选的后置经营主体，负责特定产品运营、客户合同、交付、收入、风险和责任。
+- **LegalVC:** 组织及法律/所有权主体；以 OPC 方式运行投资组织，负责发现、投资和组织原石，管理投资组合、权利路径、资源与阶段决策。具体签约时必须使用其实际登记的法律实体全称及登记资料。
+- **LegalVC-OPC:** LegalVC 的 OPC 运营模式及操作系统，不是独立组织或法律实体。
+- **LiLabs / 律钻工坊:** 专业经验工程化与 AI 产品化实践工坊；组织专家、工程师、Agents 和评测体系完成加工，不因承担工程工作而自动取得原石权利。
+- **Product OPC:** 可选的后置经营主体，负责特定产品运营、客户合同、交付、收入、风险和责任；其成立及权利承接须另行决策和书面安排。
 - **Professional Experience Contributors / Experience Rights Holders:** 律师、法务、专家、律所或团队等经验贡献者/持有人；其贡献、权利和收益须分别约定。
 
 LegalVC 投资或取得特定开发权，不意味着取得贡献者全部知识、技能、一般专业能力或全部工作成果。历史材料权利与经验开发权必须分别核验。LiLabs 不等于分田 Labs。
@@ -92,9 +93,11 @@ LegalVC 投资或取得特定开发权，不意味着取得贡献者全部知识
 
 阶段可迭代、回退、暂停或终止。权利和合法来源是硬门槛，不能被商业潜力抵销。
 
-## 9. Canonical records
+## 9. Canonical records and legal documents
 
-Portfolio Record; Roughstone Provider Record; Roughstone Opportunity Record; Rights & Provenance Matrix; Roughstone Evaluation; Experience Profile; Experience Asset Register; Product Development Record; Product OPC Formation Record; Pilot Report; Investment Memo; Gate Decision Log; Portfolio Management Ledger.
+Operational records include Portfolio Record; Roughstone Provider Record; Roughstone Opportunity Record; Rights & Provenance Matrix; Roughstone Evaluation; Experience Profile; Experience Asset Register; Product Development Record; Product OPC Formation Record; Pilot Report; Investment Memo; Gate Decision Log; Portfolio Management Ledger.
+
+The collaboration legal-document suite is maintained in [legal/](legal/README.md). It includes the Term Sheet, Master Collaboration Agreement, Experience Development Licence, Project Work Order & Economics Schedule, and Confidentiality, Data & AI Schedule. These documents implement the architecture; they do not create new organizational layers or legal persons.
 
 仓库只保存获准的非敏感材料、模板、合成样本和决策元数据。客户资料、案件材料、个人信息、商业秘密、密码和未授权文件不得提交。
 
@@ -113,6 +116,8 @@ Monday: 原石机会筛选；Tuesday: 专家接触与经验重构；Wednesday: �
 - `03_lilabs_engineering.md`: LiLabs 工程方法。
 - `04_product_opc_formation.md`: Product OPC 配置决策。
 - `05_portfolio_architecture.md`: LegalVC A–E 内部组合分类、治理和管理核算。
+- `06_professional_experience_collaboration.md`: 合作身份与监管边界。
+- `legal/`: 合作法律文件模板及其适用规则。
 - `01_experience_pipeline.md`: 投资流程。
 - `02_agent_team_charters.md`: 角色和权限。
 - `templates/`: reusable records, including portfolio and roughstone-provider records and contributor collaboration controls.

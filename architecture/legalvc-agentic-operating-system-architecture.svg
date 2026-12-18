@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="t d">
+<title id="t">LegalVC — Agentic Operating System Architecture v1.1</title>
+<desc id="d">LegalVC is the organization and ownership entity. Its Agentic Operating System integrates corporate governance, LegalVC-OPC as the operating model, A-E portfolios, human-agent orchestration, credits, experience rights, LiLabs engineering and product commercialization.</desc>
+<defs>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#D8D4C9" stroke-width=".7"/></pattern>
+ <marker id="ad" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#24272B"/></marker>
+ <marker id="al" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#D7F36A"/></marker>
+ <marker id="ab" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#78B9FF"/></marker>
+ <style>
+ text{font-family:Inter,"Helvetica Neue",Arial,sans-serif;fill:#24272B}
+ .ey{font-size:12px;font-weight:850;letter-spacing:1.7px}.h{font-size:23px;font-weight:900;letter-spacing:-.5px}
+ .sh{font-size:15px;font-weight:850}.b{font-size:13px;font-weight:550}.s{font-size:11px;font-weight:550}
+ .tiny{font-size:9px;font-weight:750;letter-spacing:.8px}.w{fill:#F5F2E9}.m{fill:#B8B9B5}.lime{fill:#D7F36A}.blue{fill:#78B9FF}
+ .panel{stroke:#24272B;stroke-width:2}.darkpanel{fill:#272B30;stroke:#666C70;stroke-width:1.5}
+ .div{stroke:#D0CEC5;stroke-width:1.3}.sys{fill:none;stroke:#D7F36A;stroke-width:2}
+ </style>
+</defs>
+<rect width="1600" height="1100" fill="#F0EEE6"/><rect width="1600" height="1100" fill="url(#grid)" opacity=".38"/>
+<text x="76" y="56" class="ey" fill="#62676B">LEGALVC / ORGANIZATIONAL &amp; BUSINESS ARCHITECTURE</text>
+<text x="76" y="111" font-size="43" font-weight="950" letter-spacing="-1.8">LegalVC</text>
+<text x="255" y="109" font-size="27" font-weight="700" fill="#62676B">Agentic Operating System Architecture</text>
+<rect x="1320" y="65" width="204" height="38" fill="#D7F36A" stroke="#24272B" stroke-width="2"/>
+<text x="1422" y="89" text-anchor="middle" class="ey">ARCHITECTURE / V1.1</text>
+
+<!-- LEGALVC ENTITY -->
+<rect x="76" y="142" width="1448" height="126" rx="3" fill="#FFFFFF" class="panel"/><rect x="76" y="142" width="12" height="126" fill="#FF9D67"/>
+<text x="112" y="176" class="ey" fill="#A45332">ORGANIZATION / LEGAL ENTITY / OWNERSHIP</text>
+<text x="112" y="220" font-size="32" font-weight="950">LegalVC</text>
+<text x="112" y="246" class="b" fill="#60656A">Commercial company and ownership entity</text>
+<line x1="440" y1="166" x2="440" y2="245" class="div"/>
+<text x="476" y="190" class="sh">Corporate ownership</text><text x="476" y="220" class="b" fill="#60656A">Shareholding · Control · Board governance</text>
+<line x1="830" y1="166" x2="830" y2="245" class="div"/>
+<text x="866" y="190" class="sh">Legal accountability</text><text x="866" y="220" class="b" fill="#60656A">Contracting · Liability · Core assets · IP</text>
+<rect x="1234" y="166" width="258" height="78" fill="#24272B"/>
+<text x="1363" y="190" text-anchor="middle" class="ey lime">OWNERSHIP PRINCIPLE</text>
+<text x="1363" y="216" text-anchor="middle" class="b w" font-weight="850">Ownership ≠ Participation</text>
+<text x="1363" y="234" text-anchor="middle" font-size="10" class="m">Participation does not confer equity by default</text>
+<path d="M800 268V304" fill="none" stroke="#24272B" stroke-width="2.2" marker-end="url(#ad)"/>
+<text x="818" y="289" class="s" fill="#60656A">owns, governs and assumes accountability for</text>
+
+<!-- SYSTEM FRAME -->
+<rect x="62" y="310" width="1476" height="700" rx="4" fill="#171A1E" stroke="#171A1E" stroke-width="3"/>
+<text x="92" y="351" class="ey lime">LEGALVC / AGENTIC OPERATING SYSTEM</text>
+<text x="92" y="382" font-size="23" font-weight="900" class="w">The integrated system for organizing, developing and commercializing legal professional experience</text>
+<rect x="1120" y="326" width="384" height="43" fill="#D7F36A" stroke="#D7F36A" stroke-width="1.5"/>
+<text x="1138" y="344" class="tiny">OPERATING MODEL</text><text x="1138" y="360" font-size="16" font-weight="950">LegalVC-OPC</text>
+<text x="1487" y="355" text-anchor="end" font-size="10" font-weight="800">NOT A SEPARATE ENTITY</text>
+
+<!-- GOVERNANCE -->
+<rect x="92" y="410" width="300" height="194" rx="3" fill="#F0EEE6" class="panel"/><rect x="92" y="410" width="300" height="10" fill="#FF9D67"/>
+<text x="116" y="449" class="ey" fill="#A45332">01 / GOVERNANCE</text><text x="116" y="480" class="h">Control Plane</text><line x1="116" y1="495" x2="368" y2="495" class="div"/>
+<circle cx="122" cy="521" r="3.5" fill="#FF9D67"/><text x="136" y="526" class="b">Authority &amp; decision rights</text>
+<circle cx="122" cy="550" r="3.5" fill="#FF9D67"/><text x="136" y="555" class="b">Policies &amp; approval gates</text>
+<circle cx="122" cy="579" r="3.5" fill="#FF9D67"/><text x="136" y="584" class="b">Risk, audit &amp; accountability</text>
+<path d="M392 507H408" fill="none" stroke="#D7F36A" stroke-width="2" marker-end="url(#al)"/>
+
+<!-- PORTFOLIOS -->
+<rect x="414" y="410" width="322" height="194" rx="3" fill="#D7F36A" class="panel"/>
+<text x="438" y="449" class="ey">02 / INVESTMENT MANAGEMENT</text><text x="438" y="480" class="h">A–E Portfolios</text><line x1="438" y1="495" x2="712" y2="495" stroke="#A9BC65" stroke-width="1.3"/>
+<text x="438" y="520" class="b">Roughstone discovery &amp; assessment</text><text x="438" y="546" class="b">Investment decisions &amp; resource allocation</text><text x="438" y="572" class="b">Stage gates · Portfolio monitoring</text>
+<text x="438" y="590" class="tiny">INTERNAL PORTFOLIOS / NOT SEPARATE FUNDS OR ENTITIES</text>
+<path d="M736 507H752" fill="none" stroke="#D7F36A" stroke-width="2" marker-end="url(#al)"/>
+
+<!-- ORCHESTRATION -->
+<rect x="758" y="410" width="456" height="194" rx="3" fill="#272B30" stroke="#737A7D" stroke-width="1.5"/>
+<text x="782" y="449" class="ey lime">03 / EXECUTION &amp; ORCHESTRATION</text><text x="782" y="480" class="h w">Human–Agent Operating Core</text>
+<rect x="782" y="494" width="408" height="36" fill="#D7F36A"/>
+<text x="796" y="517" class="sh">HUMAN ORGANIZER</text><text x="1176" y="517" text-anchor="end" class="s">Judgment · Direction · Accountability</text>
+<rect x="782" y="541" width="196" height="48" class="darkpanel"/><text x="794" y="560" class="sh w">AI AGENT TEAM</text><text x="794" y="577" class="s m">Research · Engineering · Product</text>
+<rect x="990" y="541" width="200" height="48" class="darkpanel"/><text x="1002" y="560" class="sh w">PROFESSIONAL NETWORK</text><text x="1002" y="577" class="s m">Contributors · Rights Holders</text>
+<path d="M986 530V536H880V541" class="sys"/><path d="M986 530V536H1090V541" class="sys"/>
+
+<!-- INCENTIVES -->
+<rect x="1230" y="410" width="274" height="194" rx="3" fill="#F0EEE6" class="panel"/><rect x="1230" y="410" width="274" height="10" fill="#79B9FF"/>
+<text x="1252" y="449" class="ey" fill="#296BAA">04 / INCENTIVES</text><text x="1252" y="480" class="h">Credits System</text><line x1="1252" y1="495" x2="1482" y2="495" class="div"/>
+<text x="1252" y="520" class="b" font-weight="850">Operating Credits</text><text x="1252" y="540" class="s" fill="#60656A">Tasks · Coordination · Reliability</text>
+<text x="1252" y="565" class="b" font-weight="850">Contribution Credits</text><text x="1252" y="585" class="s" fill="#60656A">Quality · Collaboration · Outcomes</text>
+<line x1="1252" y1="590" x2="1482" y2="590" stroke="#B9B6AD"/>
+<text x="1367" y="601" text-anchor="middle" class="tiny" fill="#296BAA">CREDITS ≠ EQUITY OR IP RIGHTS</text>
+
+<path d="M986 604V634" class="sys" marker-end="url(#al)"/>
+
+<!-- EXPERIENCE -->
+<rect x="92" y="650" width="428" height="220" rx="3" fill="#F0EEE6" class="panel"/><rect x="92" y="650" width="428" height="10" fill="#79B9FF"/>
+<text x="116" y="693" class="ey" fill="#296BAA">05 / PROFESSIONAL EXPERIENCE</text><text x="116" y="725" class="h">Experience Layer</text>
+<text x="116" y="752" class="b">Legal Experience Roughstones</text>
+<text x="116" y="775" class="s" fill="#60656A">Contributors · Rights Holders · Development Collaborators</text>
+<text x="116" y="794" class="s" fill="#60656A">Roughstone Providers</text><line x1="116" y1="807" x2="496" y2="807" class="div"/>
+<text x="116" y="831" class="s" font-weight="900">RIGHTS</text><text x="169" y="831" class="s">Provenance · Permissions · Development licenses</text>
+<text x="116" y="852" class="s" font-weight="900">INCENTIVES</text><text x="201" y="852" class="s">Experience contribution credits</text>
+<path d="M520 760H544" class="sys" marker-end="url(#al)"/>
+
+<!-- LILABS -->
+<rect x="550" y="650" width="450" height="220" rx="3" fill="#D7F36A" class="panel"/><rect x="550" y="650" width="450" height="10" fill="#24272B"/>
+<text x="574" y="693" class="ey">06 / EXPERIENCE ENGINEERING</text><text x="574" y="725" class="h">LiLabs</text>
+<text x="658" y="724" class="s" font-weight="800">SHARED ENGINEERING WORKSHOP</text>
+<text x="574" y="752" class="b">Structure knowledge, rules, exceptions and context</text>
+<text x="574" y="775" class="b">Build Skills · Workflows · Evaluation Assets</text>
+<text x="574" y="794" class="b">Create reusable AI-native capabilities</text><line x1="574" y1="807" x2="976" y2="807" stroke="#A9BC65" stroke-width="1.3"/>
+<text x="574" y="831" class="s" font-weight="900">RIGHTS</text><text x="627" y="831" class="s">Engineering contracts · IP arrangements</text>
+<text x="574" y="852" class="s" font-weight="900">INCENTIVES</text><text x="659" y="852" class="s">Engineering contribution credits</text>
+<path d="M1000 760H1020" class="sys" marker-end="url(#al)"/>
+
+<!-- COMMERCIALIZATION -->
+<rect x="1026" y="650" width="478" height="220" rx="3" fill="#FFFFFF" class="panel"/><rect x="1026" y="650" width="478" height="10" fill="#FF9D67"/>
+<text x="1050" y="693" class="ey" fill="#A45332">07 / PRODUCT &amp; MARKET</text><text x="1050" y="725" class="h">Commercialization</text>
+<text x="1050" y="752" class="b">AI-native Products · Legal Products &amp; Services</text>
+<text x="1050" y="775" class="b">Licensing · Solutions · Professional Delivery</text>
+<line x1="1050" y1="791" x2="1480" y2="791" class="div"/>
+<text x="1050" y="815" class="s" font-weight="900">TRANSACTIONS</text><text x="1150" y="815" class="s">Sales · Licensing · Contracts · Delivery</text>
+<text x="1050" y="839" class="s" font-weight="900">VALUE</text><text x="1096" y="839" class="s">Revenue · Feedback · Reinvestment</text>
+<rect x="1050" y="848" width="430" height="17" fill="#24272B"/>
+<text x="1265" y="860" text-anchor="middle" font-size="9" font-weight="850" class="w">PRODUCT OPC / OPTIONAL SEPARATE ENTITY WHEN JUSTIFIED</text>
+
+<!-- FEEDBACK -->
+<path d="M1265 870V887H575V610" fill="none" stroke="#78B9FF" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ab)"/>
+<rect x="735" y="876" width="356" height="20" fill="#171A1E"/>
+<text x="913" y="890" text-anchor="middle" class="s blue">Customer feedback → Portfolio reprioritization</text>
+
+<!-- COMMON GOVERNANCE -->
+<rect x="92" y="916" width="1412" height="70" fill="#272B30" stroke="#62696D" stroke-width="1.5"/>
+<text x="116" y="941" class="ey lime">CROSS-CUTTING GOVERNANCE &amp; SYSTEM RAILS</text>
+<line x1="116" y1="951" x2="1480" y2="951" stroke="#555B60" stroke-width="1.2"/>
+<text x="116" y="973" class="s w">Identity &amp; Permissions</text><text x="400" y="973" class="s w">Provenance &amp; Rights</text>
+<text x="658" y="973" class="s w">Data &amp; IP Governance</text><text x="914" y="973" class="s w">Audit &amp; Traceability</text>
+<text x="1190" y="973" class="s w">Human Accountability</text>
+
+<text x="76" y="1030" class="ey" fill="#62676B">DESIGN PRINCIPLES</text>
+<text x="278" y="1030" font-size="12" font-weight="850">Clear Ownership</text><text x="440" y="1030" font-size="12" font-weight="850">Open Participation</text>
+<text x="625" y="1030" font-size="12" font-weight="850">Measurable Contribution</text><text x="850" y="1030" font-size="12" font-weight="850">Contractual Rights</text>
+<text x="1035" y="1030" font-size="12" font-weight="850">Agentic Execution</text><text x="1210" y="1030" font-size="12" font-weight="850">Commercial Value Creation</text>
+<text x="76" y="1061" font-size="10.5" fill="#777B7E">LegalVC is the organization and ownership entity. LegalVC-OPC is its operating model. Credits do not automatically confer equity, ownership or contractual rights.</text>
+<text x="1524" y="1061" text-anchor="end" class="tiny" fill="#777B7E">LEGALVC / V1.1</text>
+</svg>

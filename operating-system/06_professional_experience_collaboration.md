@@ -1,7 +1,7 @@
 # 06 — Professional Experience Collaboration & Regulatory Boundaries
 
-Version: 1.0  
-Applies to: LegalVC-OPC and its internal A–E experience-investment portfolios  
+Version: 1.1  
+Applies to: LegalVC's OPC operating model and its internal A–E experience-investment portfolios  
 Status: Internal operating framework; specific transactions require rights, legal, tax and regulatory review
 
 ## 1. Public collaboration identity
@@ -19,7 +19,19 @@ This is a neutral collaboration description. It does not, by itself, mean that t
 
 Do not use **Capital Partner**, **Fund Partner**, **General Partner** or **Limited Partner** as generic public recruitment labels for experience contributors. A disclaimer or label cannot change the legal substance of an actual arrangement.
 
-## 2. Distinguish contribution, rights and project roles
+## 2. Architecture and contracting-party hierarchy
+
+The collaboration framework follows the architecture in [architecture/README.md](../architecture/README.md):
+
+- **LegalVC** is the organization and legal/ownership entity. Any agreement must identify the actual legal person through which LegalVC acts, using its exact registered legal name, entity type, jurisdiction, registration number, registered office and authorized signatory.
+- **LegalVC-OPC** is LegalVC's OPC operating model and operating system, not a separate organization or legal entity. Do not identify “LegalVC OPC” as a standalone contracting party.
+- **LegalVC A–E** are internal professional-experience investment portfolios, not separate funds, legal entities, contracting parties, asset-owning vehicles or liability silos. A portfolio code is an internal reference only.
+- **LiLabs** is the shared professional-experience engineering workshop. It is not presumed to be a separate legal person, contracting party or rights owner. If a separate service provider is engaged, identify its actual legal person and capacity.
+- **Product OPCs** may be formed when product maturity and operating needs justify a separate entity. A Product OPC is not automatically a party, licensee, assignee, successor or beneficiary under LegalVC's contracts; any rights or contract transfer must be expressly documented.
+
+The architecture identifies the organizational roles. It does not replace verification of the LegalVC Entity's corporate registration particulars or signatory authority.
+
+## 3. Distinguish contribution, rights and project roles
 
 | Term | Chinese working term | Meaning and control |
 |---|---|---|
@@ -32,7 +44,7 @@ Do not use **Capital Partner**, **Fund Partner**, **General Partner** or **Limit
 
 One person or organization may hold more than one role, but each role and its evidence must be separately recorded. A contributor may not be the rights holder; a rights holder may not be the material custodian; and an authorized representative must evidence its authority.
 
-## 3. Professional Experience Capital — internal theory only
+## 4. Professional Experience Capital — internal theory only
 
 **Professional Experience Capital（专业经验资本）** remains a LegalVC investment-theory term describing professional experience resources and their potential economic value.
 
@@ -45,7 +57,7 @@ It is not:
 
 LegalVC should avoid using **Capital Partner** as the name of the experience-collaboration network. Actual cash investment, equity issuance, profit participation or fund interests must be separately described and documented according to the transaction's real legal nature.
 
-## 4. Collaboration routes
+## 5. Collaboration routes
 
 Depending on the project and rights position, collaboration may include:
 
@@ -58,9 +70,9 @@ Depending on the project and rights position, collaboration may include:
 
 Do not assume that a contribution, license, service, introduction or internal valuation constitutes registered capital, paid-up capital or a securities investment.
 
-## 5. Hong Kong regulatory screening
+## 6. Hong Kong regulatory screening
 
-LegalVC OPC operates in Hong Kong. Each proposed arrangement must be assessed by its substance, activities, assets, control, cash flows, participants and public representations. The name assigned to the relationship is not determinative.
+For arrangements entered into or carried out in Hong Kong by the relevant LegalVC legal entity, assess the substance of the activities, rights, assets, control, cash flows, participants and public representations. LegalVC-OPC is the operating model, not a separate regulated or contracting entity. The name assigned to a relationship is not determinative.
 
 Escalate for Hong Kong legal review before implementation or promotion where an arrangement may involve:
 - dealing in securities, advising on securities, advising on corporate finance, or managing securities/futures portfolios;
@@ -76,7 +88,7 @@ Never rely solely on statements such as “not a fund”, “not a partnership�
 
 This framework is an internal issue-spotting checklist, not a Hong Kong legal opinion. Obtain advice from Hong Kong counsel familiar with the Securities and Futures Ordinance, collective investment schemes, partnership law and the actual transaction structure before launching any capital, equity, fund or pooled-return arrangement.
 
-## 6. Public communication rules
+## 7. Public communication rules
 
 Public pages and recruitment content should:
 - use **LegalVC Professional Experience Collaboration Programme**;
@@ -89,7 +101,7 @@ Public pages and recruitment content should:
 
 Do not use “Capital Partner”, “Fund Partner”, “General Partner” or “Limited Partner” as the general programme name or public invitation headline. If a specific individual separately becomes a shareholder or an investor, describe that status only after valid documentation and completion.
 
-## 7. Required project records
+## 8. Required project records and legal documents
 
 For each contributor or provider relationship, maintain:
 - contributor identity, capacity and contact authority;
@@ -98,13 +110,22 @@ For each contributor or provider relationship, maintain:
 - separate evidence for contribution consent, interview, extraction, structuring, evaluation, development, product use and commercial use;
 - excluded materials and prohibited uses;
 - background rights and newly developed asset ownership/license;
-- term, scope, territory, revocation, sublicensing, deletion and exit;
+- scope, term, territory, revocation, sublicensing, derivatives, deletion and exit;
 - consideration, contribution obligations, validation and maintenance;
 - whether any separate equity, investment or pooled-return arrangement is proposed;
 - Hong Kong / other-jurisdiction regulatory-review status;
 - agreement references, reviewer, next action and review date.
 
-## 8. 4C initial record
+The canonical legal templates are maintained in [legal/](legal/README.md):
+- [01 — Term Sheet](legal/01_term_sheet.md)
+- [02 — Master Collaboration Agreement](legal/02_master_collaboration_agreement.md)
+- [03 — Experience Development Licence](legal/03_experience_development_licence.md)
+- [04 — Project Work Order & Economics](legal/04_project_work_order_and_economics.md)
+- [05 — Confidentiality, Data & AI Schedule](legal/05_confidentiality_data_and_ai_schedule.md)
+
+The Rights & Provenance Matrix remains a required operational record. It is not itself a licence or assignment.
+
+## 9. 4C initial record
 
 The existing project code **RP-4C-001** remains the internal Roughstone Provider ID for continuity. Publicly, the relationship may be described as a **Professional Experience Contributor** only to the extent the rights holder has agreed to participate in the experience collaboration.
 

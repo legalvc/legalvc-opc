@@ -3,6 +3,12 @@
 > **LegalVC — Investing in Legal Experience.**  
 > **Roughstone-driven Investment：先有原石，后有工坊；先投资人类经验，再投资智能生产力。**
 
+## Architecture overview
+
+![LegalVC — Agentic Operating System Architecture v1.1](../architecture/legalvc-agentic-operating-system-architecture.svg)
+
+This diagram describes the operating architecture within LegalVC's broader organization-level design. See [AI-native LegalVC — Architecture v1.0](../architecture/ai-native-legalvc-architecture.svg) for the organization and investment architecture, and the [architecture index](../architecture/README.md) for the hierarchy.
+
 Version: 2.1  
 Status: Internal operating framework; project decisions remain subject to evidence, rights and approval gates  
 Owner: LegalVC / Human Organizer  

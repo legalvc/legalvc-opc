@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="t d">
+<title id="t">AI-native LegalVC — Architecture v1.0</title>
+<desc id="d">LegalVC is an AI-enabled professional experience investment organization. LegalVC-OPC is its operating model. The architecture connects legal experience roughstones, internal A-E portfolios, professional experience collaboration, LiLabs engineering, AI-native capabilities and commercial products, with rights and governance across the lifecycle.</desc>
+<defs>
+ <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#D8D4C9" stroke-width=".7"/></pattern>
+ <marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#24272B"/></marker>
+ <marker id="al" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#D7F36A"/></marker>
+ <style>
+ text{font-family:Inter,"Helvetica Neue",Arial,sans-serif;fill:#24272B}
+ .ey{font-size:12px;font-weight:850;letter-spacing:1.7px}
+ .h{font-size:24px;font-weight:900;letter-spacing:-.5px}
+ .sh{font-size:16px;font-weight:850}
+ .b{font-size:13px;font-weight:550}
+ .s{font-size:11px;font-weight:550}
+ .w{fill:#F5F2E9}.m{fill:#B8B9B5}.lime{fill:#D7F36A}.blue{fill:#78B9FF}
+ .panel{stroke:#24272B;stroke-width:2}
+ </style>
+</defs>
+<rect width="1600" height="1000" fill="#F0EEE6"/><rect width="1600" height="1000" fill="url(#g)" opacity=".38"/>
+<text x="72" y="58" class="ey" fill="#62676B">LEGALVC / STRATEGY &amp; ORGANIZATIONAL ARCHITECTURE</text>
+<text x="72" y="112" font-size="44" font-weight="950" letter-spacing="-1.8">AI-native LegalVC</text>
+<text x="470" y="109" font-size="26" font-weight="700" fill="#62676B">Architecture</text>
+<rect x="1350" y="69" width="174" height="38" fill="#D7F36A" stroke="#24272B" stroke-width="2"/>
+<text x="1437" y="93" text-anchor="middle" class="ey">VERSION 1.0</text>
+
+<!-- CORE ORGANIZATION -->
+<rect x="72" y="145" width="1456" height="112" fill="#24272B" stroke="#24272B" stroke-width="2"/>
+<rect x="72" y="145" width="12" height="112" fill="#FF9D67"/>
+<text x="108" y="180" class="ey lime">CORE ORGANIZATION / INVESTMENT PARADIGM</text>
+<text x="108" y="218" font-size="34" font-weight="950" class="w">LegalVC</text>
+<text x="310" y="216" font-size="22" font-weight="750" class="w">AI-enabled Legal Experience Investment Organization</text>
+<text x="109" y="241" class="s m">Investing in Legal Experience · Discovering, developing and realizing potential professional value</text>
+<rect x="1190" y="166" width="300" height="70" fill="#D7F36A"/>
+<text x="1340" y="190" text-anchor="middle" class="ey">OPERATING MODEL</text>
+<text x="1340" y="216" text-anchor="middle" font-size="21" font-weight="950">LegalVC-OPC</text>
+
+<!-- INVESTMENT PORTFOLIO + COLLABORATION INPUT -->
+<rect x="72" y="286" width="430" height="188" fill="#FFFFFF" class="panel"/>
+<rect x="72" y="286" width="430" height="10" fill="#78B9FF"/>
+<text x="98" y="328" class="ey" fill="#296BAA">01 / EXPERIENCE DISCOVERY</text>
+<text x="98" y="360" class="h">Legal Experience Roughstones</text>
+<text x="98" y="389" class="b">Real-world practice · Expert judgment</text>
+<text x="98" y="412" class="b">Rules · Workflows · Exceptions · Outcomes</text>
+<line x1="98" y1="428" x2="476" y2="428" stroke="#D0CEC5"/>
+<text x="98" y="453" class="s">Experience is the investment object — not the contributor as a person.</text>
+
+<rect x="526" y="286" width="430" height="188" fill="#D7F36A" class="panel"/>
+<text x="552" y="328" class="ey">02 / INVESTMENT PORTFOLIOS</text>
+<text x="552" y="360" class="h">LegalVC A–E</text>
+<text x="552" y="389" class="b">Internal thematic portfolios and management</text>
+<text x="552" y="412" class="b">Roughstone selection · Evaluation · Resource allocation</text>
+<line x1="552" y1="428" x2="930" y2="428" stroke="#A9BC65"/>
+<text x="552" y="453" class="s">Internal management units — not separate funds or legal entities.</text>
+
+<rect x="980" y="286" width="548" height="188" fill="#FFFFFF" class="panel"/>
+<rect x="980" y="286" width="548" height="10" fill="#FF9D67"/>
+<text x="1006" y="328" class="ey" fill="#A45332">03 / PROFESSIONAL EXPERIENCE COLLABORATION</text>
+<text x="1006" y="360" class="h">Open Participation Network</text>
+<text x="1006" y="389" class="b">Professional Experience Contributors</text>
+<text x="1006" y="412" class="b">Rights Holders · Development Collaborators · Providers</text>
+<line x1="1006" y1="428" x2="1502" y2="428" stroke="#D0CEC5"/>
+<text x="1006" y="453" class="s">Participation, rights and economic arrangements are separately defined.</text>
+
+<!-- FLOW TO ENGINEERING -->
+<path d="M287 474V503H800V526" fill="none" stroke="#24272B" stroke-width="2" marker-end="url(#a)"/>
+<path d="M741 474V503H800" fill="none" stroke="#24272B" stroke-width="2"/>
+<path d="M1254 474V503H800" fill="none" stroke="#24272B" stroke-width="2"/>
+
+<!-- ENGINEERING -->
+<rect x="72" y="533" width="1456" height="176" fill="#24272B" stroke="#24272B" stroke-width="2"/>
+<text x="104" y="570" class="ey lime">04 / EXPERIENCE ENGINEERING</text>
+<text x="104" y="611" font-size="31" font-weight="950" class="w">LiLabs</text>
+<text x="104" y="638" class="s m">Shared professional experience engineering workshop</text>
+<line x1="420" y1="559" x2="420" y2="681" stroke="#555B60" stroke-width="1.5"/>
+<rect x="454" y="561" width="230" height="111" fill="#3A4046" stroke="#62696D"/>
+<text x="474" y="590" class="ey lime">STRUCTURE</text>
+<text x="474" y="619" class="b w">Knowledge models</text><text x="474" y="643" class="b w">Judgment rules</text>
+<text x="714" y="590" class="ey lime">ENGINEER</text>
+<rect x="694" y="561" width="230" height="111" fill="#3A4046" stroke="#62696D"/>
+<text x="714" y="619" class="b w">Skills &amp; workflows</text><text x="714" y="643" class="b w">Agent capabilities</text>
+<rect x="934" y="561" width="230" height="111" fill="#3A4046" stroke="#62696D"/>
+<text x="954" y="590" class="ey lime">EVALUATE</text>
+<text x="954" y="619" class="b w">Test cases</text><text x="954" y="643" class="b w">Quality &amp; exceptions</text>
+<rect x="1174" y="561" width="322" height="111" fill="#D7F36A"/>
+<text x="1194" y="590" class="ey">OUTPUT</text>
+<text x="1194" y="619" class="b">Reusable Experience Assets</text>
+<text x="1194" y="643" class="b">AI-native Capabilities</text>
+
+<!-- PRODUCT VALUE CHAIN -->
+<path d="M800 709V736" fill="none" stroke="#D7F36A" stroke-width="2.5" marker-end="url(#al)"/>
+<rect x="72" y="745" width="1456" height="150" fill="#FFFFFF" class="panel"/>
+<text x="100" y="779" class="ey" fill="#A45332">05 / PRODUCTIZATION &amp; COMMERCIAL VALUE</text>
+<rect x="100" y="796" width="300" height="70" fill="#F0EEE6" stroke="#24272B" stroke-width="1.5"/>
+<text x="250" y="822" text-anchor="middle" class="sh">AI-native Products</text>
+<text x="250" y="846" text-anchor="middle" class="s">Agents · Software · Workflows</text>
+<path d="M400 831H435" fill="none" stroke="#24272B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="445" y="796" width="300" height="70" fill="#F0EEE6" stroke="#24272B" stroke-width="1.5"/>
+<text x="595" y="822" text-anchor="middle" class="sh">Legal Products &amp; Services</text>
+<text x="595" y="846" text-anchor="middle" class="s">Professional &amp; hybrid delivery</text>
+<path d="M745 831H780" fill="none" stroke="#24272B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="790" y="796" width="300" height="70" fill="#F0EEE6" stroke="#24272B" stroke-width="1.5"/>
+<text x="940" y="822" text-anchor="middle" class="sh">Market Transactions</text>
+<text x="940" y="846" text-anchor="middle" class="s">Sales · Licensing · Delivery</text>
+<path d="M1090 831H1125" fill="none" stroke="#24272B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="1135" y="796" width="367" height="70" fill="#D7F36A" stroke="#24272B" stroke-width="1.5"/>
+<text x="1318" y="822" text-anchor="middle" class="sh">Revenue &amp; Reinvestment</text>
+<text x="1318" y="846" text-anchor="middle" class="s">Feedback · Portfolio renewal</text>
+
+<!-- GOVERNANCE BAND -->
+<rect x="72" y="920" width="1456" height="52" fill="#24272B"/>
+<text x="96" y="942" class="ey lime">CROSS-CUTTING GOVERNANCE</text>
+<text x="96" y="960" class="s w">Rights &amp; provenance · IP · Data permissions · Evaluation · Risk · Human accountability</text>
+<text x="1528" y="990" text-anchor="end" font-size="10" fill="#777B7E">AI-NATIVE LEGAL EXPERIENCE INVESTMENT / V1.0</text>
+</svg>

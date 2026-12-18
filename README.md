@@ -4,6 +4,12 @@
 > **Roughstone-driven Investment.**  
 > **Engineering Legal Experience into AI-native Value.**
 
+## Architecture
+
+- [AI-native LegalVC — Architecture v1.0](architecture/ai-native-legalvc-architecture.svg) — organization, investment paradigm, A–E portfolios, LiLabs and commercialization.
+- [LegalVC — Agentic Operating System Architecture v1.1](architecture/legalvc-agentic-operating-system-architecture.svg) — governance, OPC operating model, human-agent execution, rights, incentives and operating loops.
+- [Architecture index](architecture/README.md) — diagram hierarchy and interpretation.
+
 LegalVC-OPC 是法务VC的运行实例。**核心投资对象是法律专业经验（Legal Experience）；原石驱动型投资是核心投资模式；AI-native 产品是主要商业化路径。**
 
 LegalVC 本身就是以 OPC 方式运行的投资组织，负责发现、投资和组织法律专业经验原石。投资逻辑是：先识别人类在真实实践中形成的专业经验，取得合法开发权利，评价其价值和开发充分性，再通过 LiLabs 工程化为 AI-native 产品能力，并按成熟度决定是否配置 Product OPC。

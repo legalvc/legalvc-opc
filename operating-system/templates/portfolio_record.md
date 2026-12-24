@@ -1,0 +1,26 @@
+# Portfolio Record
+
+- Portfolio ID: (LVC-A / LVC-B / LVC-C / LVC-D / LVC-E)
+- Portfolio name:
+- Version / effective date:
+- Mandate and investment thesis:
+- Included experience themes:
+- Excluded / out-of-scope themes:
+- Portfolio owner:
+- Primary tasks / customer types:
+- Linked roughstone IDs:
+- Linked provider IDs:
+- Linked experience asset IDs:
+- Linked product opportunity IDs:
+- Shared LiLabs services:
+- Approved budget ceiling:
+- Budget released:
+- Cumulative spend:
+- Revenue / cash collected:
+- Direct costs:
+- Shared-cost allocation method:
+- Rights and compliance risks:
+- Provider concentration / continuity risks:
+- Current gate / decision:
+- Next review date:
+- Approver / decision record:

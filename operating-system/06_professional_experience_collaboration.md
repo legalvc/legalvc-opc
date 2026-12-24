@@ -27,7 +27,7 @@ The collaboration framework follows the architecture in [architecture/README.md]
 - **LegalVC-OPC** is LegalVC's OPC operating model and operating system, not a separate organization or legal entity. Do not identify “LegalVC OPC” as a standalone contracting party.
 - **LegalVC A–E** are internal professional-experience investment portfolios, not separate funds, legal entities, contracting parties, asset-owning vehicles or liability silos. A portfolio code is an internal reference only.
 - **LiLabs** is the shared professional-experience engineering workshop. It is not presumed to be a separate legal person, contracting party or rights owner. If a separate service provider is engaged, identify its actual legal person and capacity.
-- **Product OPCs** may be formed when product maturity and operating needs justify a separate entity. A Product OPC is not automatically a party, licensee, assignee, successor or beneficiary under LegalVC's contracts; any rights or contract transfer must be expressly documented.
+- **Product OPC** is LegalVC’s shorthand for a Legal-sector Service-as-Software OPC, an optional post-maturity legal-sector operating model. A separate operating entity may be formed when product maturity and operating needs justify it. A Product OPC is not automatically a party, licensee, assignee, successor or beneficiary under LegalVC's contracts; any rights or contract transfer must be expressly documented.
 
 The architecture identifies the organizational roles. It does not replace verification of the LegalVC Entity's corporate registration particulars or signatory authority.
 

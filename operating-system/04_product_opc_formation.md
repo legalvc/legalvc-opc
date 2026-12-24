@@ -4,7 +4,7 @@ Version: 1.0
 
 ## Principle
 
-LegalVC itself is the investment OPC. A Product OPC is an optional, post-maturity operating vehicle—not the default destination for every roughstone, Agent or product.
+LegalVC itself is the investment OPC. **Product OPC** is LegalVC’s shorthand for a **Legal-sector Service-as-Software OPC**: a legal-sector operating model that transforms authorized legal professional experience into standardized, repeatable, AI-enabled products and services. It is an optional, post-maturity operating arrangement—not the default destination for every roughstone, Agent or product. The decision to create a separate legal operating entity is distinct and must be justified by product maturity and operating needs.
 
 ## When to consider a separate Product OPC
 
@@ -20,7 +20,7 @@ LegalVC itself is the investment OPC. A Product OPC is an optional, post-maturit
 1. Operate within LegalVC.
 2. Run a contractual project or license.
 3. Partner with an existing operating entity.
-4. Establish a dedicated Product OPC.
+4. Establish a dedicated legal operating entity using the Product OPC model, if justified.
 
 ## Required decision record
 

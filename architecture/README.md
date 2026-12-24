@@ -21,6 +21,6 @@ The operating-level view: corporate ownership and accountability, LegalVC-OPC as
 - **LegalVC-OPC** is LegalVC's OPC operating model and operating system, not a separate organization or legal entity.
 - **LegalVC A–E** are internal professional-experience investment portfolios, not separate funds or legal entities.
 - **LiLabs** is the shared professional-experience engineering workshop.
-- **Product OPCs** may be formed when product maturity and operating needs justify a separate entity.
+- **Product OPC** is LegalVC’s shorthand for a Legal-sector Service-as-Software OPC; it is an optional, post-maturity legal-sector operating model, and a separate legal entity is formed only when product maturity and operating needs justify it.
 
 The organization-level and operating-level diagrams are complementary; neither replaces the detailed policies, workflows, registers, templates, and project records under `operating-system/`.

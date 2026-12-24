@@ -12,7 +12,7 @@ Related: Master Collaboration Agreement; Project Work Order; Rights & Provenance
 
 The person signing as Licensor must be the verified rights holder or an authorized grantor for each right listed below. A Professional Experience Contributor is not presumed to be the rights holder.
 
-“LegalVC-OPC” is an operating model, not a separate legal person. LegalVC A–E are internal portfolios, not parties. LiLabs is a shared engineering workshop and does not independently become a licensee or owner by virtue of this document. A Product OPC is not a licensee unless expressly identified and authorized.
+“LegalVC-OPC” is an operating model, not a separate legal person. LegalVC A–E are internal portfolios, not parties. LiLabs is a shared engineering workshop and does not independently become a licensee or owner by virtue of this document. **Product OPC** means LegalVC’s shorthand for a **Legal-sector Service-as-Software OPC**; the operating-model label does not itself identify a legal person or make it a licensee. A Product OPC is not a licensee unless the relevant legal person is expressly identified and authorized.
 
 ## 2. Licensed subject matter
 

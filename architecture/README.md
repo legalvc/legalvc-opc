@@ -2,15 +2,15 @@
 
 This directory contains the two complementary architecture views of LegalVC.
 
-## 1. AI-native LegalVC — Architecture v1.0
+## 1. AI-native LegalVC — Architecture v1.1
 
-![AI-native LegalVC — Architecture v1.0](ai-native-legalvc-architecture.svg)
+![AI-native LegalVC — Architecture v1.1](ai-native-legalvc-architecture.svg)
 
 The organization-level view: LegalVC's investment paradigm, Legal Experience Roughstones, A–E internal portfolios, Professional Experience Collaboration, LiLabs engineering, AI-native capabilities, and commercialization.
 
-## 2. LegalVC — Agentic Operating System Architecture v1.1
+## 2. LegalVC — Agentic Operating System Architecture v1.2
 
-![LegalVC — Agentic Operating System Architecture v1.1](legalvc-agentic-operating-system-architecture.svg)
+![LegalVC — Agentic Operating System Architecture v1.2](legalvc-agentic-operating-system-architecture.svg)
 
 The operating-level view: corporate ownership and accountability, LegalVC-OPC as the operating model, governance, portfolio management, human-agent orchestration, contribution credits, contractual rights, engineering IP, product transactions, and feedback loops.
 
@@ -21,6 +21,6 @@ The operating-level view: corporate ownership and accountability, LegalVC-OPC as
 - **LegalVC-OPC** is LegalVC's OPC operating model and operating system, not a separate organization or legal entity.
 - **LegalVC A–E** are internal professional-experience investment portfolios, not separate funds or legal entities.
 - **LiLabs** is the shared professional-experience engineering workshop.
-- **Product OPC** is LegalVC’s shorthand for a Legal-sector Service-as-Software OPC; it is an optional, post-maturity legal-sector operating model, and a separate legal entity is formed only when product maturity and operating needs justify it.
+- **Product OPC** is LegalVC’s shorthand for a Legal-sector Service-as-Software OPC; it is an optional, post-maturity legal-sector operating model, and a separate legal entity is formed only when product maturity and operating needs justify it. The operating-model label does not itself create a legal person, grant professional authorization or transfer product/experience rights.
 
 The organization-level and operating-level diagrams are complementary; neither replaces the detailed policies, workflows, registers, templates, and project records under `operating-system/`.

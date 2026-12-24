@@ -4,12 +4,6 @@
 > **Roughstone-driven Investment.**  
 > **Engineering Legal Experience into AI-native Value.**
 
-## Architecture
-
-- [AI-native LegalVC — Architecture v1.0](architecture/ai-native-legalvc-architecture.svg) — organization, investment paradigm, A–E portfolios, LiLabs and commercialization.
-- [LegalVC — Agentic Operating System Architecture v1.1](architecture/legalvc-agentic-operating-system-architecture.svg) — governance, OPC operating model, human-agent execution, rights, incentives and operating loops.
-- [Architecture index](architecture/README.md) — diagram hierarchy and interpretation.
-
 LegalVC-OPC 是法务VC的运行实例。**核心投资对象是法律专业经验（Legal Experience）；原石驱动型投资是核心投资模式；AI-native 产品是主要商业化路径。**
 
 LegalVC 本身就是以 OPC 方式运行的投资组织，负责发现、投资和组织法律专业经验原石。投资逻辑是：先识别人类在真实实践中形成的专业经验，取得合法开发权利，评价其价值和开发充分性，再通过 LiLabs 工程化为 AI-native 产品能力，并按成熟度决定是否配置 Product OPC。
@@ -47,7 +41,7 @@ LegalVC 不因投资而取得经验贡献者个人全部知识、技能、一般
 
 ## LegalVC A–E 内部投资组合
 
-LegalVC-OPC 采用**一个投资运营平台、多个专业经验内部投资组合**的架构：由 LegalVC OPC 统一组织原石发现、权利治理、投资决策和 LiLabs 资源配置；以 LegalVC A–E 管理不同专业经验主题；每个组合可拥有多个原石提供人、原石、经验资产和产品机会。
+LegalVC-OPC 采用**一个投资运营平台、多个专业经验内部投资组合**的架构：由 LegalVC OPC 统一组织原石发现、权利治理、投资决策和 LiLabs 资源配置；以 LegalVC A–E 管理不同专业经验主题；每个组合可汇集多位专业经验贡献者、项目级原石提供人、经验原石、经验资产和产品机会。
 
 | 组合 | 主题 | 主要经验方向 |
 |---|---|---|
@@ -57,11 +51,27 @@ LegalVC-OPC 采用**一个投资运营平台、多个专业经验内部投资组
 | **LegalVC D** | IP, Data & Technology | 知识产权、数据权利、隐私、科技交易、AI 与网络安全 |
 | **LegalVC E** | Sector-specific Legal Experience | 金融、医疗、生命科学、制造、建设工程、跨境贸易等行业垂直经验 |
 
-**4C AI-native Equity Intelligence 归入 LegalVC A，作为首个重点原石样本。** 对应记录：`LVC-A` / `RS-4C-001` / `RP-4C-001` / `PRD-4C-001`。4C 权利人同意成为原石提供人这一事实已进入内部记录；具体开发许可、历史材料权利、产品商业使用和收益安排仍须分别书面确认。
+**4C AI-native Equity Intelligence 归入 LegalVC A，作为首个重点原石样本。** 对应记录：`LVC-A` / `RS-4C-001` / `RP-4C-001` / `PRD-4C-001`。4C 权利人同意参与专业经验合作并担任项目级原石提供人的事实已进入内部记录；对外可在其同意范围内描述为 Professional Experience Contributor（专业经验贡献者）。具体开发许可、历史材料权利、产品商业使用和收益安排仍须分别书面确认。
 
 A–E 是 LegalVC-OPC 的内部管理组合，不是独立公司、基金或法律责任隔离单元。每个组合设置内部管理台账，分别跟踪预算、支出、共享 LiLabs 成本分摊、收入、回款和合作人收益，并与 LegalVC 实际法律主体的账簿核对。内部管理核算不替代法定账簿，也不把经验许可、专业服务或原石估值自动认定为注册资本或已缴出资。
 
 详细架构及登记标准见 [LegalVC A–E Portfolio Architecture（PR #2）](https://github.com/legalvc/legalvc-opc/blob/build/legalvc-opc-operating-system/operating-system/05_portfolio_architecture.md)。
+
+## 专业经验合作身份与权利边界
+
+LegalVC 对外使用 **Professional Experience Contributor（专业经验贡献者）** 作为专业经验合作计划的通用称谓。该名称描述贡献、说明或验证专业经验的合作角色，不当然表示股东、投资者、公司法上的合伙人、基金合伙人或任何特定权利主体。
+
+具体项目分别记录：
+- **Experience Contributor：** 经验贡献者；
+- **Experience Rights Holder：** 专业经验权利持有人；
+- **Experience Development Collaborator：** 专业经验开发合作方；
+- **Roughstone Provider：** 内部项目级原石提供角色，保留 RP 等内部编号以确保追溯。
+
+**Professional Experience Capital（专业经验资本）** 保留为 LegalVC 内部投资理论概念，不是法律主体、金融产品或公开招募身份。LegalVC 不使用 **Capital Partner** 作为专业经验合作计划的公开称谓。
+
+LegalVC OPC 在香港运营。任何单独的股权、现金投资、证券交易、基金、集合投资、汇集收益或合伙式利润参与安排，都必须根据实际业务活动、资金和资产流向、管理控制权、参与者权利和公开宣传方式进行香港及其他相关司法辖区的法律监管审查。名称或免责声明不能替代对实际结构的审查。详见 LegalVC-OS PR #2 的 [Professional Experience Collaboration & Regulatory Boundaries](https://github.com/legalvc/legalvc-opc/blob/build/legalvc-opc-operating-system/operating-system/06_professional_experience_collaboration.md)。
+
+- [LegalVC Professional Experience Collaboration Programme](https://legalvc.github.io/legalvc-opc/insights/roughstone-partner-program.html) — 对外专业经验合作计划，使用 Professional Experience Contributor 作为通用合作描述。
 
 ## AI-native 价值转化
 
@@ -80,7 +90,7 @@ AI-native 不是给传统法律服务简单增加聊天界面，也不是把人�
 ## 投资与工程原则
 
 - 原石权利和合法来源是硬门槛，不能由商业潜力抵销。
-- 区分经验贡献者、经验持有人、材料保管人和权利主体。
+- 区分经验贡献者、专业经验权利持有人、开发合作方、材料保管人及项目级原石提供角色。
 - 经验模型记录适用条件、反例、失败经验和例外，不把个体偏好泛化为普遍规则。
 - 区分法律规则、事实判断、专家判断、客户偏好、商业目标和 AI 建议。
 - 精确计算和关键规则校验使用可审计、可测试的确定性程序。

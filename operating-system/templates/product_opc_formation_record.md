@@ -1,5 +1,8 @@
 # Product OPC Formation Record
 
+> **Terminology:** Product OPC is LegalVC’s shorthand for Legal-sector Service-as-Software OPC. It describes the optional legal-sector product operating model; this record separately determines whether a dedicated legal operating entity is justified.
+
+
 - Project / Product ID:
 - Product maturity and customer evidence:
 - Revenue, cost and unit economics:

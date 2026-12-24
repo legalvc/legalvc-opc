@@ -44,7 +44,7 @@ The parties agree as follows.
 
 **LiLabs** means the shared professional-experience engineering workshop operated within LegalVC's operating architecture. It is not presumed to be a separate legal person.
 
-**Product OPC** means a separate operating entity that LegalVC may establish or designate after product maturity, if justified. It is not automatically a party or licensee under this Agreement.
+**Product OPC** means LegalVC’s shorthand for a **Legal-sector Service-as-Software OPC**: a legal-sector operating model that transforms authorized legal professional experience into standardized, repeatable, AI-enabled products and services. A separate operating entity may be established or designated after product maturity if justified. The term does not itself identify a contracting party or licensee under this Agreement.
 
 ## 4. Nature of relationship
 

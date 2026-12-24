@@ -43,7 +43,7 @@ The portfolio reference is an internal management and accounting classification 
 
 LiLabs is LegalVC's shared professional-experience engineering workshop. It is not presumed to be a separate legal person or contracting party. Any external service provider or separate legal entity must be separately identified and authorized.
 
-A future Product OPC does not automatically acquire any rights or become a party to this arrangement.
+For this Term Sheet, **Product OPC** means LegalVC’s shorthand for a **Legal-sector Service-as-Software OPC**, an optional legal-sector operating model that commercializes authorized professional experience through standardized, repeatable, AI-enabled products and services. A future Product OPC does not automatically acquire any rights or become a party to this arrangement.
 
 ## 3. Collaboration objective and scope
 

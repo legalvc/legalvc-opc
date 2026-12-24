@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="t d">
-<title id="t">AI-native LegalVC — Architecture v1.0</title>
-<desc id="d">LegalVC is an AI-enabled professional experience investment organization. LegalVC-OPC is its operating model. The architecture connects legal experience roughstones, internal A-E portfolios, professional experience collaboration, LiLabs engineering, AI-native capabilities and commercial products, with rights and governance across the lifecycle.</desc>
+<title id="t">AI-native LegalVC — Architecture v1.1</title>
+<desc id="d">LegalVC is an AI-enabled professional experience investment organization. LegalVC-OPC is its operating model. Product OPC is LegalVC's shorthand for a Legal-sector Service-as-Software OPC: an optional legal-sector operating model for turning authorized legal professional experience into standardized, repeatable AI-enabled products and services. A separate legal entity is created only when justified. The architecture connects roughstones, A-E portfolios, collaboration, LiLabs engineering, products and commercialization under rights and governance.</desc>
 <defs>
  <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#D8D4C9" stroke-width=".7"/></pattern>
  <marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#24272B"/></marker>
@@ -22,7 +22,7 @@
 <text x="72" y="112" font-size="44" font-weight="950" letter-spacing="-1.8">AI-native LegalVC</text>
 <text x="470" y="109" font-size="26" font-weight="700" fill="#62676B">Architecture</text>
 <rect x="1350" y="69" width="174" height="38" fill="#D7F36A" stroke="#24272B" stroke-width="2"/>
-<text x="1437" y="93" text-anchor="middle" class="ey">VERSION 1.0</text>
+<text x="1437" y="93" text-anchor="middle" class="ey">VERSION 1.1</text>
 
 <!-- CORE ORGANIZATION -->
 <rect x="72" y="145" width="1456" height="112" fill="#24272B" stroke="#24272B" stroke-width="2"/>
@@ -106,10 +106,11 @@
 <rect x="1135" y="796" width="367" height="70" fill="#D7F36A" stroke="#24272B" stroke-width="1.5"/>
 <text x="1318" y="822" text-anchor="middle" class="sh">Revenue &amp; Reinvestment</text>
 <text x="1318" y="846" text-anchor="middle" class="s">Feedback · Portfolio renewal</text>
+<text x="100" y="884" class="s" fill="#62676B">PRODUCT OPC = LEGAL-SECTOR SERVICE-AS-SOFTWARE OPC · Optional operating model; separate legal entity only when justified.</text>
 
 <!-- GOVERNANCE BAND -->
 <rect x="72" y="920" width="1456" height="52" fill="#24272B"/>
 <text x="96" y="942" class="ey lime">CROSS-CUTTING GOVERNANCE</text>
 <text x="96" y="960" class="s w">Rights &amp; provenance · IP · Data permissions · Evaluation · Risk · Human accountability</text>
-<text x="1528" y="990" text-anchor="end" font-size="10" fill="#777B7E">AI-NATIVE LEGAL EXPERIENCE INVESTMENT / V1.0</text>
+<text x="1528" y="990" text-anchor="end" font-size="10" fill="#777B7E">AI-NATIVE LEGAL EXPERIENCE INVESTMENT / V1.1</text>
 </svg>

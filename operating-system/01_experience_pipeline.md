@@ -6,6 +6,8 @@ Version: 2.0 | Applies to every LegalVC professional experience opportunity | Ow
 
 Discover Roughstone → Secure Development Rights → Evaluate Experience Asset → LiLabs Engineering → AI-native Productization → Product OPC Formation (if justified) → Commercialization & Reinvestment.
 
+**Product OPC** is LegalVC’s shorthand for a **Legal-sector Service-as-Software OPC**: a legal-sector operating model that turns authorized legal professional experience into standardized, repeatable, AI-enabled products and services. Using this operating model does not mean that every product must have a separate company; a separate operating entity remains an optional, post-maturity decision based on customer contracts, revenue, delivery obligations, risk and governance.
+
 | Stage | Name | Core question | Exit decision |
 |---|---|---|---|
 | R0 | Discover Roughstone | What human professional experience exists, who formed it, and in which real situations? | Record, research, hold or close |
@@ -60,7 +62,7 @@ Build a product around a defined customer task, using appropriate retrieval, Age
 
 ## R5 — Product OPC Decision
 
-LegalVC itself is the investment OPC. A Product OPC is optional and post-maturity. Compare operation within LegalVC, contractual project/license, partner operation and a dedicated Product OPC. Document contracts, revenue, liability, financing, governance, background rights, developed assets, contributor economics, LiLabs scope, customer data roles, termination and exit. Do not create an entity for every roughstone or product.
+LegalVC itself is the investment OPC. A Product OPC (Legal-sector Service-as-Software OPC) is optional and post-maturity. Compare operation within LegalVC, a contractual project/license, partner operation and a dedicated Product OPC operating entity. Document contracts, revenue, liability, financing, governance, background rights, developed assets, contributor economics, LiLabs scope, customer data roles, termination and exit. Do not create an entity for every roughstone or product.
 
 **Exit:** Product OPC Formation Record or documented no-formation decision.
 

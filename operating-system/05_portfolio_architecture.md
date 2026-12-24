@@ -14,7 +14,7 @@ LegalVC OPC remains the coordinating investment and operating organization. Port
 
 LiLabs / 律钻工坊 is a shared engineering and productization workshop across portfolios. It may allocate people, tools, evaluation capacity and development resources to more than one portfolio under documented work orders and cost allocation.
 
-Product OPC formation is a downstream decision based on product maturity, customer contracts, revenue, liability, governance, financing and regulatory analysis. A portfolio does not need its own Product OPC.
+Product OPC is LegalVC’s shorthand for a Legal-sector Service-as-Software OPC: a legal-sector operating model for turning authorized professional experience into standardized, repeatable, AI-enabled products and services. Its formation is a downstream decision based on product maturity, customer contracts, revenue, liability, governance, financing and regulatory analysis. A portfolio does not need its own Product OPC or a separate operating entity.
 
 ## 2. Initial portfolio taxonomy
 

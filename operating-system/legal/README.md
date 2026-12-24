@@ -16,7 +16,7 @@ The document suite must be read consistently with the canonical architecture:
 - **LegalVC-OPC** is LegalVC's OPC operating model and operating system. It is not a separate organization or legal entity and must not be named as a standalone contracting party.
 - **LegalVC A–E** are internal professional-experience investment portfolios. They are not legal persons, funds, separate contracting parties, asset-owning vehicles or liability silos. A portfolio code may be used for internal allocation only.
 - **LiLabs** is the shared professional-experience engineering workshop. It is an operating function/workshop, not presumed to be a separate legal person or rights owner. If an actual separate entity performs services, identify it by its verified legal name and contractual capacity.
-- **Product OPC** is optional and post-maturity. A future Product OPC is not automatically a party, licensee, successor, assignee or beneficiary under any LegalVC agreement. Its access to rights or assets requires a documented legal route and any required consent.
+- **Product OPC** is LegalVC’s shorthand for a **Legal-sector Service-as-Software OPC**, an optional post-maturity operating model for delivering authorized legal professional experience as standardized, repeatable, AI-enabled products and services. A separate operating entity may be established only when justified. A future Product OPC is not automatically a party, licensee, successor, assignee or beneficiary under any LegalVC agreement. Its access to rights or assets requires a documented legal route and any required consent.
 
 No template may be used to imply that the OPC operating model, a portfolio, LiLabs or a project code has independent legal personality.
 

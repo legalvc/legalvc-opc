@@ -32,7 +32,9 @@ Rights and lawful source are hard prerequisites. Then assess rarity, authenticit
 
 - **LegalVC** is itself the investment OPC: discovers, invests in and organizes roughstones.
 - **LiLabs / 律钻工坊** is the professional-experience engineering and AI productization workshop, combining human experts, engineers, Agents and evaluation.
-- **Product OPC** is optional and post-maturity; it operates a specific product and bears its contracted customer, revenue, delivery and liability obligations.
+- **Product OPC** is optional and post-maturity; where organized through a separate operating entity, that entity operates the specific product and bears the customer, revenue, delivery and liability obligations allocated to it by contract.
+
+Product OPC is LegalVC’s shorthand for a Legal-sector Service-as-Software OPC: a legal-sector operating model that turns authorized legal professional experience into standardized, repeatable, AI-enabled products and services. A separate operating entity may be established only when product maturity and operating needs justify it.
 
 Investment does not transfer a contributor's entire personal knowledge, skills or work product. Historical source-material rights and experience-development rights must be separately established. LiLabs is not 分田 Labs.
 

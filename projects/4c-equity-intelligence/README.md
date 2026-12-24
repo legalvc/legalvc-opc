@@ -56,7 +56,7 @@ Codex is the internal engineering execution tool. It is not the customer-facing 
 
 ## 6. Product OPC decision
 
-No independent Product OPC is presumed at the planning stage. Once product, customer contracts, revenue, delivery obligations, liability, governance and financing needs are evidenced, compare operation within LegalVC, contractual/partner operation and a dedicated Product OPC. Form only when justified.
+No independent Product OPC (Legal-sector Service-as-Software OPC) or separate operating entity is presumed at the planning stage. Once product, customer contracts, revenue, delivery obligations, liability, governance and financing needs are evidenced, compare operation within LegalVC, contractual/partner operation and a dedicated Product OPC operating entity. Form only when justified.
 
 ## 7. Current execution gate and permitted work
 

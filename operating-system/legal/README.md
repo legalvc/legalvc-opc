@@ -20,6 +20,8 @@ The document suite must be read consistently with the canonical architecture:
 
 No template may be used to imply that the OPC operating model, a portfolio, LEE or a project code has independent legal personality.
 
+Third-party trademark, product, software, professional-experience and data clearances are governed by [07 — Third-Party Product, Brand and IP Boundaries](../07_third_party_product_brand_and_ip_boundaries.md). The specific internal No-Go rule for 律钻 / LVZUANLAW independent software services must be checked before any customer-facing use.
+
 ## 3. Document hierarchy
 
 | Document | Function | When used |

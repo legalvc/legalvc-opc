@@ -4,16 +4,16 @@ Version: 2.0 | Applies to every LegalVC professional experience opportunity | Ow
 
 ## Investment sequence
 
-Discover Roughstone → Secure Development Rights → Evaluate Experience Asset → LiLabs Engineering → AI-native Productization → Product OPC Formation (if justified) → Commercialization & Reinvestment.
+Discover Roughstone → Secure Development Rights → Evaluate Experience Asset → LEE (Legal Experience Engineering) → AI-native Productization → Product OPC Formation (if justified) → Commercialization & Reinvestment.
 
-**Product OPC** is LegalVC’s shorthand for a **Legal-sector Service-as-Software OPC**: a legal-sector operating model that turns authorized legal professional experience into standardized, repeatable, AI-enabled products and services. Using this operating model does not mean that every product must have a separate company; a separate operating entity remains an optional, post-maturity decision based on customer contracts, revenue, delivery obligations, risk and governance.
+**Product OPC** is LegalVC's internal term for a legal-sector **Service-as-Software OPC operating model**. It describes the integration of duly authorized legal professional experience with AI so that professional capabilities are standardized into products and services that can be repeatedly sold, consistent with the policy direction expressed in Shanghai's OPC framework. In this definition, **Service-as-Software is not synonymous with Software-as-a-Service (SaaS)**. Software may be internal production infrastructure, a service-delivery interface, or a separately offered software product. The operating-model label does not determine what the customer actually buys, the legal classification of a service, trademark coverage, or licensing requirements; those questions must be assessed from the actual offering, delivery, contracts, charging and applicable rights. Product OPC is not a statutory company form, legal entity, product brand, trademark or professional licence. It is an optional, post-maturity operating arrangement; whether to establish or designate a separate operating entity depends on product maturity, customer contracts, revenue, delivery responsibility, risk, governance and regulatory requirements.
 
 | Stage | Name | Core question | Exit decision |
 |---|---|---|---|
 | R0 | Discover Roughstone | What human professional experience exists, who formed it, and in which real situations? | Record, research, hold or close |
 | R1 | Rights & Provenance | Who may contribute, access, extract, develop, use and commercialize which parts? | Authorized scope, clean-room redesign or stop |
 | R2 | Roughstone Evaluation | Is the experience distinctive, authentic, extractable, verifiable, reusable and commercially relevant? | Engineer, research further or stop |
-| R3 | LiLabs Engineering | Can expert judgment be represented, tested and maintained without losing context? | Asset pack, redesign or stop |
+| R3 | LEE | Can expert judgment be represented, tested and maintained without losing context? | Asset pack, redesign or stop |
 | R4 | AI-native Productization | Can an authorized product complete a bounded customer task safely and economically? | Pilot, iterate, partner or stop |
 | R5 | Product OPC Decision | Is a separate operating entity justified by maturity, contracts, liability, revenue or governance? | Form, defer or operate otherwise |
 | R6 | Commercialization & Reinvestment | Are usage, payment, unit economics and return allocation evidenced? | Scale, iterate, hold or exit |
@@ -46,9 +46,9 @@ Customer task, user, buyer, budget, frequency, substitutes and willingness to pa
 
 **Exit:** Roughstone Evaluation + Experience Profile + investment recommendation.
 
-## R3 — LiLabs Engineering
+## R3 — LEE (Legal Experience Engineering)
 
-LiLabs / 律钻工坊 brings together legal experts, human engineers, AI Agents and professional evaluation. Convert the roughstone into a task/context model, provenance-linked Experience Profile, domain concepts, judgment points, decision rules, Skills, workflow/state model, input/output schemas, exceptions, synthetic/authorized tests, quality rubric and maintenance plan.
+LEE organizes the engineering work for the approved project. Legal experts, human engineers, AI Agents and professional evaluators work within the documented authorization scope. Convert the roughstone into a task/context model, provenance-linked Experience Profile, domain concepts, judgment points, decision rules, Skills, workflow/state model, input/output schemas, exceptions, synthetic/authorized tests, quality rubric and maintenance plan.
 
 Deterministic calculations must use tested code. Human engineering effort may reduce as tooling matures; expert judgment, quality governance and legal accountability remain.
 
@@ -62,7 +62,7 @@ Build a product around a defined customer task, using appropriate retrieval, Age
 
 ## R5 — Product OPC Decision
 
-LegalVC itself is the investment OPC. A Product OPC (Legal-sector Service-as-Software OPC) is optional and post-maturity. Compare operation within LegalVC, a contractual project/license, partner operation and a dedicated Product OPC operating entity. Document contracts, revenue, liability, financing, governance, background rights, developed assets, contributor economics, LiLabs scope, customer data roles, termination and exit. Do not create an entity for every roughstone or product.
+LegalVC itself is the investment OPC. A Product OPC (legal-sector Service-as-Software operating model) is optional and post-maturity. Compare operation within LegalVC, a contractual project/license, partner operation and a dedicated Product OPC operating entity. Document contracts, revenue, liability, financing, governance, background rights, developed assets, contributor economics, LEE scope, customer data roles, termination and exit. Do not create an entity for every roughstone or product.
 
 **Exit:** Product OPC Formation Record or documented no-formation decision.
 

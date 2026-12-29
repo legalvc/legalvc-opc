@@ -84,7 +84,7 @@ At a minimum, track:
 ### Cost and revenue attribution
 
 - Attribute directly traceable costs and revenue to the relevant portfolio first.
-- Allocate shared platform/LiLabs costs using a documented, consistent driver such as approved time records, compute usage, engineering days or measured service usage.
+- Allocate shared platform/LEE engineering costs using a documented, consistent driver such as approved time records, compute usage, engineering days or measured service usage.
 - Do not allocate the same cost twice. Record the allocation method, period, source data and any override.
 - Portfolio-level management reports are analytical views; legal ownership, accounting recognition, tax treatment and statutory books remain with the actual legal entity.
 - No separate bank account or independent legal property pool is implied by a portfolio code.

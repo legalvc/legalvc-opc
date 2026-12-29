@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="t d">
 <title id="t">LegalVC — Agentic Operating System Architecture v1.2</title>
-<desc id="d">LegalVC is the organization and ownership entity. Its Agentic Operating System integrates corporate governance, LegalVC-OPC as the operating model, A-E portfolios, human-agent orchestration, credits, experience rights, LiLabs engineering and product commercialization. Product OPC is the shorthand for a Legal-sector Service-as-Software OPC, an optional legal-sector operating model; a separate legal entity is created only when justified. Product OPC status does not itself confer contract-party or licensee status or transfer experience rights.</desc>
+<desc id="d">LegalVC is the organization and ownership entity. Its Agentic Operating System integrates corporate governance, LegalVC-OPC as the operating model, A-E portfolios, human-agent orchestration, credits, experience rights, LEE engineering and product commercialization. Product OPC is LegalVC's internal term for a legal-sector Service-as-Software operating model that standardizes authorized legal professional capabilities into repeatedly sellable products and services. Service-as-Software is not synonymous with SaaS. Product OPC is not a legal entity, trademark or professional licence; formation is optional and post-maturity.</desc>
 <defs>
  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#D8D4C9" stroke-width=".7"/></pattern>
  <marker id="ad" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#24272B"/></marker>
@@ -93,7 +93,7 @@
 
 <!-- LILABS -->
 <rect x="550" y="650" width="450" height="220" rx="3" fill="#D7F36A" class="panel"/><rect x="550" y="650" width="450" height="10" fill="#24272B"/>
-<text x="574" y="693" class="ey">06 / EXPERIENCE ENGINEERING</text><text x="574" y="725" class="h">LiLabs</text>
+<text x="574" y="693" class="ey">06 / EXPERIENCE ENGINEERING</text><text x="574" y="725" class="h">LEE</text>
 <text x="658" y="724" class="s" font-weight="800">SHARED ENGINEERING WORKSHOP</text>
 <text x="574" y="752" class="b">Structure knowledge, rules, exceptions and context</text>
 <text x="574" y="775" class="b">Build Skills · Workflows · Evaluation Assets</text>

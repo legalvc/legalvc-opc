@@ -68,7 +68,7 @@ For arrangements entered into or carried out in Hong Kong by the relevant LegalV
 - **LegalVC:** 组织及法律/所有权主体；以 OPC 方式运行投资组织，负责发现、投资和组织原石，管理投资组合、权利路径、资源与阶段决策。具体签约时必须使用其实际登记的法律实体全称及登记资料。
 - **LegalVC-OPC:** LegalVC 的 OPC 运营模式及操作系统，不是独立组织或法律实体。
 - **LEE (Legal Experience Engineering，法律经验工程):** LegalVC 原石投资流程中的工程化环节；在明确授权范围内组织经验提取、建模、软件实现、Agent/工作流开发、评测和版本维护。LEE 本身不是独立组织、团队、法律主体或品牌，不因执行工程工作而取得原石或成果权利。具体工作可由 LegalVC 项目人员或经单独授权的服务提供方承担，合同必须识别实际主体和权利范围。
-- **Product OPC:** LegalVC 对 Legal-sector Service-as-Software OPC 的简称，是可选、后置的法律行业产品经营形态；若另行配置独立经营主体，其负责特定产品运营、客户合同、交付、收入、风险和责任。主体设立及权利承接须分别决策并以书面安排落实。
+- **Product OPC:** LegalVC 对法律垂直领域 Service-as-Software OPC 经营模式的内部称谓，指将经合法授权的法律专业经验与 AI 深度融合，把专业能力标准化为可重复销售的产品和服务。Service-as-Software 不等同于 SaaS；软件可以作为内部生产工具、服务交付界面或独立对外销售的软件产品。具体客户购买的服务、商标分类和授权要求，依据实际产品、合同、收费和交付方式分别判断。Product OPC 是经营模式描述，不是法定企业类型、独立法律主体、品牌、商标或执业许可；是否另设经营主体，按成熟度和实际经营需要决定。
 - **Professional Experience Contributors / Experience Rights Holders:** 律师、法务、专家、律所或团队等经验贡献者/持有人；其贡献、权利和收益须分别约定。
 
 LegalVC 投资或取得特定开发权，不意味着取得贡献者全部知识、技能、一般专业能力或全部工作成果。历史材料权利与经验开发权必须分别核验。LEE 不是 FINTIAN 体系中的“律钻工坊”；双方组织、人员、品牌、技术和知识产权关系均不因名称或项目合作而推定。

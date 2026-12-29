@@ -1,0 +1,2 @@
+product_id,portfolio_id,roughstone_ids,provider_ids,project_id,target_task,product_status,customer_evidence,product_opc_status,proposed_total_envelope_cny,approved_budget_ceiling_cny,budget_released_cny,cumulative_spend_cny,owner,next_gate,updated_at
+PRD-4C-001,LVC-A,RS-4C-001,RP-4C-001,LV-2026-001,Explore and compare initial founder equity structure scenarios,PLANNED_NOT_BUILT,DISCOVERY_HYPOTHESES_NO_CONFIRMED_CUSTOMER,DEFERRED_NO_ENTITY_DECISION,220000,0,0,0,Human Organizer,L1_RIGHTS_AND_ROUGHSTONE_EVALUATION,2026-12-13

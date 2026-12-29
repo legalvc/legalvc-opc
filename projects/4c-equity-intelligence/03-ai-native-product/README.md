@@ -127,9 +127,17 @@ Do not over-engineer. Choose the simplest architecture that can pass the stated 
 
 ## 10. Product vs. Product OPC
 
-This document defines a product. It does not define or create a Product OPC.
+This document defines the product. It does not define or create the business operation or a legal entity.
 
-Product OPC is a possible operating model considered only after product, customer, contract, revenue, responsibility, governance and risk requirements are evidenced. The current product register records Product OPC status as DEFERRED_NO_ENTITY_DECISION.
+Under LegalVC's working definition, Product OPC is the project-level application of the service-as-software OPC model described in item (12) of Shanghai's 2026 OPC Implementation Opinions: integrate industry experience with AI and standardize professional capability into repeatably sellable products and services.
+
+The operating design can be developed from the early venture and validation stage. It does not have to wait for product-market fit. However:
+- the existence of this product concept alone does not prove a functioning Product OPC;
+- customer-facing operations require appropriate rights, regulatory, professional, data and investment approvals;
+- the current project status is CANDIDATE_MODEL_NOT_YET_OPERATIONAL;
+- whether a separate entity is needed remains DEFERRED_NO_ENTITY_DECISION.
+
+See [Product OPC / Service-as-Software OPC Framework](../04-product-opc/README.md).
 
 ## 11. Release status
 
@@ -139,5 +147,5 @@ Related documents:
 - Customer Pilot Plan
 - Codex Development Plan
 - Experience Asset Inventory
-- Product OPC Formation & Decision Framework
+- Product OPC / Service-as-Software OPC Framework
 - Investment Gates

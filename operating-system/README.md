@@ -109,7 +109,7 @@ Agent 可搜集、整理、分析和提出建议；Human Organizer 负责投资�
 
 ## 11. Weekly operating cadence
 
-Monday: 原石机会筛选；Tuesday: 专家接触与经验重构；Wednesday: 权利和原石评价；Thursday: LiLabs 工程化与评测；Friday: 客户证据、经济性和 Gate 决策。暂停或终止是有效决策。
+Monday: 原石机会筛选；Tuesday: 专家接触与经验重构；Wednesday: 权利和原石评价；Thursday: LEE 法律经验工程化与评测；Friday: 客户证据、经济性和 Gate 决策。暂停或终止是有效决策。
 
 ## 12. Repository map
 

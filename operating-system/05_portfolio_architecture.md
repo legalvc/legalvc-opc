@@ -12,9 +12,9 @@ LegalVC-OPC operates one investment platform and manages multiple internal thema
 
 LegalVC OPC remains the coordinating investment and operating organization. Portfolios A–E are internal management and accounting dimensions. Unless separately established through valid corporate and regulatory procedures, a portfolio is not a company, partnership, fund, branch, separate legal person, separate owner of property, or liability ring-fence.
 
-LiLabs / 律钻工坊 is a shared engineering and productization workshop across portfolios. It may allocate people, tools, evaluation capacity and development resources to more than one portfolio under documented work orders and cost allocation.
+**LEE (Legal Experience Engineering，法律经验工程)** is the engineering stage within LegalVC's roughstone-investment process. It covers authorized experience extraction, structuring, modelling, technical implementation, evaluation and maintenance. LEE is not a separate workshop, organization, legal person or brand. Project work may be performed by LegalVC project personnel or specifically authorized service providers; the actual contracting party, scope, access and deliverables must be documented.
 
-Product OPC is LegalVC’s shorthand for a Legal-sector Service-as-Software OPC: a legal-sector operating model for turning authorized professional experience into standardized, repeatable, AI-enabled products and services. Its formation is a downstream decision based on product maturity, customer contracts, revenue, liability, governance, financing and regulatory analysis. A portfolio does not need its own Product OPC or a separate operating entity.
+**Product OPC** is LegalVC's internal term for a legal-sector **Service-as-Software OPC operating model**. It describes integrating duly authorized legal professional experience with AI to standardize professional capabilities into products and services that can be repeatedly sold, following the policy direction expressed in Shanghai's OPC framework. Service-as-Software is not synonymous with Software-as-a-Service (SaaS): software may be internal production infrastructure, a service-delivery interface, or a separately offered software product. Actual customer-facing services, trademark coverage and licensing requirements are assessed from the real offering, delivery, contracts and fees—not inferred from the operating-model label. Formation is optional and post-maturity; a portfolio does not need its own Product OPC or a separate operating entity.
 
 ## 2. Initial portfolio taxonomy
 
@@ -60,7 +60,7 @@ LegalVC-OPC maintains one portfolio mandate and one portfolio record for each A�
 - opportunity prioritization and roughstone evaluation;
 - rights and provenance review;
 - portfolio-level budget proposals and release decisions;
-- LiLabs resource requests and allocation;
+- LEE engineering-resource requests and allocation;
 - product opportunities, partner economics and return tracking;
 - stop, hold, reclassification and exit decisions.
 
@@ -74,7 +74,7 @@ At a minimum, track:
 - approved budget ceiling, budget released and cumulative spend;
 - cash contributions actually received, with payer, date, basis and restrictions;
 - direct project and portfolio costs;
-- shared LiLabs and platform costs, with allocation driver and period;
+- shared LEE engineering and platform costs, with allocation driver and period;
 - portfolio-attributed revenue, cash collected, receivables and refunds;
 - contractual royalties, license fees, contributor compensation and project distributions;
 - committed but unpaid obligations;
@@ -112,7 +112,7 @@ The internal project-level role **Roughstone Provider** is retained for traceabi
 
 ## 8. Portfolio reporting and review
 
-Review each portfolio at least quarterly, and at each material gate. The report should show roughstone supply, rights status, experience evaluation, LiLabs throughput, product pipeline, customer evidence, budget versus actual, revenue and unit economics, provider concentration, unresolved risks and next decisions.
+Review each portfolio at least quarterly, and at each material gate. The report should show roughstone supply, rights status, experience evaluation, LEE throughput, product pipeline, customer evidence, budget versus actual, revenue and unit economics, provider concentration, unresolved risks and next decisions.
 
 Core portfolio KPIs:
 - qualified roughstone candidates and providers;
@@ -121,7 +121,7 @@ Core portfolio KPIs:
 - time from discovery to rights clearance and asset pack;
 - validated experience assets and eval coverage;
 - product opportunities reaching customer pilots and paid usage;
-- portfolio revenue, gross margin and allocated LiLabs cost;
+- portfolio revenue, gross margin and allocated LEE engineering cost;
 - repeatable provider contribution and retention;
 - concentration and rights/maintenance continuity risk.
 

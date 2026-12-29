@@ -40,6 +40,6 @@ Do not silently delete or rewrite historical decisions. The newer roughstone reg
 5. Record the permitted rights scope; a register row does not authorize any data use.
 6. Do not store client names, matter identifiers, personal data or confidential content.
 7. Record zero spend explicitly when no budget has been released.
-8. Stages: R0 Discover, R1 Rights, R2 Evaluate, R3 LiLabs Engineering, R4 Productization, R5 Product OPC Decision, R6 Commercialize & Reinvest.
+8. Stages: R0 Discover, R1 Rights, R2 Evaluate, R3 LEE (Legal Experience Engineering), R4 Productization, R5 Product OPC Decision, R6 Commercialize & Reinvest.
 9. Decisions: PASS, CONDITIONAL_PASS, HOLD, STOP. A planning thesis is not a gate approval.
 10. A register entry does not itself authorize contract execution, product release, entity formation or spending.

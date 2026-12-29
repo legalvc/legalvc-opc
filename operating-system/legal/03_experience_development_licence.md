@@ -12,7 +12,7 @@ Related: Master Collaboration Agreement; Project Work Order; Rights & Provenance
 
 The person signing as Licensor must be the verified rights holder or an authorized grantor for each right listed below. A Professional Experience Contributor is not presumed to be the rights holder.
 
-“LegalVC-OPC” is an operating model, not a separate legal person. LegalVC A–E are internal portfolios, not parties. LiLabs is a shared engineering workshop and does not independently become a licensee or owner by virtue of this document. **Product OPC** means LegalVC’s shorthand for a **Legal-sector Service-as-Software OPC**; the operating-model label does not itself identify a legal person or make it a licensee. A Product OPC is not a licensee unless the relevant legal person is expressly identified and authorized.
+“LegalVC-OPC” is an operating model, not a separate legal person. LegalVC A–E are internal portfolios, not parties. LEE (Legal Experience Engineering，法律经验工程) describes an engineering stage, not a legal person, licence holder or rights owner. **Product OPC** means LegalVC's internal term for a legal-sector **Service-as-Software OPC operating model**; the operating-model label does not itself identify a legal person or make it a licensee. A Product OPC is not a licensee unless the relevant legal person is expressly identified and authorized.
 
 ## 2. Licensed subject matter
 
@@ -53,13 +53,13 @@ No item is included merely because it is mentioned during an interview or appear
 
 3.4 The Licensor retains all rights not expressly granted. The Licensee shall not claim ownership of the Licensor's general knowledge, skills or professional capabilities merely because they were discussed or used in the Project.
 
-## 4. Permitted recipients and LiLabs access
+## 4. Permitted recipients and LEE engineering access
 
-4.1 The Licensee may allow its personnel and specifically approved LiLabs experts, engineers and AI Agents to access the Licensed Subject Matter only to the extent necessary for the authorized purposes.
+4.1 The Licensee may allow its personnel and specifically approved experts, engineers, external providers and AI Agents assigned to perform LEE work to access the Licensed Subject Matter only to the extent necessary for the authorized purposes.
 
 4.2 Each human recipient must be bound by written confidentiality, security and restricted-use obligations. Technical access must be role-based, logged where appropriate and limited to the minimum necessary.
 
-4.3 LiLabs is not an independent rights owner or licensee by default. The Licensee remains responsible for ensuring that its personnel and service providers comply with this Licence.
+4.3 LEE is not an independent rights owner or licensee. The Licensee remains responsible for ensuring that its personnel and service providers comply with this Licence.
 
 4.4 External contractors or service providers may access the Licensed Subject Matter only if identified or approved in writing and subject to equivalent obligations.
 

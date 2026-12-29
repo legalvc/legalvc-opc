@@ -8,7 +8,7 @@ Establish the lawful basis and scope for each step in developing professional ex
 
 ## Parties to map
 
-Experience contributor/practitioner; experience holder or organization; source-material custodian; employer, firm, client, counterparty and third parties; project entity, LiLabs, Product OPC and customer; professional reviewer and authorized approver.
+Experience contributor/practitioner; experience holder or organization; source-material custodian; employer, firm, client, counterparty and third parties; project entity, persons or providers performing LEE engineering work, Product OPC and customer; professional reviewer and authorized approver.
 
 ## Rights matrix — minimum fields
 

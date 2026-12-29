@@ -39,7 +39,7 @@ The Rights & Provenance Matrix under `../templates/04_rights_and_provenance_matr
 1. Complete the LegalVC contracting entity's exact registered particulars from authoritative corporate records. Do not sign using “LegalVC OPC” as if it were a separate company.
 2. Identify each individual or organization by its correct legal capacity. A Professional Experience Contributor is not necessarily the Experience Rights Holder, material custodian, employer, client or authorized licensor.
 3. Do not name LegalVC A–E as parties. Identify the relevant portfolio only as an internal reference.
-4. Do not name LiLabs as a party unless a verified legal person is actually contracting. Where LiLabs personnel or agents perform work, document them as authorized personnel/service providers under LegalVC's control and confidentiality obligations.
+4. Do not name LEE as a party: LEE is an engineering stage, not a legal person. Where personnel or an external provider perform LEE work, identify the actual person or entity, contractual capacity, authorized access, scope and applicable confidentiality/security obligations.
 5. A Product OPC may join only through an express written accession, novation, licence, subcontract or other documented arrangement, as legally appropriate. Do not assume automatic transfer or sublicensing.
 6. No rights are granted by a discussion, interview invitation, contributor registration, letter of intent, term sheet or “agreed in principle” status unless the relevant signed document expressly says so.
 7. The rights granted must be no broader than the authority actually held by the grantor and the uses expressly approved in the project schedule.
@@ -53,7 +53,7 @@ Before any extraction, engineering or product use, complete and approve:
 - permitted and prohibited uses;
 - Background Experience and Project Experience distinction;
 - data and confidentiality classification;
-- LiLabs/developer access route;
+- LEE project participant / developer access route;
 - downstream Product OPC or customer access route, if any;
 - consideration and approval status;
 - governing law, dispute resolution and required legal review.

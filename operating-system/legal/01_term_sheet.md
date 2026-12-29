@@ -41,9 +41,9 @@ The contributor designation is descriptive only. The counterparty's actual right
 
 The portfolio reference is an internal management and accounting classification only. LegalVC A–E are not separate legal entities, funds, contracting parties or independent asset-owning vehicles.
 
-LiLabs is LegalVC's shared professional-experience engineering workshop. It is not presumed to be a separate legal person or contracting party. Any external service provider or separate legal entity must be separately identified and authorized.
+LEE (Legal Experience Engineering，法律经验工程) describes the engineering stage in LegalVC's process, not a separate legal person or contracting party. Any external service provider or separate legal entity must be separately identified and authorized under its actual legal name and contractual capacity.
 
-For this Term Sheet, **Product OPC** means LegalVC’s shorthand for a **Legal-sector Service-as-Software OPC**, an optional legal-sector operating model that commercializes authorized professional experience through standardized, repeatable, AI-enabled products and services. A future Product OPC does not automatically acquire any rights or become a party to this arrangement.
+For this Term Sheet, **Product OPC** is LegalVC's internal term for a legal-sector **Service-as-Software OPC operating model**: integrating authorized legal professional experience with AI to standardize professional capabilities into products and services that can be repeatedly sold. Service-as-Software is not synonymous with Software-as-a-Service (SaaS). The label does not determine the actual customer-facing service, trademark classification or licence requirements. A future Product OPC operating entity does not automatically acquire any rights or become a party to this arrangement.
 
 ## 3. Collaboration objective and scope
 
@@ -69,7 +69,7 @@ The parties will separately identify:
 4. any employer, firm, client, counterparty or third party whose rights or confidentiality may be affected;
 5. any authorized representative granting permission;
 6. LegalVC's authorized project decision-maker;
-7. LiLabs personnel and other approved development service providers.
+7. persons specifically authorized to perform LEE work and other approved development service providers.
 
 A contributor may not grant rights it does not own or control. Any representation of authority must be supported by evidence and limited to the stated scope.
 
@@ -90,7 +90,7 @@ Proposed licence scope (to be completed in the Experience Development Licence):
 - Territory: [●]
 - Term: [●]
 - Exclusivity: [Non-exclusive by default / specify if otherwise]
-- Access by LiLabs / named developers: [●]
+- Access by LEE project participants / named developers: [●]
 - Model use: [retrieval / inference / evaluation / training / fine-tuning — specify each separately]
 - Product and customer use: [●]
 - Sublicensing / Product OPC access: [Not permitted unless expressly approved / specify]
@@ -132,7 +132,7 @@ Any equity, securities, pooled-return or partnership-like proposal must be docum
 - Contributor lead: [●]
 - Rights verification owner: [●]
 - Professional reviewer: [●]
-- Technical lead / LiLabs coordinator: [●]
+- Technical lead / LEE engineering contact: [●]
 - Approval authority for scope, budget and release: [●]
 
 No employee, contributor, agent or service provider may bind LegalVC, incur expenditure, make a customer commitment or grant rights on LegalVC's behalf unless expressly authorized in writing.

@@ -11,7 +11,7 @@ Master Collaboration Agreement date: [●]
 Work Order number / version: [●]  
 Effective date: [●]
 
-“LegalVC-OPC” is the operating model, not a separate contracting party. LegalVC A–E are internal portfolio references only. LiLabs is the shared engineering workshop and is not presumed to be a separate legal person or rights owner.
+“LegalVC-OPC” is the operating model, not a separate contracting party. LegalVC A–E are internal portfolio references only. LEE (Legal Experience Engineering，法律经验工程) describes the engineering stage, not a separate legal person, contracting party or rights owner.
 
 ## 2. Project identification
 
@@ -77,15 +77,15 @@ Attach the approved Rights & Provenance Matrix and Experience Development Licenc
 
 No activity outside the documented scope is authorized. If a required right is missing, pause the affected work package.
 
-## 6. LiLabs and development resources
+## 6. LEE engineering scope and development resources
 
-LiLabs coordinator: [●]  
+LEE engineering contact: [●]  
 Approved experts / engineers / agents: [●]  
 External service providers: [identify exact legal names and scope, if any]  
 Systems / repositories: [●]  
 Access controls: [●]
 
-LiLabs personnel may access only the minimum materials needed for approved work. Their access does not confer ownership or independent licence rights.
+persons assigned to perform LEE work may access only the minimum materials needed for approved work. Their access does not confer ownership or independent licence rights.
 
 ## 7. Economic terms
 

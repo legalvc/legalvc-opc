@@ -1,6 +1,6 @@
 # Product OPC Formation Record
 
-> **Terminology:** Product OPC is LegalVC’s shorthand for Legal-sector Service-as-Software OPC. It describes the optional legal-sector product operating model; this record separately determines whether a dedicated legal operating entity is justified.
+> **Terminology:** Product OPC is LegalVC's internal term for a legal-sector Service-as-Software operating model: integrating duly authorized legal professional experience with AI to standardize professional capabilities into products and services that can be repeatedly sold. Service-as-Software is not synonymous with SaaS. Software may be internal production infrastructure, a service-delivery interface or a separately offered software product. This record separately determines whether a dedicated legal operating entity is justified.
 
 
 - Project / Product ID:
@@ -11,7 +11,7 @@
 - Jurisdiction / regulatory analysis:
 - Background experience and source rights:
 - Developed assets / licenses / contributor economics:
-- LiLabs scope and compensation:
+- LEE engineering scope, actual service provider and compensation:
 - Customer data roles and controls:
 - Alternatives: LegalVC operation / contractual project / partner / separate entity:
 - Governance, financing and capitalization:

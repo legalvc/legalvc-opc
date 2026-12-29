@@ -8,7 +8,7 @@ Product opportunity: PRD-4C-001
 
 ## Investment thesis
 
-Test whether professional experience found in the traditional 4C equity legal service can be lawfully identified, developed and commercialized as a new AI-native product for a validated customer task.
+Test whether professional experience found in the traditional 4C equity legal service can be lawfully identified, developed and commercialized as standardized AI-enabled products and services for validated customer tasks, through a potential service-as-software OPC venture.
 
 This is not an assumption that the old service, its methodology or its materials can automatically be transferred into a product. The investment path has separate gates for rights, experience sufficiency, product definition, technical quality, customer evidence and operating model.
 
@@ -21,7 +21,8 @@ This is not an assumption that the old service, its methodology or its materials
 | Development rights | Pending written confirmation and scope |
 | AI-native product | PLANNED_NOT_BUILT |
 | Customer evidence | Discovery hypotheses; no confirmed pilot customer |
-| Product OPC | DEFERRED_NO_ENTITY_DECISION |
+| Service-as-Software OPC | Candidate operating model; not yet evidenced as operational |
+| Dedicated OPC entity decision | DEFERRED_NO_ENTITY_DECISION |
 | Approved budget ceiling | CNY 0 |
 | Budget released | CNY 0 |
 | Cumulative spend recorded | CNY 0 |
@@ -41,6 +42,8 @@ The proposed total pilot envelope is CNY 220,000. It is a planning ceiling only,
 
 Each subsequent gate requires evidence, a written decision and authorization by the legally empowered person or entity. No gate is approved merely because a plan or budget table exists.
 
+The service-as-software operating design can be explored in parallel with early rights and customer discovery. Product building and customer-facing operation remain subject to appropriate rights, regulatory, professional, data and investment approvals. A separate legal entity is not a prerequisite for every early test; its need must be evaluated based on actual operations.
+
 ## Stop / hold conditions
 
 - no authority to use original 4C proprietary methods or restricted materials;
@@ -57,7 +60,7 @@ Each subsequent gate requires evidence, a written decision and authorization by 
 - [Traditional Service Baseline](../01-traditional-service/README.md)
 - [Experience Asset Inventory](../02-experience-assets/README.md)
 - [AI-native Product Architecture](../03-ai-native-product/README.md)
-- [Product OPC Formation & Decision Framework](../04-product-opc/README.md)
+- [Product OPC / Service-as-Software Framework](../04-product-opc/README.md)
 - [Detailed Investment Gates](Investment_Gates.md)
 
 This is an internal project planning record. It does not approve expenditure, establish ownership, authorize product development, create a separate entity or constitute an investment offer.

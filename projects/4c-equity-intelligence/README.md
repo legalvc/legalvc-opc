@@ -10,7 +10,7 @@ Product opportunity: PRD-4C-001
 
 ## 1. Project purpose
 
-The 4C project examines whether professional experience associated with an existing traditional equity legal-service product can be lawfully identified, rights-cleared, evaluated, engineered and commercialized through a new AI-native product.
+The 4C project examines whether professional experience associated with an existing traditional equity legal-service product can be lawfully identified, rights-cleared, evaluated, engineered and commercialized through a new AI-native product and a service-as-software OPC operating model.
 
 The project is an investment and validation project. It is not merely a software development project and not a claim that the historic service, method, name, files or customer relationships can automatically be transferred into a new product.
 
@@ -21,20 +21,23 @@ The project is an investment and validation project. It is not merely a software
 | 01 | **4C Traditional Equity Legal Service** | Existing conventional equity-related legal-service product; historical practice and business baseline | Identified; current operating and commercial evidence require verification |
 | 02 | **4C Experience Assets** | Specific professional judgment, workflows, decision criteria, exception handling and capabilities identified from practice | Initial hypotheses; no proprietary source asset approved for product use |
 | 03 | **4C AI-native Product** | New product applying authorized and expert-validated experience to a bounded customer task | PLANNED_NOT_BUILT |
-| 04 | **Product OPC** | Optional operating model for commercializing the product and organizing its contracts, delivery, responsibility and economics | DEFERRED_NO_ENTITY_DECISION |
+| 04 | **4C Product OPC** | The candidate service-as-software OPC venture / operating arrangement for repeatably delivering AI-enabled standardized professional capabilities | CANDIDATE_MODEL_NOT_YET_OPERATIONAL; separate entity decision deferred |
 
 These objects must not be conflated:
 
 - The traditional service is what professionals previously delivered to customers.
 - Experience Assets are the underlying capabilities that may be independently identified, sourced, authorized, structured and validated.
 - The AI-native Product is a new customer-facing product; it is not a replica of the old service menu.
-- Product OPC is an operating model, not the product, not an automatic separate legal entity and not a statutory company form.
+- Product OPC is the venture / operating arrangement that organizes domain experience, AI, software, necessary human expertise, customer acquisition, repeatable delivery, accountability and commercial operations. It is not the product itself or a statutory company form.
+- A Product OPC may start during early validation; a dedicated legal entity is a separate implementation decision.
 
 ## 3. Research and investment path
 
 The project tests a sequence of hypotheses, not an automatic conversion:
 
-**Traditional Service Baseline → Experience Discovery & Rights → Experience Engineering → AI-native Product → Customer & Unit-Economics Validation → Optional Product OPC Decision**
+**Traditional Service Baseline → Experience Discovery & Rights → Experience Engineering → AI-native Product & Standardized Service → Customer / Commercial Validation → OPC Operating Design and Entity Decision**
+
+The operating design can be developed during early validation. The entity decision does not have to wait for product-market fit, but should be supported by the actual contracting, rights, delivery, responsibility, governance and financing needs.
 
 Each transition requires independent evidence and a documented decision:
 
@@ -42,10 +45,21 @@ Each transition requires independent evidence and a documented decision:
 2. Identify which professional capabilities are genuinely reusable and which are client-specific or context-bound.
 3. Confirm the contributor, experience holder, material custodian, rights holder and permitted development scope.
 4. Engineer authorized experience into assets with source provenance, conditions, counterexamples, tests and escalation limits.
-5. Build a new product around a validated customer task; measure real use, professional quality, willingness to pay and delivery costs.
-6. Decide whether the product should operate inside LegalVC, through contractual partners or through a dedicated Product OPC operating entity.
+5. Standardize the capability into a product and/or service that can be delivered repeatedly; validate real use, professional quality, willingness to pay and delivery costs.
+6. Operate as a service-as-software OPC where the business substance supports that model; decide separately whether to use an existing entity, contractual/partner structure or dedicated OPC enterprise.
 
-## 4. Current evidence and execution status
+## 4. Policy reference
+
+The relevant policy reference is item (12), “培育服务即软件型OPC,” of the Shanghai Municipal People's Government General Office's *Implementation Opinions on Accelerating the AI-driven Innovation and Entrepreneurship Ecosystem* (沪府办〔2026〕26号; issued 18 December 2026 and published 23 December 2026).
+
+It supports deep integration of industry experience and knowledge with AI in vertical sectors including law, standardization of professional capabilities into repeatably sellable products and services, and scenario matching to help OPCs obtain initial use cases and orders.
+
+- [Shanghai Municipal Government — Implementation Opinions, item (12)](https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html)
+- [Shanghai Municipal Government — Official policy interpretation, section IV](https://www.shanghai.gov.cn/wzjd/20261223/341d97cee5394d2fa93bb7235572850a.html)
+
+LegalVC's term **Product OPC** is an internal working term for applying this service-as-software OPC model to LegalVC's portfolio and project operations. It is not the official name of a separate legal form or a government certification.
+
+## 5. Current evidence and execution status
 
 | Item | Current status |
 |---|---|
@@ -61,23 +75,24 @@ Each transition requires independent evidence and a documented decision:
 | Approved budget ceiling | CNY 0 |
 | Budget released / cumulative spend | CNY 0 / CNY 0 |
 | Proposed total pilot envelope | CNY 220,000 planning ceiling only; not approved |
-| Product OPC | DEFERRED_NO_ENTITY_DECISION |
+| Service-as-Software OPC operation | Candidate model; not yet evidenced as operational |
+| Dedicated OPC entity decision | DEFERRED_NO_ENTITY_DECISION |
 
 The agreement in principle to serve as a project-level Roughstone Provider (RP-4C-001) is recorded separately from any executed development licence, historical-material permissions, product rights or commercial terms. The public-facing role description may be Professional Experience Contributor only within the agreed scope and subject to documentation.
 
 LegalVC A–E are internal management portfolios, not independent companies or funds. Assignment to LegalVC A does not change rights status, budget, gate status or product-development status.
 
-## 5. Project structure
+## 6. Project structure
 
 | Directory | Purpose |
 |---|---|
 | [01-traditional-service](01-traditional-service/README.md) | Existing traditional service product, historical baseline and evidence requirements |
 | [02-experience-assets](02-experience-assets/README.md) | Candidate experience asset inventory, provenance, rights and validation |
 | [03-ai-native-product](03-ai-native-product/README.md) | New product architecture, customer pilot and Codex development plan |
-| [04-product-opc](04-product-opc/README.md) | Optional Product OPC operating-model and entity decision framework |
+| [04-product-opc](04-product-opc/README.md) | Service-as-Software OPC operating model and separate entity decision framework |
 | [05-investment](05-investment/README.md) | Investment stage gates, budget ceilings, status and decision records |
 
-## 6. Rights and data boundaries
+## 7. Rights and data boundaries
 
 Do not treat the following as one undifferentiated asset:
 
@@ -93,17 +108,18 @@ A public article is a historical research source, not a licence to use underlyin
 
 If historical rights cannot be secured, any clean-room route must be genuinely independent and must not use restricted confidential or proprietary source materials.
 
-## 7. Scope boundary
+## 8. Scope boundary
 
 This repository records the LegalVC investment project and its evidence. It does not establish that:
 - the old service remains commercially active;
 - any proprietary source asset is owned or licensed for product use;
 - the new AI-native product has been built or validated;
 - customers, revenue or product-market fit have been confirmed;
-- a Product OPC or separate operating entity has been formed;
+- a service-as-software OPC operation is already running;
+- a dedicated Product OPC entity has been formed;
 - any professional licence, trademark permission or regulatory approval has been obtained.
 
-## 8. Related LegalVC-OPC records
+## 9. Related LegalVC-OPC records
 
 - [LegalVC A–E Portfolio Architecture](../../operating-system/05_portfolio_architecture.md)
 - [Roughstone Register](../../operating-system/registers/roughstone_register.csv)
@@ -112,7 +128,7 @@ This repository records the LegalVC investment project and its evidence. It does
 - [Experience Asset Register](../../operating-system/registers/experience_asset_register.csv)
 - [Third-party Product, Brand and IP Boundaries](../../operating-system/07_third_party_product_brand_and_ip_boundaries.md)
 
-## 9. Historical root-level document links
+## 10. Historical root-level document links
 
 The previous root-level filenames are retained as compatibility pages for existing links. The canonical documents are now in the numbered directories above.
 

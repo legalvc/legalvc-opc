@@ -42,9 +42,9 @@ The parties agree as follows.
 
 **Experience Assets** means structured experience records and other outputs created for the Project, as specifically identified in the relevant Work Order and rights schedule.
 
-**LiLabs** means the shared professional-experience engineering workshop operated within LegalVC's operating architecture. It is not presumed to be a separate legal person.
+**LEE (Legal Experience Engineering，法律经验工程)** means the engineering stage in LegalVC's experience-investment process. It is not a separate organization, contracting party, legal person, licensee or rights holder.
 
-**Product OPC** means LegalVC’s shorthand for a **Legal-sector Service-as-Software OPC**: a legal-sector operating model that transforms authorized legal professional experience into standardized, repeatable, AI-enabled products and services. A separate operating entity may be established or designated after product maturity if justified. The term does not itself identify a contracting party or licensee under this Agreement.
+**Product OPC** means LegalVC's internal term for a legal-sector **Service-as-Software OPC operating model**: integrating authorized legal professional experience with AI to standardize professional capabilities into products and services that can be repeatedly sold. Service-as-Software is not synonymous with Software-as-a-Service (SaaS); the actual customer-facing services and any separate software service must be assessed independently. A separate operating entity may be established or designated after product maturity if justified. The term does not itself identify a contracting party or licensee under this Agreement.
 
 ## 4. Nature of relationship
 
@@ -102,13 +102,13 @@ Nothing requires the Contributor to disclose information where doing so would br
 
 7.6 Any assignment must identify the assigned rights, territory, duration, consideration, formalities and permitted moral-rights treatment, and must be separately reviewed for validity and enforceability.
 
-## 8. LiLabs and downstream development
+## 8. LEE engineering work and downstream development
 
-8.1 LegalVC may organize approved personnel, experts, engineers and AI Agents through LiLabs to perform the activities expressly authorized in the Project documents.
+8.1 LegalVC may arrange approved personnel, experts, engineers and AI Agents to perform LEE engineering tasks expressly authorized in the Project documents.
 
-8.2 Access by LiLabs personnel or external developers must be limited to what is necessary for the approved Project. Such persons must be subject to written confidentiality, security and use restrictions no less protective than those applicable to LegalVC.
+8.2 Access by personnel assigned to LEE work or external developers must be limited to what is necessary for the approved Project. Such persons must be subject to written confidentiality, security and use restrictions no less protective than those applicable to LegalVC.
 
-8.3 LiLabs does not independently acquire ownership or licence rights merely by performing engineering work.
+8.3 LEE is not a rights-holding person. No person performing LEE work independently acquires ownership or licence rights merely by performing engineering work.
 
 8.4 A Product OPC or other downstream operator may access or exploit Project rights only where the licence expressly permits it or the relevant rights holder gives a further written authorization. The parties must document any required accession, sublicense, novation, assignment or direct licence.
 

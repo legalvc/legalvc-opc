@@ -17,7 +17,7 @@ A roughstone is not a folder of documents, legal rules, prompt library or generi
 1. **Discover Roughstone:** identify practitioners, practice settings, experience and distinctive judgment.
 2. **Secure Development Rights:** identify contributors, holders, employers, clients, firms and third parties; map permissions for interview, extraction, structuring, evaluation, development, product use, commercialization, sublicensing and derivatives.
 3. **Evaluate Experience Asset:** assess rarity, authenticity, extractability, verifiability, reusability, task relevance, engineering potential, commercial path and maintainability.
-4. **LiLabs Engineering:** experts, human engineers, AI Agents and professional evaluators create Experience Profiles, knowledge models, decision structures, Skills, workflows, tests and versioned asset packs.
+4. **LEE (Legal Experience Engineering):** experts, human engineers, AI Agents and professional evaluators create Experience Profiles, knowledge models, decision structures, Skills, workflows, tests and versioned asset packs.
 5. **AI-native Productization:** build customer-task capabilities using retrieval, Agents, tools, deterministic computation, workflow and human review.
 6. **Product OPC Formation:** decide post-maturity whether a separate operating entity is justified by contracts, revenue, liability, governance, financing or risk separation.
 7. **Commercialization & Reinvestment:** verify task outcomes, professional quality, usage, payment, retention, unit economics and return allocation.
@@ -31,12 +31,12 @@ Rights and lawful source are hard prerequisites. Then assess rarity, authenticit
 ## Organization
 
 - **LegalVC** is itself the investment OPC: discovers, invests in and organizes roughstones.
-- **LiLabs / 律钻工坊** is the professional-experience engineering and AI productization workshop, combining human experts, engineers, Agents and evaluation.
+- **LEE (Legal Experience Engineering，法律经验工程)** is the engineering stage in LegalVC's roughstone-investment process. It covers authorized experience extraction, structuring, modelling, technical implementation, evaluation and maintenance; it is not a separate team, workshop, legal person or brand.
 - **Product OPC** is optional and post-maturity; where organized through a separate operating entity, that entity operates the specific product and bears the customer, revenue, delivery and liability obligations allocated to it by contract.
 
 Product OPC is LegalVC’s shorthand for a Legal-sector Service-as-Software OPC: a legal-sector operating model that turns authorized legal professional experience into standardized, repeatable, AI-enabled products and services. A separate operating entity may be established only when product maturity and operating needs justify it.
 
-Investment does not transfer a contributor's entire personal knowledge, skills or work product. Historical source-material rights and experience-development rights must be separately established. LiLabs is not 分田 Labs.
+Investment does not transfer a contributor's entire personal knowledge, skills or work product. Historical source-material rights and experience-development rights must be separately established. LEE is not FINTIAN's “律钻工坊”; no organizational, brand or IP relationship is implied.
 
 ## Non-negotiable boundaries
 

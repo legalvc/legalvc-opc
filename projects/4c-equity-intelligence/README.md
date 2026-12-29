@@ -48,15 +48,15 @@ The planned MVP helps a founding team explore and compare initial equity-structu
 
 It must not claim to issue an automatic legal opinion, determine one uniquely correct allocation, modify official shareholder registration or replace qualified professionals. Tax, securities, active disputes, complex vesting/leaver, cross-border and other high-risk issues require escalation.
 
-## 5. LiLabs engineering plan
+## 5. LEE (Legal Experience Engineering) plan
 
-LiLabs / 律钻工坊 is the engineering workshop for authorized experience extraction, Experience Profile, decision models, Skills, workflows, synthetic eval cases, professional review and productization. Human experts validate professional substance; engineers build deterministic and software components; Agents assist scoped extraction and execution; evaluators test quality, edge cases and escalation.
+LEE (Legal Experience Engineering，法律经验工程) is the engineering stage for authorized experience extraction, Experience Profiles, decision models, Skills, workflows, synthetic evaluation cases, professional review and productization. LEE is not a separate team, workshop, legal person or brand; FINTIAN's 律钻工坊 is a separate third-party organizational unit and is not part of LegalVC. Human experts validate professional substance; engineers build deterministic and software components; Agents assist scoped extraction and execution; evaluators test quality, edge cases and escalation.
 
 Codex is the internal engineering execution tool. It is not the customer-facing Legal Agent product.
 
 ## 6. Product OPC decision
 
-No independent Product OPC (Legal-sector Service-as-Software OPC) or separate operating entity is presumed at the planning stage. Once product, customer contracts, revenue, delivery obligations, liability, governance and financing needs are evidenced, compare operation within LegalVC, contractual/partner operation and a dedicated Product OPC operating entity. Form only when justified.
+No independent Product OPC (legal-sector Service-as-Software operating model) or separate operating entity is presumed at the planning stage. Once product, customer contracts, revenue, delivery obligations, liability, governance and financing needs are evidenced, compare operation within LegalVC, contractual/partner operation and a dedicated Product OPC operating entity. Form only when justified.
 
 ## 7. Current execution gate and permitted work
 

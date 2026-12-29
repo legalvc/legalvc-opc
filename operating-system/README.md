@@ -20,11 +20,11 @@ LegalVC 本身就是以 OPC 方式运行的投资组织，负责法律专业经�
 
 LegalVC 的核心投资对象始终是 **Legal Experience（法律专业经验）**。原石是人类在真实实践中形成的经验，不是文件集合或普通知识库。AI-native 产品是主要商业化路径；公司、Agent、软件、服务、项目和合作关系是价值实现形式或投资载体，不取代经验这一核心投资对象。
 
-**基本顺序：** Discover Roughstone → Secure Development Rights → Evaluate Experience Asset → LiLabs Engineering → AI-native Productization → Product OPC Formation (when justified) → Commercialization & Reinvestment.
+**基本顺序：** Discover Roughstone → Secure Development Rights → Evaluate Experience Asset → Legal Experience Engineering (LEE) → AI-native Productization → Product OPC Formation (when justified) → Commercialization & Reinvestment.
 
 原石先行不等于忽略客户需求。客户任务、买方、预算、使用频率、替代方案和付费意愿，必须与原石质量并行验证，并影响产品范围和投资决策。
 
-**Product OPC** 是 LegalVC 对 **Legal-sector Service-as-Software OPC（法律行业服务即软件型 OPC）** 的简称，指法律行业中将经授权的法律专业经验工程化为标准化、可重复交付的 AI 原生产品与服务的经营形态。采用这一经营形态不意味着每个产品都必须设立独立公司；是否配置独立经营主体，仍应根据产品成熟度、客户合同、收入、交付责任、风险和治理需要另行决策。
+**Product OPC** is LegalVC's internal term for a legal-sector **Service-as-Software OPC operating model**. It describes the integration of duly authorized legal professional experience with AI so that professional capabilities are standardized into products and services that can be repeatedly sold, consistent with the policy direction expressed in Shanghai's OPC framework. In this definition, **Service-as-Software is not synonymous with Software-as-a-Service (SaaS)**. Software may be internal production infrastructure, a service-delivery interface, or a separately offered software product. The operating-model label does not determine what the customer actually buys, the legal classification of a service, trademark coverage, or licensing requirements; those questions must be assessed from the actual offering, delivery, contracts, charging and applicable rights. Product OPC is not a statutory company form, legal entity, product brand, trademark or professional licence. It is an optional, post-maturity operating arrangement; whether to establish or designate a separate operating entity depends on product maturity, customer contracts, revenue, delivery responsibility, risk, governance and regulatory requirements.
 
 ## 2. What counts as roughstone
 
@@ -35,7 +35,7 @@ LegalVC 的核心投资对象始终是 **Legal Experience（法律专业经验�
 1. **Roughstone-first:** 先识别专业经验原石，再判断工程化和产品化路径。
 2. **Rights-before-extraction/use:** 来源、权利主体、贡献关系和开发授权不清晰，不提取、不摄取、不用于模型或产品。
 3. **Experience-value and demand in parallel:** 原石质量与客户任务、买方、预算并行评估。
-4. **LiLabs as workshop:** 专家、工程师、AI Agents 与专业评测共同加工原石。
+4. **LEE (Legal Experience Engineering):** 在权利许可范围内组织经验提取、结构化、工程实现和专业评测；LEE 是工程化环节，不是独立工坊或法律主体。
 5. **Product OPC is optional and post-maturity:** 按产品成熟度和治理需要决定是否配置独立经营主体。
 6. **Evidence-led:** 区分事实、主张、假设、推断、专业判断和验证结果。
 7. **Context and exceptions matter:** 记录适用条件、反例、失败经验和升级信号。
@@ -67,15 +67,15 @@ For arrangements entered into or carried out in Hong Kong by the relevant LegalV
 
 - **LegalVC:** 组织及法律/所有权主体；以 OPC 方式运行投资组织，负责发现、投资和组织原石，管理投资组合、权利路径、资源与阶段决策。具体签约时必须使用其实际登记的法律实体全称及登记资料。
 - **LegalVC-OPC:** LegalVC 的 OPC 运营模式及操作系统，不是独立组织或法律实体。
-- **LiLabs / 律钻工坊:** 专业经验工程化与 AI 产品化实践工坊；组织专家、工程师、Agents 和评测体系完成加工，不因承担工程工作而自动取得原石权利。
+- **LEE (Legal Experience Engineering，法律经验工程):** LegalVC 原石投资流程中的工程化环节；在明确授权范围内组织经验提取、建模、软件实现、Agent/工作流开发、评测和版本维护。LEE 本身不是独立组织、团队、法律主体或品牌，不因执行工程工作而取得原石或成果权利。具体工作可由 LegalVC 项目人员或经单独授权的服务提供方承担，合同必须识别实际主体和权利范围。
 - **Product OPC:** LegalVC 对 Legal-sector Service-as-Software OPC 的简称，是可选、后置的法律行业产品经营形态；若另行配置独立经营主体，其负责特定产品运营、客户合同、交付、收入、风险和责任。主体设立及权利承接须分别决策并以书面安排落实。
 - **Professional Experience Contributors / Experience Rights Holders:** 律师、法务、专家、律所或团队等经验贡献者/持有人；其贡献、权利和收益须分别约定。
 
-LegalVC 投资或取得特定开发权，不意味着取得贡献者全部知识、技能、一般专业能力或全部工作成果。历史材料权利与经验开发权必须分别核验。LiLabs 不等于分田 Labs。
+LegalVC 投资或取得特定开发权，不意味着取得贡献者全部知识、技能、一般专业能力或全部工作成果。历史材料权利与经验开发权必须分别核验。LEE 不是 FINTIAN 体系中的“律钻工坊”；双方组织、人员、品牌、技术和知识产权关系均不因名称或项目合作而推定。
 
 ## 7. Two connected loops
 
-**Experience Investment Loop:** Discover Roughstone → Secure Development Rights → Evaluate Experience Asset → LiLabs Engineering → AI-native Productize → Product OPC (if justified) → Customer Usage & Revenue → Return Allocation → Reinvest.
+**Experience Investment Loop:** Discover Roughstone → Secure Development Rights → Evaluate Experience Asset → LEE → AI-native Productize → Product OPC (if justified) → Customer Usage & Revenue → Return Allocation → Reinvest.
 
 **Product Learning Loop:** Customer Task → Agent Execution → Evaluation → Professional Correction → Authorized Feedback → Update Experience Assets / Product.
 
@@ -88,7 +88,7 @@ LegalVC 投资或取得特定开发权，不意味着取得贡献者全部知识
 | R0 Discover | 识别专家、实践场景和原石候选 | Roughstone Opportunity Record |
 | R1 Rights | 核验来源、贡献关系、权利主体和开发许可 | Rights & Provenance Matrix |
 | R2 Evaluate | 评价原石稀缺性、真实性、可提取性、可验证性、复用性和商业路径 | Roughstone Evaluation + Experience Profile |
-| R3 LiLabs Engineering | 提取、建模、结构化、测试和版本化 | Experience Asset Pack + Eval Report |
+| R3 LEE Engineering | 提取、建模、结构化、测试和版本化 | Experience Asset Pack + Eval Report |
 | R4 Productization | 将经验转为 AI-native 产品能力并验证目标任务 | Product Development Record + Product Evaluation |
 | R5 Product OPC Decision | 判断是否需要独立经营主体及相应权利安排 | Product OPC Formation Record / Decision |
 | R6 Commercialize & Reinvest | 验证使用、付费、交付、单位经济性和回报 | Pilot Report + Investment Memo + Gate Decision |
@@ -115,7 +115,7 @@ Monday: 原石机会筛选；Tuesday: 专家接触与经验重构；Wednesday: �
 
 - `01_roughstone_investment.md`: 原石驱动投资原则。
 - `02_experience_rights_and_provenance.md`: 权利和来源治理。
-- `03_lilabs_engineering.md`: LiLabs 工程方法。
+- `03_legal_experience_engineering.md`: LEE（法律经验工程）方法。
 - `04_product_opc_formation.md`: Product OPC 配置决策。
 - `05_portfolio_architecture.md`: LegalVC A–E 内部组合分类、治理和管理核算。
 - `06_professional_experience_collaboration.md`: 合作身份与监管边界。

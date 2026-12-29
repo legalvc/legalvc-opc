@@ -44,6 +44,8 @@ Where class 45 legal-service rights and class 42 software-service rights are hel
 
 This restriction does **not** prohibit using “Product OPC” or “Service-as-Software” as descriptive operating-model terms. It does not, by itself, prohibit a lawfully authorized “律钻” branded professional legal service within the actual class 45 rights and licence scope. Any mixed offering must be reviewed by actual service component.
 
+For the general third-party clearance workflow and the project-specific 律钻 / LVZUANLAW restriction, see [07 — Third-Party Product, Brand and IP Boundaries](07_third_party_product_brand_and_ip_boundaries.md).
+
 ## 4. Formation is optional and post-maturity
 
 LegalVC itself is the investment OPC. A Product OPC operating model may be run within an existing suitable legal entity, through a project or contractual arrangement, by an existing partner, or through a dedicated operating entity. A separate entity is an option, not an automatic next step.

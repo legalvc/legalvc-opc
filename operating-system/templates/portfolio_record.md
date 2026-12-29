@@ -12,7 +12,7 @@
 - Linked provider IDs:
 - Linked experience asset IDs:
 - Linked product opportunity IDs:
-- Shared LiLabs services:
+- Shared LEE engineering work / services:
 - Approved budget ceiling:
 - Budget released:
 - Cumulative spend:

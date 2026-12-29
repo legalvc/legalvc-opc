@@ -1,104 +1,119 @@
-# Investment 01 — 4C AI-native Equity Intelligence
+# Investment Project 01 — 4C Equity Experience
 
-> Working project title. External use of the 4C name, historical model, brand, source materials or cases remains subject to rights and authorization review.
+> **From Traditional Equity Legal Service to AI-native Equity Intelligence**
 
 Project ID: LV-2026-001  
-Investment Thesis Status: **PLANNED**  
-Execution Gate Status: **L0 / CONDITIONAL PASS**  
-Owner: LegalVC / Human Organizer  
-Investment thesis: Legal Experience Roughstone → AI-native Equity Intelligence
+Portfolio: LegalVC A — Equity & Founder Governance (LVC-A)  
+Roughstone: RS-4C-001  
+Provider record: RP-4C-001  
+Product opportunity: PRD-4C-001
 
-## 1. Investment thesis is planned; execution remains gated
+## 1. Project purpose
 
-The investment plan for 4C AI-native Equity Intelligence is completed at the thesis and planning level. This does not mean development rights have been secured, G0 expenditure approved, a customer confirmed or an application built.
+The 4C project examines whether professional experience associated with an existing traditional equity legal-service product can be lawfully identified, rights-cleared, evaluated, engineered and commercialized through a new AI-native product.
 
-The 2018 法务VC 4C 股权法律服务 practice is a historical lead for discovering a possible equity-design professional experience roughstone. It is historical evidence of a practice and service model, not audited financial proof, current operating data or authorization to reuse the old model, name, brand, confidential materials or client cases.
+The project is an investment and validation project. It is not merely a software development project and not a claim that the historic service, method, name, files or customer relationships can automatically be transferred into a new product.
 
-The new thesis is not continuation of the old service business and not a SaaS wrapper around traditional consulting. It is a planned investment in professional experience, subject to rights, provenance, evaluation and product validation.
+## 2. Four distinct objects
 
-## Portfolio assignment and first provider record
+| Layer | Object | Meaning | Current status |
+|---|---|---|---|
+| 01 | **4C Traditional Equity Legal Service** | Existing conventional equity-related legal-service product; historical practice and business baseline | Identified; current operating and commercial evidence require verification |
+| 02 | **4C Experience Assets** | Specific professional judgment, workflows, decision criteria, exception handling and capabilities identified from practice | Initial hypotheses; no proprietary source asset approved for product use |
+| 03 | **4C AI-native Product** | New product applying authorized and expert-validated experience to a bounded customer task | PLANNED_NOT_BUILT |
+| 04 | **Product OPC** | Optional operating model for commercializing the product and organizing its contracts, delivery, responsibility and economics | DEFERRED_NO_ENTITY_DECISION |
 
-- **Portfolio:** LegalVC A — Equity & Founder Governance (`LVC-A`).
-- **Portfolio priority:** First priority roughstone sample in LegalVC A.
-- **Project:** `LV-2026-001`.
-- **Roughstone record:** `RS-4C-001`.
-- **Internal Roughstone Provider record:** `RP-4C-001`.
-- **Public collaboration description:** Professional Experience Contributor, limited to the agreed scope and subject to documentation.
-- **Product opportunity:** `PRD-4C-001`.
+These objects must not be conflated:
 
-The 4C rights holder has agreed in principle to participate in the professional-experience collaboration and to serve in the internal project-level Roughstone Provider role, as reported by the Human Organizer on 2026-12-13. The public-facing description may be Professional Experience Contributor, limited to the agreed scope. This records stated willingness only, not evidence that a full development license or all relevant permissions have been executed. Written confirmation, exact experience scope, provider capacity, historical-material rights, client/matter exclusions, product/commercial use, sublicensing, new asset ownership, and economic terms remain to be documented and verified.
+- The traditional service is what professionals previously delivered to customers.
+- Experience Assets are the underlying capabilities that may be independently identified, sourced, authorized, structured and validated.
+- The AI-native Product is a new customer-facing product; it is not a replica of the old service menu.
+- Product OPC is an operating model, not the product, not an automatic separate legal entity and not a statutory company form.
 
-LegalVC A–E are internal management portfolios within LegalVC-OPC. They are not separate legal entities or funds. The 4C assignment does not change the existing execution gate, rights restrictions, budget released or product-development status. No shareholder, investment, capital contribution or company-law partnership status is inferred from the contributor description; any separate arrangement requires its own documentation and Hong Kong regulatory review where relevant.
+## 3. Research and investment path
 
-## 2. Candidate roughstone
+The project tests a sequence of hypotheses, not an automatic conversion:
 
-Candidate experience concerns how equity-design professionals help founding teams reason about initial equity structure: eliciting context; assessing roles, contributions and commitments; considering incentives, vesting and dilution; comparing scenarios; identifying governance risks; explaining trade-offs; and recognizing exceptions.
+**Traditional Service Baseline → Experience Discovery & Rights → Experience Engineering → AI-native Product → Customer & Unit-Economics Validation → Optional Product OPC Decision**
 
-These are candidate experience dimensions, not a claim that the historical 4C model contained each element or that any proprietary method is authorized. Historical model rights and historical materials rights must be separately verified.
+Each transition requires independent evidence and a documented decision:
 
-## 3. Candidate experience package and rights
+1. Establish what the traditional service actually did, for whom, how it was delivered and what evidence exists.
+2. Identify which professional capabilities are genuinely reusable and which are client-specific or context-bound.
+3. Confirm the contributor, experience holder, material custodian, rights holder and permitted development scope.
+4. Engineer authorized experience into assets with source provenance, conditions, counterexamples, tests and escalation limits.
+5. Build a new product around a validated customer task; measure real use, professional quality, willingness to pay and delivery costs.
+6. Decide whether the product should operate inside LegalVC, through contractual partners or through a dedicated Product OPC operating entity.
 
-The initial package should describe expert/practice source, contributor relationships, candidate task, judgment points, rationale, assumptions, counterexamples, failures, legal/business distinctions, escalation boundaries, permitted source materials and rights to interview, extract, structure, test, build, use, commercialize and sublicense. It must also define output ownership, contributor compensation, revenue allocation and exit treatment.
+## 4. Current evidence and execution status
 
-If rights to the historical 4C model or materials cannot be secured, any clean-room route must be genuinely independent and must not use restricted confidential or proprietary source material. No rights are presumed.
+| Item | Current status |
+|---|---|
+| Traditional 4C service | Identified as an existing traditional equity legal-service product; current operating status, customers, fees and performance require separate verification |
+| 2018 public interview | Historical source and research lead; not audited financial evidence or a grant of underlying IP rights |
+| Four participant categories | Described in the historical public source; underlying model and source rights remain to be verified |
+| 4C rights holder / roughstone provider | Agreement in principle to participate was reported by the Human Organizer on 2026-12-13; this is not a complete development licence |
+| Development rights | Pending written confirmation of exact experience scope, provider capacity, historical-material rights, exclusions, product/commercial use, sublicensing, new-asset ownership and economics |
+| Experience Asset Inventory | Candidate hypotheses only |
+| AI-native Product | PLANNED_NOT_BUILT |
+| Customer evidence | Discovery hypotheses; no confirmed pilot customer |
+| Execution gate | L0 / CONDITIONAL PASS; discovery only |
+| Approved budget ceiling | CNY 0 |
+| Budget released / cumulative spend | CNY 0 / CNY 0 |
+| Proposed total pilot envelope | CNY 220,000 planning ceiling only; not approved |
+| Product OPC | DEFERRED_NO_ENTITY_DECISION |
 
-## 4. First product task
+The agreement in principle to serve as a project-level Roughstone Provider (RP-4C-001) is recorded separately from any executed development licence, historical-material permissions, product rights or commercial terms. The public-facing role description may be Professional Experience Contributor only within the agreed scope and subject to documentation.
 
-The planned MVP helps a founding team explore and compare initial equity-structure scenarios. Inputs may include participant roles, contributions, commitments and explicit assumptions. The product may provide deterministic calculations, side-by-side comparison, explanation of assumptions and an exportable report.
+LegalVC A–E are internal management portfolios, not independent companies or funds. Assignment to LegalVC A does not change rights status, budget, gate status or product-development status.
 
-It must not claim to issue an automatic legal opinion, determine one uniquely correct allocation, modify official shareholder registration or replace qualified professionals. Tax, securities, active disputes, complex vesting/leaver, cross-border and other high-risk issues require escalation.
+## 5. Project structure
 
-## 5. LEE (Legal Experience Engineering) plan
+| Directory | Purpose |
+|---|---|
+| [01-traditional-service](01-traditional-service/README.md) | Existing traditional service product, historical baseline and evidence requirements |
+| [02-experience-assets](02-experience-assets/README.md) | Candidate experience asset inventory, provenance, rights and validation |
+| [03-ai-native-product](03-ai-native-product/README.md) | New product architecture, customer pilot and Codex development plan |
+| [04-product-opc](04-product-opc/README.md) | Optional Product OPC operating-model and entity decision framework |
+| [05-investment](05-investment/README.md) | Investment stage gates, budget ceilings, status and decision records |
 
-LEE (Legal Experience Engineering，法律经验工程) is the engineering stage for authorized experience extraction, Experience Profiles, decision models, Skills, workflows, synthetic evaluation cases, professional review and productization. LEE is not a separate team, workshop, legal person or brand; FINTIAN's 律钻工坊 is a separate third-party organizational unit and is not part of LegalVC. Human experts validate professional substance; engineers build deterministic and software components; Agents assist scoped extraction and execution; evaluators test quality, edge cases and escalation.
+## 6. Rights and data boundaries
 
-Codex is the internal engineering execution tool. It is not the customer-facing Legal Agent product.
+Do not treat the following as one undifferentiated asset:
 
-## 6. Product OPC decision
+- the 4C name, mark, logo and brand;
+- historical 4C model, terminology, formula or methodology;
+- written materials, templates, software and unpublished working papers;
+- client files, company records, case materials and third-party content;
+- contributors' general professional skill, experience and know-how;
+- permissions to interview, extract, structure, test, develop, commercially use or sublicense specific experience;
+- ownership and use rights in new Experience Assets, code, prompts, workflows and product deliverables.
 
-No independent Product OPC (legal-sector Service-as-Software operating model) or separate operating entity is presumed at the planning stage. Once product, customer contracts, revenue, delivery obligations, liability, governance and financing needs are evidenced, compare operation within LegalVC, contractual/partner operation and a dedicated Product OPC operating entity. Form only when justified.
+A public article is a historical research source, not a licence to use underlying methods, confidential material or customer cases. Customer and matter data is not default training data. Identifiable and confidential project data must remain outside this public repository.
 
-## 7. Current execution gate and permitted work
+If historical rights cannot be secured, any clean-room route must be genuinely independent and must not use restricted confidential or proprietary source materials.
 
-L0 is conditionally passed for discovery only. Permitted: low-risk public research, non-confidential interviews with clear participation terms, synthetic scenarios and independent task discovery.
+## 7. Scope boundary
 
-Not permitted without a new gate and verified authority: use of old 4C proprietary model/brand/restricted materials; ingestion of client files, matter records, personal data or trade secrets; model training or product development using unapproved assets; claims that old rights, customer endorsement or commercial relationships have transferred.
+This repository records the LegalVC investment project and its evidence. It does not establish that:
+- the old service remains commercially active;
+- any proprietary source asset is owned or licensed for product use;
+- the new AI-native product has been built or validated;
+- customers, revenue or product-market fit have been confirmed;
+- a Product OPC or separate operating entity has been formed;
+- any professional licence, trademark permission or regulatory approval has been obtained.
 
-**Budget released: CNY 0. Cumulative spend recorded: CNY 0.** G0 ceiling of CNY 40,000 is a proposed cap, not spending authority. No G1–G3 capital is approved.
-
-## 8. Budget envelope (ceilings, not approvals)
-
-| Gate | Work package | Maximum ceiling (CNY) |
-|---|---|---:|
-| G0 | Rights path, expert access and customer discovery | 40,000 |
-| G1 | Experience engineering and asset package | 50,000 |
-| G2 | Codex MVP development | 85,000 |
-| G3 | QA, security and controlled pilot | 30,000 |
-| Reserve | Only by separate approval | 15,000 |
-| **Total proposed envelope** |  | **220,000** |
-
-Each subsequent gate requires evidence, a written decision and authorization by the legally empowered person/entity. This envelope is not an approved commitment.
-
-## 9. Pilot hypotheses
-
-Potential first cohort: 1–2 founding teams. Discovery plan: 5–8 founders/buyers, 2–3 equity lawyers and 1–2 incubator/accelerator operators. These are research targets only; no customer is confirmed. Test task completion, professional acceptance, deterministic calculation accuracy, escalation behavior, willingness to pay and per-task economics.
-
-## 10. Project records
+## 8. Related LegalVC-OPC records
 
 - [LegalVC A–E Portfolio Architecture](../../operating-system/05_portfolio_architecture.md)
-- [Portfolio Record](../../operating-system/registers/portfolio_register.csv)
-- [Roughstone Provider Register](../../operating-system/registers/roughstone_provider_register.csv)
 - [Roughstone Register](../../operating-system/registers/roughstone_register.csv)
-- Experience Asset Inventory
-- Product Architecture
-- Customer Pilot Plan
-- Codex Development Plan
-- Investment Gates
-- Roughstone Provider, Opportunity, Rights & Provenance and Evaluation templates under `operating-system/templates/`
+- [Roughstone Provider Register](../../operating-system/registers/roughstone_provider_register.csv)
+- [Product Register](../../operating-system/registers/product_register.csv)
+- [Experience Asset Register](../../operating-system/registers/experience_asset_register.csv)
+- [Third-party Product, Brand and IP Boundaries](../../operating-system/07_third_party_product_brand_and_ip_boundaries.md)
 
-## 11. Decision log
+## 9. Historical root-level document links
 
-| Date | Dimension | Status / decision | Note |
-|---|---|---|---|
-| 2026-11-21 | Execution gate | L0 / Conditional Pass | Discovery only; rights and customer demand unverified; no restricted materials. |
-| 2026-12-13 | Investment thesis | PLANNED | Investment plan defined; not rights clearance, spend approval or built product. |
+The previous root-level filenames are retained as compatibility pages for existing links. The canonical documents are now in the numbered directories above.
+
+This project is a planning and investment record. It does not approve expenditure, create legal rights, authorize product development or constitute an investment offer.

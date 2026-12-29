@@ -120,6 +120,7 @@ Monday: 原石机会筛选；Tuesday: 专家接触与经验重构；Wednesday: �
 - `05_portfolio_architecture.md`: LegalVC A–E 内部组合分类、治理和管理核算。
 - `06_professional_experience_collaboration.md`: 合作身份与监管边界。
 - `legal/`: 合作法律文件模板及其适用规则。
+- `07_third_party_product_brand_and_ip_boundaries.md`: 第三方品牌、商标、软件、专业经验与数据权利边界，以及律钻品牌独立软件服务 No-Go 规则。
 - `01_experience_pipeline.md`: 投资流程。
 - `02_agent_team_charters.md`: 角色和权限。
 - `templates/`: reusable records, including portfolio and roughstone-provider records and contributor collaboration controls.

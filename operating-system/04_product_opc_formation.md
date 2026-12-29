@@ -40,6 +40,8 @@ Before a customer-facing product uses any third-party mark or asset, record:
 
 **Specific internal restriction — 律钻 / LVZUANLAW:** based on the currently identified third-party prior registration for “律钻” in class 42, LegalVC-OPC and any Product OPC project must not market, offer, license or sell independent SaaS, AI Agent software, AIaaS, APIs, hosted software accounts, cloud workspaces or other standalone software services under “律钻”, “LVZUANLAW”, “律钻 Claw” or a mark retaining “律钻” as its distinctive element, unless the class 42 rights obstacle has been legally cleared and the required written authorization and legal review are documented. A class 45 rights holder's authorization alone does not clear a class 42 obstacle. This internal no-go rule is a risk-control condition; it is not a substitute for a final legal determination of infringement.
 
+Where class 45 legal-service rights and class 42 software-service rights are held by different legal persons, each rights holder can authorize only the rights it actually controls. A class 45 rights holder's authorization does not authorize independent software services; a class 42 rights holder's authorization does not authorize legal services. If an offering includes both separately identifiable service components, the relevant rights, licences and contracting arrangements must be handled separately.
+
 This restriction does **not** prohibit using “Product OPC” or “Service-as-Software” as descriptive operating-model terms. It does not, by itself, prohibit a lawfully authorized “律钻” branded professional legal service within the actual class 45 rights and licence scope. Any mixed offering must be reviewed by actual service component.
 
 ## 4. Formation is optional and post-maturity
